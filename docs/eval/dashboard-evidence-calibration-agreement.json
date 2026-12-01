@@ -1,0 +1,143 @@
+[
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n1",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "d4c56329b7bbd8f2b6f0fce0197e102c417a7bd0be2cf168910adf9a88636c65",
+    "private_source_size_bytes": 1421,
+    "calibration_kind": "label_agreement",
+    "variant": "rubric_v2",
+    "reported_dimension_counts": {
+      "accuracy": 6,
+      "completeness": 2
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-agreement"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n2",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "d4c56329b7bbd8f2b6f0fce0197e102c417a7bd0be2cf168910adf9a88636c65",
+    "private_source_size_bytes": 1421,
+    "calibration_kind": "label_agreement",
+    "variant": "rubric_v2",
+    "reported_dimension_counts": {
+      "basis_honesty": 2
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-agreement"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n3",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "d4c56329b7bbd8f2b6f0fce0197e102c417a7bd0be2cf168910adf9a88636c65",
+    "private_source_size_bytes": 1421,
+    "calibration_kind": "label_agreement",
+    "variant": "rubric_v2",
+    "reported_dimension_counts": {
+      "hook_concrete": 1,
+      "synopsis_facts": 2
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-agreement"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n4",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "d4c56329b7bbd8f2b6f0fce0197e102c417a7bd0be2cf168910adf9a88636c65",
+    "private_source_size_bytes": 1421,
+    "calibration_kind": "label_agreement",
+    "variant": "rubric_v2",
+    "reported_dimension_counts": {
+      "faithful": 2,
+      "narration": 3,
+      "playable": 3
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-agreement"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n5",
+      "rubric_version": 3,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "d4c56329b7bbd8f2b6f0fce0197e102c417a7bd0be2cf168910adf9a88636c65",
+    "private_source_size_bytes": 1421,
+    "calibration_kind": "label_agreement",
+    "variant": "rubric_v2",
+    "reported_dimension_counts": {
+      "drawable": 4,
+      "faithful": 2,
+      "one_beat": 3
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-agreement"
+    ]
+  }
+]

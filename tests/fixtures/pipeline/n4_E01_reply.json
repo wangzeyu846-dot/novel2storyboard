@@ -1,0 +1,118 @@
+{
+  "scenes": [
+    {
+      "location_id": "L02",
+      "time_of_day": "night",
+      "weather_lighting": "雨夜，走廊只亮着壁灯",
+      "summary": "林晚在走廊边柜上发现一封信。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "林晚收了伞走进走廊，肩上还带着雨水。",
+          "emotion": null,
+          "plot_point_id": "P01-01"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "她看见边柜上压着一只没有封口的信封，停下脚步。",
+          "emotion": null,
+          "plot_point_id": "P01-03"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "这个字迹，三年前就该断了联系的。",
+          "emotion": "震惊",
+          "plot_point_id": "P01-03"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "她抽出信纸看了两行，手开始发抖，把信纸攥进掌心。",
+          "emotion": null,
+          "plot_point_id": "P01-04"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "原来如此。",
+          "emotion": "压抑",
+          "plot_point_id": "P01-04"
+        }
+      ]
+    },
+    {
+      "location_id": "L03",
+      "time_of_day": "night",
+      "weather_lighting": "雨夜，书房只亮着一盏绿罩台灯",
+      "summary": "林晚拿着信当面质问顾川。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "书房只亮着一盏绿罩台灯，顾川背对着门坐在书桌前。",
+          "emotion": null,
+          "plot_point_id": "P02-01"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "林晚推门进来，把信纸拍在桌上。",
+          "emotion": null,
+          "plot_point_id": "P02-02"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "这封信，你打算瞒我到什么时候？",
+          "emotion": "压抑怒气",
+          "plot_point_id": "P02-02"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "顾川的肩膀僵了一下，缓缓转过身。",
+          "emotion": null,
+          "plot_point_id": "P02-03"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "你都看到了。",
+          "emotion": "低沉",
+          "plot_point_id": "P02-03"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "看到了。我要听你自己说。",
+          "emotion": "冷",
+          "plot_point_id": "P02-03"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "顾川沉默，窗外的雨声大了起来。",
+          "emotion": null,
+          "plot_point_id": "P02-04"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "给我一个晚上。明天早上，我把所有事都告诉你。",
+          "emotion": "疲惫",
+          "plot_point_id": "P02-04"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "林晚没有回答，转身走出书房。",
+          "emotion": null,
+          "plot_point_id": "P02-04"
+        }
+      ]
+    }
+  ]
+}

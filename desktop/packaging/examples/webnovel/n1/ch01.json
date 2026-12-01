@@ -1,0 +1,151 @@
+{
+  "format_version": "0.1",
+  "chapter": 1,
+  "summary": "沈砚因云锦广场连廊设计事故被所长邓卫国当众问责。他坚称图纸被改，但系统记录对他不利。邓卫国以停职和家庭困境施压，逼他签下个人失误说明。沈砚拒绝并离开，却发现存有原始计算书备份的硬盘不翼而飞。",
+  "plot_points": [
+    {
+      "summary": "邓卫国在会议室摔图纸，质问连廊设计图是谁签字。",
+      "paragraphs": [
+        1,
+        3
+      ],
+      "importance": "core",
+      "characters": [
+        "邓卫国",
+        "沈砚"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-01",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚承认签字，邓卫国当众宣布事故严重性。",
+      "paragraphs": [
+        5,
+        9
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "邓卫国"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-02",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚指出图纸被改，邓卫国反咬一口并暗示系统记录不利。",
+      "paragraphs": [
+        13,
+        21
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "邓卫国"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-03",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚回忆三个月前账号被收走，意识到落入陷阱。",
+      "paragraphs": [
+        22,
+        24
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P01-04",
+      "chapter": 1
+    },
+    {
+      "summary": "邓卫国宣布停职决定，逼沈砚签署个人失误说明。",
+      "paragraphs": [
+        25,
+        27
+      ],
+      "importance": "core",
+      "characters": [
+        "邓卫国",
+        "沈砚"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-05",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚拒绝签字，邓卫国用执业资格和母亲医药费威胁。",
+      "paragraphs": [
+        29,
+        32
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "邓卫国"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-06",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚离开会议室，回到工位发现存有原始计算书的硬盘丢失。",
+      "paragraphs": [
+        33,
+        40
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚"
+      ],
+      "location": "华衡设计院",
+      "plot_point_id": "P01-07",
+      "chapter": 1
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "沈砚",
+      "aliases": [
+        "小沈",
+        "沈工"
+      ],
+      "appearance_quotes": [],
+      "notes": "华衡设计院结构设计师，被陷害为事故责任人。"
+    },
+    {
+      "name": "邓卫国",
+      "aliases": [
+        "邓所"
+      ],
+      "appearance_quotes": [
+        "邓卫国五十出头，啤酒肚把深灰色夹克撑得鼓鼓的，稀疏的头发梳得一丝不乱，金属框眼镜后面是一双永远眯着的眼睛。"
+      ],
+      "notes": "华衡设计院所长，事故的幕后推手。"
+    },
+    {
+      "name": "唐小满",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "实习生，在会议室目睹冲突。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "华衡设计院三楼会议室",
+      "description_quotes": [
+        "周一上午九点，华衡设计院三楼会议室，空调开得很足。"
+      ]
+    },
+    {
+      "name": "华衡设计院",
+      "description_quotes": []
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

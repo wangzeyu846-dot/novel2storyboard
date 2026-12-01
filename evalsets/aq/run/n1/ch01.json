@@ -1,0 +1,142 @@
+{
+  "format_version": "0.1",
+  "chapter": 1,
+  "summary": "本章为序，作者交代为阿Q作传的缘由和困难。主要困难包括确定文章名目、阿Q的姓氏、名字写法和籍贯。作者最终选定“正传”作为名目，并勉强用“阿Q”作为名字，但姓氏和籍贯仍无法确定。",
+  "plot_points": [
+    {
+      "summary": "作者说明为阿Q作传的愿望及内心矛盾。",
+      "paragraphs": [
+        1,
+        1
+      ],
+      "importance": "supporting",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-01",
+      "chapter": 1
+    },
+    {
+      "summary": "作者讨论传记名目，最终选定“正传”。",
+      "paragraphs": [
+        2,
+        2
+      ],
+      "importance": "supporting",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-02",
+      "chapter": 1
+    },
+    {
+      "summary": "作者回忆阿Q因自称姓赵而被赵太爷打骂，从此不知其姓。",
+      "paragraphs": [
+        3,
+        9
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷",
+        "地保",
+        "旁听人"
+      ],
+      "location": "赵太爷家",
+      "plot_point_id": "P01-03",
+      "chapter": 1
+    },
+    {
+      "summary": "作者探讨阿Q名字的写法，最终决定用“阿Q”。",
+      "paragraphs": [
+        10,
+        10
+      ],
+      "importance": "supporting",
+      "characters": [
+        "茂才先生"
+      ],
+      "location": null,
+      "plot_point_id": "P01-04",
+      "chapter": 1
+    },
+    {
+      "summary": "作者讨论阿Q的籍贯，无法确定。",
+      "paragraphs": [
+        11,
+        11
+      ],
+      "importance": "supporting",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-05",
+      "chapter": 1
+    },
+    {
+      "summary": "作者自我安慰“阿”字正确，并希望后人考证。",
+      "paragraphs": [
+        12,
+        12
+      ],
+      "importance": "color",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-06",
+      "chapter": 1
+    },
+    {
+      "summary": "作者以“以上可以算是序”结束本章。",
+      "paragraphs": [
+        13,
+        13
+      ],
+      "importance": "color",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-07",
+      "chapter": 1
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "阿Q",
+      "aliases": [
+        "阿Quei"
+      ],
+      "appearance_quotes": [],
+      "notes": "未庄的流浪雇农，社会地位低下，姓名籍贯不详。"
+    },
+    {
+      "name": "赵太爷",
+      "aliases": [],
+      "appearance_quotes": [
+        "满脸溅朱"
+      ],
+      "notes": "未庄的地主，威严专横。"
+    },
+    {
+      "name": "地保",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的基层管理者，替赵太爷办事。"
+    },
+    {
+      "name": "旁听人",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄村民，对阿Q自称姓赵起初表示敬重。"
+    },
+    {
+      "name": "茂才先生",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵太爷的儿子，秀才，博学但不知阿Q名字写法。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "赵太爷家",
+      "description_quotes": []
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

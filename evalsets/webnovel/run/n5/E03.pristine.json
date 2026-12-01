@@ -1,0 +1,1299 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E03",
+    "title": "档案室对峙",
+    "source_chapters": [
+      3
+    ],
+    "synopsis": "沈砚和唐小满深夜进入设计院，在档案室找到云锦广场图纸，发现主梁型号被改小且有邓卫国签名。沈砚拍照拿走原件，邓卫国突然出现指责盗取资料，沈砚赌他不敢声张，邓卫国放行但下令封板。",
+    "scenes": [
+      {
+        "scene_id": "E03-S01",
+        "order": 1,
+        "location_id": "L04",
+        "time_of_day": "night",
+        "weather_lighting": "深夜，大厅漆黑，只有保安室透出一点光",
+        "summary": "沈砚刷卡进入设计院大厅，唐小满在楼梯口紧张等候，坚持要一起行动。",
+        "shots": [
+          {
+            "shot_id": "E03-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "setup",
+            "summary": "沈砚刷卡进入漆黑大厅",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "警觉，平静",
+                "pose_position": "画面右侧，侧身站立，手在门禁处"
+              }
+            ],
+            "keyframe": "深夜漆黑的大厅，保安室透出一线光，沈砚站在门禁旁，手刚离开刷卡器。",
+            "camera_movement": "static",
+            "action": "沈砚刷卡 → 门禁嘀声响起",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "唐小满抱钥匙在楼梯口等候",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "紧张，忐忑",
+                "pose_position": "画面中央，站立，双手抱钥匙在胸前"
+              }
+            ],
+            "keyframe": "楼梯口，唐小满怀里紧紧抱着一串钥匙，身体微缩，眼神紧张地望向大厅方向。",
+            "camera_movement": "push_in",
+            "action": "唐小满抱紧钥匙 → 紧张张望",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "emotion",
+            "summary": "唐小满坦言腿抖",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "紧张，害怕",
+                "pose_position": "画面中央，半身像，抱钥匙"
+              }
+            ],
+            "keyframe": "唐小满近景，眉头微皱，嘴角紧绷，抱着钥匙的手微微发抖。",
+            "camera_movement": "static",
+            "action": "唐小满嘴唇微动 → 眼神闪躲",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "砚哥，我腿都在抖。",
+                "emotion": "紧张"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚平静回应可退出",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平静，沉稳",
+                "pose_position": "画面左侧，侧身站立"
+              }
+            ],
+            "keyframe": "沈砚近景，侧脸对着唐小满，表情平静，眼神沉稳。",
+            "camera_movement": "static",
+            "action": "沈砚转头 → 平静开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "你可以不进去。",
+                "emotion": "平静"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "emotion",
+            "summary": "唐小满坚定表态跟随",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "坚定，认真",
+                "pose_position": "画面中央，站立，面朝沈砚方向"
+              }
+            ],
+            "keyframe": "唐小满抬起头，眼神坚定，钥匙被抱得更紧。",
+            "camera_movement": "push_in",
+            "action": "唐小满抬头 → 眼神变坚定",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "那不行。我实习三个月，就你一个人肯给我讲题。",
+                "emotion": "坚定"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S01-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "emotion",
+            "summary": "唐小满委屈抱怨邓所",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "委屈，不满",
+                "pose_position": "画面中央，半身像，抱钥匙"
+              }
+            ],
+            "keyframe": "唐小满近景，嘴角下撇，眼神委屈，抱着钥匙的手臂收紧。",
+            "camera_movement": "static",
+            "action": "唐小满撇嘴 → 低头小声抱怨",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "邓所只会让我端茶倒水，还嫌我泡得淡。",
+                "emotion": "委屈"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S01-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "transition",
+            "summary": "沈砚嘴角微动转身走向楼梯",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "嘴角微动，淡淡笑意",
+                "pose_position": "画面中央偏左，转身迈步"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "紧张稍缓",
+                "pose_position": "画面右后方，跟随"
+              }
+            ],
+            "keyframe": "沈砚嘴角微扬，转身迈步走向楼梯，唐小满在身后跟上。",
+            "camera_movement": "follow",
+            "action": "沈砚转身 → 走向楼梯",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E03-S02",
+        "order": 2,
+        "location_id": "L05",
+        "time_of_day": "night",
+        "weather_lighting": "地下档案室，铁皮柜林立，灯光昏暗",
+        "summary": "两人在档案室找到云锦广场图纸，沈砚发现主梁型号被改小，并有邓卫国签名，拍照后拿走原件。",
+        "shots": [
+          {
+            "shot_id": "E03-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                10
+              ]
+            },
+            "beat": "setup",
+            "summary": "档案室铁皮柜林立小满拉抽屉",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "专注，紧张",
+                "pose_position": "画面左下方，弯腰拉抽屉"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "警觉",
+                "pose_position": "画面右侧，站立注视"
+              }
+            ],
+            "keyframe": "昏暗档案室，铁皮柜一排排延伸，唐小满弯腰拉开一个抽屉，沈砚站在旁边。",
+            "camera_movement": "pan",
+            "action": "唐小满拉开抽屉 → 沈砚看向抽屉",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                10
+              ]
+            },
+            "beat": "buildup",
+            "summary": "小满找到云锦广场三版晒图",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "压低声音，谨慎",
+                "pose_position": "画面中央，半身像，手持图纸"
+              }
+            ],
+            "keyframe": "唐小满近景，压低声音，手里举着三张晒图，眼神示意沈砚。",
+            "camera_movement": "static",
+            "action": "唐小满抽出图纸 → 低声说话",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "云锦广场，在这儿。一共三版晒图。",
+                "emotion": "压低声音"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                11,
+                16
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚翻图纸手停住",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "专注，骤变凝重",
+                "pose_position": "画面中央，低头看图纸"
+              }
+            ],
+            "keyframe": "沈砚过肩视角，手中第一版图纸主梁型号清晰，翻到下一张时手停住。",
+            "camera_movement": "push_in",
+            "action": "沈砚翻页 → 手突然停住",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                11,
+                16
+              ]
+            },
+            "beat": "twist",
+            "summary": "图纸红笔改小主梁并有邓签名",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [],
+            "keyframe": "图纸特写，主梁截面被红笔划掉，旁边写小一号型号，页边有“按邓所意见”字样和鲜红所长章。",
+            "camera_movement": "static",
+            "action": "画面定格在红笔批注 → 镜头微微下压",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                17,
+                24
+              ]
+            },
+            "beat": "conflict",
+            "summary": "小满震惊邓自己签名",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "震惊，难以置信",
+                "pose_position": "画面中央，半身像，身体前倾"
+              }
+            ],
+            "keyframe": "唐小满近景，眼睛睁大，嘴巴微张，满脸震惊。",
+            "camera_movement": "static",
+            "action": "唐小满瞪大眼睛 → 倒吸一口气",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "他自己签的？他就这么不小心？",
+                "emotion": "震惊"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                17,
+                24
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚低沉解释非不小心",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "低沉，冷峻",
+                "pose_position": "画面中央，半身像，侧脸"
+              }
+            ],
+            "keyframe": "沈砚近景，眼神低沉而锐利，嘴唇微动。",
+            "camera_movement": "push_in",
+            "action": "沈砚抬眼 → 低沉开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "不是不小心。改的时候，他觉得这张纸永远不会有人再翻出来。",
+                "emotion": "低沉"
+              }
+            ],
+            "duration_sec": 6.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                17,
+                24
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚内心算钢材账",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "愤怒，压抑",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "沈砚特写，眉头紧锁，眼神中压着怒火，背景图纸虚化。",
+            "camera_movement": "static",
+            "action": "沈砚眼神收紧 → 咬肌绷紧",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "主梁改小一号，省下的钢材差不多四十吨。",
+                "emotion": "愤怒"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                17,
+                24
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚内心痛斥四十吨换危险连廊",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "愤怒，沉痛",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "沈砚特写，牙关紧咬，眼神沉痛而愤怒。",
+            "camera_movement": "push_in",
+            "action": "沈砚眼神更沉 → 呼吸加重",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "四十吨钢，换一条随时可能出事的连廊。",
+                "emotion": "愤怒"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                17,
+                24
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚拍照并收起原件",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "果断，冷静",
+                "pose_position": "画面中央，双手操作手机和图纸"
+              }
+            ],
+            "keyframe": "沈砚举手机对着图纸拍照，另一只手将原件卷起塞进图纸筒。",
+            "camera_movement": "static",
+            "action": "沈砚连拍 → 卷起原件塞入图纸筒",
+            "dialogues": [],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                17,
+                24
+              ]
+            },
+            "beat": "conflict",
+            "summary": "小满着急担心交差",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "着急，担忧",
+                "pose_position": "画面中央，半身像，面朝沈砚"
+              }
+            ],
+            "keyframe": "唐小满近景，眉头拧起，双手摊开，一脸着急。",
+            "camera_movement": "static",
+            "action": "唐小满上前一步 → 摊手发问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "砚哥，原件你要带走？那我明天怎么交差？",
+                "emotion": "着急"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                17,
+                24
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚决然让她推给自己",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "决然，坚定",
+                "pose_position": "画面中央，半身像，正面"
+              }
+            ],
+            "keyframe": "沈砚近景，目光坚定，语气决然。",
+            "camera_movement": "push_in",
+            "action": "沈砚直视小满 → 平静开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "你就说，是被我抢走的。",
+                "emotion": "决然"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S02-K12",
+            "order": 12,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                17,
+                24
+              ]
+            },
+            "beat": "transition",
+            "summary": "小满反对话音未落",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "反对，急切",
+                "pose_position": "画面中央，半身像，身体前倾"
+              }
+            ],
+            "keyframe": "唐小满近景，张口欲言，表情反对，手微微抬起。",
+            "camera_movement": "static",
+            "action": "唐小满张嘴 → 话被噎住",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "那怎么行——",
+                "emotion": "反对"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E03-S03",
+        "order": 3,
+        "location_id": "L05",
+        "time_of_day": "night",
+        "weather_lighting": "档案室灯光突然全亮，惨白刺眼",
+        "summary": "邓卫国突然出现，指责二人盗取资料，沈砚以签名反将一军，邓卫国放行但下令封板。",
+        "shots": [
+          {
+            "shot_id": "E03-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                25,
+                34
+              ]
+            },
+            "beat": "twist",
+            "summary": "灯全亮邓卫国出现在门口",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴沉，冷漠",
+                "pose_position": "画面门口中央，站立，手拎钥匙"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "警觉，骤惊",
+                "pose_position": "画面右侧，回头"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "惊恐",
+                "pose_position": "画面左侧，回头"
+              }
+            ],
+            "keyframe": "档案室惨白灯光全亮，门口站着邓卫国，手拎车钥匙，夹克敞开，脸发青。",
+            "camera_movement": "static",
+            "action": "灯光骤亮 → 两人回头，邓卫国站在门口",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                25,
+                34
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国阴沉点名唐小满",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴沉，威胁",
+                "pose_position": "画面中央，半身像，正面"
+              }
+            ],
+            "keyframe": "邓卫国近景仰拍，灯光下脸色发青，嘴角挂着阴冷的笑。",
+            "camera_movement": "push_in",
+            "action": "邓卫国迈步向前 → 阴沉开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "我就知道。唐小满，你一个实习生，胆子挺大啊。",
+                "emotion": "阴沉"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                25,
+                34
+              ]
+            },
+            "beat": "buildup",
+            "summary": "小满缩身后沈砚藏图纸筒",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "害怕，蜷缩",
+                "pose_position": "画面右侧，躲在沈砚身后"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "镇定，戒备",
+                "pose_position": "画面中央偏左，站立，手背在身后"
+              }
+            ],
+            "keyframe": "唐小满缩到沈砚身后，沈砚将图纸筒背到身后，两人面对邓卫国。",
+            "camera_movement": "static",
+            "action": "小满缩到沈砚身后 → 沈砚背手藏图纸筒",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                25,
+                34
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚冷静指出签名",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "冷静，坚定",
+                "pose_position": "画面中央，半身像，正面"
+              }
+            ],
+            "keyframe": "沈砚近景，目光冷静直视前方，嘴唇微动。",
+            "camera_movement": "static",
+            "action": "沈砚直视邓卫国 → 冷静开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "邓所长，这上面是您的字。",
+                "emotion": "冷静"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                25,
+                34
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国威胁反咬盗取资料",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "威胁，凶狠",
+                "pose_position": "画面中央，半身像，手指前方"
+              }
+            ],
+            "keyframe": "邓卫国近景仰拍，手指向前指，表情凶狠。",
+            "camera_movement": "push_in",
+            "action": "邓卫国抬手指向沈砚 → 逼近一步",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "我的字？深更半夜，一个停职人员，伙同实习生，私闯档案室，盗取技术资料。",
+                "emotion": "威胁"
+              }
+            ],
+            "duration_sec": 7.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                25,
+                34
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国逼问警察信谁",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "逼问，得意",
+                "pose_position": "画面中央，半身像，正面"
+              }
+            ],
+            "keyframe": "邓卫国近景仰拍，嘴角上扬，眼神逼问。",
+            "camera_movement": "static",
+            "action": "邓卫国微微歪头 → 逼问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "沈砚，你猜明天警察是信你，还是信我？",
+                "emotion": "逼问"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                25,
+                34
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚强硬回击让报警",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "强硬，无畏",
+                "pose_position": "画面中央，半身像，正面"
+              }
+            ],
+            "keyframe": "沈砚近景，眼神强硬，毫不退让。",
+            "camera_movement": "push_in",
+            "action": "沈砚迎上目光 → 强硬开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "那就报警。让警察看看，这张图上是谁的签名。",
+                "emotion": "强硬"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                35,
+                43
+              ]
+            },
+            "beat": "emotion",
+            "summary": "两人隔柜对视沈砚后背汗湿",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴沉，审视",
+                "pose_position": "画面左侧，站立停步"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "紧绷，强撑",
+                "pose_position": "画面右侧，站立对视"
+              }
+            ],
+            "keyframe": "三排铁皮柜之间，邓卫国停步，沈砚与他隔柜对视，沈砚后背衬衫被汗浸湿。",
+            "camera_movement": "static",
+            "action": "邓卫国脚步停住 → 两人隔柜对视",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                35,
+                43
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚内心怕被保安拦下",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "紧绷，孤注一掷",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "沈砚面部特写，额头渗汗，眼神紧绷，喉结微动。",
+            "camera_movement": "static",
+            "action": "沈砚咽口水 → 眼神死死盯住",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "只要他喊一声保安，我今晚就出不了这个门。",
+                "emotion": "紧绷"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                35,
+                43
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚内心赌邓不敢声张",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "紧绷，赌注",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "沈砚特写，眼神死死盯住前方，瞳孔微缩。",
+            "camera_movement": "push_in",
+            "action": "沈砚目光更紧 → 呼吸放缓",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "他在赌，赌邓卫国不敢把事情闹到明面上。",
+                "emotion": "紧绷"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                35,
+                43
+              ]
+            },
+            "beat": "twist",
+            "summary": "邓卫国假笑放行说一张纸而已",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "假笑，轻蔑",
+                "pose_position": "画面中央，半身像，摊手"
+              }
+            ],
+            "keyframe": "邓卫国脸上堆起假笑，摊了摊手，姿态故作轻松。",
+            "camera_movement": "static",
+            "action": "邓卫国沉默后笑了 → 摊手放行",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "行，你拿走。一张纸而已。",
+                "emotion": "假笑"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K12",
+            "order": 12,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                35,
+                43
+              ]
+            },
+            "beat": "buildup",
+            "summary": "邓卫国当面免提下令封板",
+            "shot_size": "close",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "命令，狠厉",
+                "pose_position": "画面中央偏右，举手机"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "警惕，不安",
+                "pose_position": "画面左前景，过肩背影"
+              }
+            ],
+            "keyframe": "邓卫国举着手机开免提，屏幕亮着，他对着电话下命令，沈砚在过肩前景。",
+            "camera_movement": "static",
+            "action": "邓卫国拨号开免提 → 对电话下令",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "老方，是我。云锦广场那条连廊，明天一早，先把吊顶封板做了。",
+                "emotion": "命令"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K13",
+            "order": 13,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                35,
+                43
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国狠厉要求全部封死",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "狠厉，阴毒",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "邓卫国特写仰拍，眼神狠厉，嘴唇对着手机话筒。",
+            "camera_movement": "push_in",
+            "action": "邓卫国压低声音 → 眼神发狠",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "对，全部封死，开业前谁也别想再看见那几道焊缝。",
+                "emotion": "狠厉"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K14",
+            "order": 14,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                35,
+                43
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国挂电话挑衅说无法证明改错",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "挑衅，得意",
+                "pose_position": "画面中央，半身像，正面"
+              }
+            ],
+            "keyframe": "邓卫国近景，放下手机，嘴角挂着挑衅的笑，一字一句。",
+            "camera_movement": "static",
+            "action": "邓卫国挂断电话 → 直视沈砚挑衅开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "图纸能证明我改了图。可只要连廊没塌，谁能证明我改错了？",
+                "emotion": "挑衅"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E03-S03-K15",
+            "order": 15,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                35,
+                43
+              ]
+            },
+            "beat": "transition",
+            "summary": "邓卫国让路沈砚攥筒走出",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴沉，不甘",
+                "pose_position": "画面左侧，侧身让路"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "紧绷，决然",
+                "pose_position": "画面中央偏右，迈步走出"
+              }
+            ],
+            "keyframe": "邓卫国阴沉着脸侧身让开门口，沈砚攥紧图纸筒大步走出档案室。",
+            "camera_movement": "follow",
+            "action": "邓卫国侧身让路 → 沈砚攥图纸筒走出",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

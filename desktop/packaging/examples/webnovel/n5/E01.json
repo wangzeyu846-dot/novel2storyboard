@@ -1,0 +1,1101 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E01",
+    "title": "图纸陷阱",
+    "source_chapters": [
+      1
+    ],
+    "synopsis": "邓卫国在会议室摔图纸质问签字，沈砚承认但指出图纸被改。邓卫国反咬并暗示系统记录不利，沈砚回忆账号被收走，意识到落入陷阱。邓卫国宣布停职，逼签失误说明。",
+    "scenes": [
+      {
+        "scene_id": "E01-S01",
+        "order": 1,
+        "location_id": "L02",
+        "time_of_day": "day",
+        "weather_lighting": "室内，空调冷光，白炽灯明亮",
+        "summary": "邓卫国当众摔图纸质问签字，沈砚承认后，邓卫国宣布事故严重性，会议室一片哗然。",
+        "shots": [
+          {
+            "shot_id": "E01-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                1,
+                3
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国把图纸摔在桌上，纸页滑到沈砚面前。",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴沉、压抑的怒意",
+                "pose_position": "画面左侧站立，右手刚甩出，身体前倾"
+              }
+            ],
+            "keyframe": "会议桌上一沓图纸被摔散，纸页滑向画面下方，一只手刚从图纸上方收回。",
+            "camera_movement": "push_in",
+            "action": "邓卫国摔下图纸 → 纸页滑出停在沈砚面前",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                1,
+                3
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国当众质问是谁签的字。",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "质问、压迫感",
+                "pose_position": "画面中央，身体微微前倾"
+              }
+            ],
+            "keyframe": "邓卫国俯视镜头，眉头紧锁，嘴微张正在质问，背景是模糊的会议室。",
+            "camera_movement": "static",
+            "action": "邓卫国厉声质问 → 保持逼视",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "这张图，是谁签的字？",
+                "emotion": "质问"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                5,
+                9
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚低头看到图签栏里自己的签名。",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平静、专注",
+                "pose_position": "画面下方，低头看向图纸"
+              }
+            ],
+            "keyframe": "图纸图签栏特写，“设计”一格清晰地签着“沈砚”二字，一只手指尖停在纸边。",
+            "camera_movement": "static",
+            "action": "沈砚低头 → 目光落在签名上",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                5,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚平静承认是自己签的字。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平静、坦然",
+                "pose_position": "画面中央，正面半身"
+              }
+            ],
+            "keyframe": "沈砚抬起头，目光平视前方，表情平静，嘴唇轻启。",
+            "camera_movement": "push_in",
+            "action": "沈砚抬头 → 平静开口承认",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "我签的。",
+                "emotion": "平静"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                5,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国冷笑，说敢认就好。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "冷笑、不怀好意",
+                "pose_position": "画面中央偏右，面部特写"
+              }
+            ],
+            "keyframe": "邓卫国嘴角勾起一抹冷笑，眼神锐利。",
+            "camera_movement": "static",
+            "action": "邓卫国冷笑 → 目光锁定沈砚",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "好，敢认就好。",
+                "emotion": "冷笑"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                5,
+                9
+              ]
+            },
+            "beat": "buildup",
+            "summary": "邓卫国转身面向满屋子的人。",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "严厉、掌控全场",
+                "pose_position": "画面左侧过肩视角，身体转向右侧"
+              },
+              {
+                "character_id": "C00",
+                "outfit_id": null,
+                "expression": "紧张、屏息",
+                "pose_position": "背景中三四个与会人员坐在会议桌两侧"
+              }
+            ],
+            "keyframe": "邓卫国侧身转向会议桌两侧，背景是模糊的与会人员。",
+            "camera_movement": "pan",
+            "action": "邓卫国转身 → 面向众人",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                5,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国宣布云锦广场连廊施工方报上来的问题。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "严厉、居高临下",
+                "pose_position": "画面中央，双手撑在桌面上"
+              }
+            ],
+            "keyframe": "邓卫国站在会议桌主位，双手撑桌，目光扫视全场。",
+            "camera_movement": "static",
+            "action": "邓卫国扫视众人 → 沉声宣布",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "大家都听见了。云锦广场空中连廊，施工方昨天报上来，",
+                "emotion": "严厉"
+              }
+            ],
+            "duration_sec": 5.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                5,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国指出跨中下挠超标、焊缝有裂纹。",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "严厉、咄咄逼人",
+                "pose_position": "画面中央，面部近景"
+              }
+            ],
+            "keyframe": "邓卫国面部近景，眉头紧皱，语气沉重，背景虚化。",
+            "camera_movement": "push_in",
+            "action": "邓卫国加重语气 → 逼近镜头",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "跨中下挠超了规范值，焊缝边上已经有裂纹了。",
+                "emotion": "严厉"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                5,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国愤怒强调离商场开业只剩五天。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "愤怒、焦急",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "邓卫国怒目圆睁，嘴唇用力，面部肌肉紧绷。",
+            "camera_movement": "static",
+            "action": "邓卫国怒声强调 → 目光如刀",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "离商场开业还有五天！",
+                "emotion": "愤怒"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                5,
+                9
+              ]
+            },
+            "beat": "emotion",
+            "summary": "会议室里众人一片吸气声。",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C00",
+                "outfit_id": null,
+                "expression": "震惊、紧张",
+                "pose_position": "画面中会议桌两侧分布着五六个与会人员，姿态各异"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "紧张、担忧",
+                "pose_position": "画面角落，手中握着笔，身体微缩"
+              }
+            ],
+            "keyframe": "会议桌两侧的与会人员纷纷倒吸凉气，有人低头，有人交换眼神。",
+            "camera_movement": "pan",
+            "action": "众人吸气 → 会议室气氛凝固",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E01-S02",
+        "order": 2,
+        "location_id": "L02",
+        "time_of_day": "day",
+        "weather_lighting": "室内，空调冷光，气氛凝固",
+        "summary": "沈砚指出图纸被改，邓卫国反咬并暗示系统记录不利，沈砚回忆起账号被收走，意识到落入陷阱。",
+        "shots": [
+          {
+            "shot_id": "E01-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚认真解释原设计荷载按规范上限计算。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "认真、坚持",
+                "pose_position": "画面中央，正面半身"
+              }
+            ],
+            "keyframe": "沈砚正面近景，目光坚定，双手轻放在桌面上。",
+            "camera_movement": "static",
+            "action": "沈砚开口解释 → 目光扫过众人",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "邓所，原设计的楼面活荷载我是按规范上限算的，主梁也是按这个选的。",
+                "emotion": "认真"
+              }
+            ],
+            "duration_sec": 7.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "twist",
+            "summary": "沈砚指出图纸后来被改过。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "认真、笃定",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "沈砚眼神锐利，嘴唇微抿，面部特写。",
+            "camera_movement": "push_in",
+            "action": "沈砚停顿 → 一字一句说出图纸被改",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "后来图纸被改过。",
+                "emotion": "认真"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国逼问是谁改的图纸。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "逼问、警惕",
+                "pose_position": "画面中央偏右，身体前倾"
+              }
+            ],
+            "keyframe": "邓卫国眯起眼睛，身体前倾，语气逼人。",
+            "camera_movement": "static",
+            "action": "邓卫国眯眼 → 逼问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "改过？谁改的？",
+                "emotion": "逼问"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "twist",
+            "summary": "沈砚直视邓卫国，说出“您改的”。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "直视、不卑不亢",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "沈砚目光如炬，直视前方，嘴唇刚刚闭合。",
+            "camera_movement": "static",
+            "action": "沈砚直视邓卫国 → 平静说出真相",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "您改的。",
+                "emotion": "直视"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "emotion",
+            "summary": "空气凝住，唐小满的笔掉在地上。",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "惊愕、不知所措",
+                "pose_position": "画面右下角，坐在角落，身体僵硬"
+              }
+            ],
+            "keyframe": "角落里的唐小满僵住，一支笔正从手中滑落，悬在半空。",
+            "camera_movement": "static",
+            "action": "唐小满手一松 → 笔脱手坠向地面",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "twist",
+            "summary": "邓卫国盯着沈砚三秒，忽然笑了。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "从阴沉转为假笑",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "邓卫国先面无表情，随后嘴角缓缓上扬，露出笑容。",
+            "camera_movement": "push_in",
+            "action": "邓卫国盯视 → 嘴角上扬笑出来",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国阴阳怪气地指责沈砚推卸责任。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴阳怪气、假笑",
+                "pose_position": "画面中央，双手摊开"
+              }
+            ],
+            "keyframe": "邓卫国摊开双手，脸上挂着假笑，目光扫向众人。",
+            "camera_movement": "static",
+            "action": "邓卫国摊手 → 阴阳怪气地说话",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "小沈啊小沈，你来院里五年，我老邓待你不薄吧？出了事往领导身上推，",
+                "emotion": "阴阳怪气"
+              }
+            ],
+            "duration_sec": 7.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国继续用职业操守施压。",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "轻蔑、施压",
+                "pose_position": "画面中央，微微俯身"
+              }
+            ],
+            "keyframe": "邓卫国俯视镜头，嘴角挂着冷笑，眼神轻蔑。",
+            "camera_movement": "static",
+            "action": "邓卫国俯视 → 冷笑收尾",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "这就是你的职业操守？",
+                "emotion": "阴阳怪气"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚坚持说自己有计算书。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "坚持、不退缩",
+                "pose_position": "画面中央，正面半身"
+              }
+            ],
+            "keyframe": "沈砚下颌微抬，目光坚定，毫不退让。",
+            "camera_movement": "static",
+            "action": "沈砚迎上目光 → 坚定开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "我有计算书。",
+                "emotion": "坚持"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国慢条斯理地说系统记录最后修改人是沈砚。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "慢条斯理、成竹在胸",
+                "pose_position": "画面中央偏右，坐在主位"
+              }
+            ],
+            "keyframe": "邓卫国双手交叉放在桌上，神态从容，目光斜视沈砚。",
+            "camera_movement": "push_in",
+            "action": "邓卫国交叉双手 → 慢悠悠说出系统记录",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "计算书？系统里的计算书，就是现在这版。最后修改人，沈砚。",
+                "emotion": "慢条斯理"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                13,
+                21
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国挑衅地让沈砚打开电脑给大家看。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "挑衅、得意",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "邓卫国挑眉，嘴角带着挑衅的笑意。",
+            "camera_movement": "static",
+            "action": "邓卫国挑眉 → 挑衅地发问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "你要不要现在打开电脑，给大家看看？",
+                "emotion": "慢条斯理"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K12",
+            "order": 12,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                22,
+                24
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚内心恍然，回忆起三个月前交接项目的事。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "恍然、失神",
+                "pose_position": "画面中央，面部近景"
+              }
+            ],
+            "keyframe": "沈砚眼神失焦，表情从坚定转为恍然，背景微微虚化。",
+            "camera_movement": "push_in",
+            "action": "沈砚目光微垂 → 陷入回忆",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "三个月前交接项目，邓卫国说要统一管理，",
+                "emotion": "恍然"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K13",
+            "order": 13,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                22,
+                24
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚回忆起邓卫国让所有人上交系统账号密码。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉重、警觉",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "沈砚瞳孔微缩，嘴唇紧抿，脸上浮现出被算计后的沉重。",
+            "camera_movement": "static",
+            "action": "沈砚瞳孔收缩 → 表情沉下来",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "让所里每个人都把系统账号密码报上去。",
+                "emotion": "恍然"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K14",
+            "order": 14,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                22,
+                24
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚意识到坑从那时候就挖好了。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉重、了然",
+                "pose_position": "画面中央，半身近景"
+              }
+            ],
+            "keyframe": "沈砚缓缓闭上眼睛，面部肌肉紧绷，背景是模糊的会议室。",
+            "camera_movement": "pull_out",
+            "action": "沈砚闭眼 → 镜头缓缓拉远",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "原来坑从那时候就挖好了。",
+                "emotion": "沉重"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E01-S03",
+        "order": 3,
+        "location_id": "L02",
+        "time_of_day": "day",
+        "weather_lighting": "室内，冷光，压抑",
+        "summary": "邓卫国宣布停职决定，将失误说明推到沈砚面前逼他签字。",
+        "shots": [
+          {
+            "shot_id": "E01-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                25,
+                27
+              ]
+            },
+            "beat": "transition",
+            "summary": "邓卫国挥挥手，像赶苍蝇一样。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "不耐烦、轻蔑",
+                "pose_position": "画面中央，右手抬起挥动"
+              }
+            ],
+            "keyframe": "邓卫国抬起右手，随意向外挥了挥，神态不耐烦。",
+            "camera_movement": "static",
+            "action": "邓卫国抬手 → 向外挥动",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                25,
+                27
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国宣布沈砚停职，要求签字认个人失误。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "公事公办、冷漠",
+                "pose_position": "画面中央偏右，站在主位"
+              }
+            ],
+            "keyframe": "邓卫国双手撑桌，公事公办的表情，目光落在沈砚方向。",
+            "camera_movement": "push_in",
+            "action": "邓卫国放下手 → 正式宣布停职决定",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "行了。院里研究过了，沈砚即日起停职，配合调查。你签个字，认个个人失误，",
+                "emotion": "公事公办"
+              }
+            ],
+            "duration_sec": 7.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                25,
+                27
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国说院里兜着，赔偿不用沈砚出。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "假意安抚、冷漠",
+                "pose_position": "画面中央，半身近景"
+              }
+            ],
+            "keyframe": "邓卫国微微侧头，语气像在施舍，眼神却毫无温度。",
+            "camera_movement": "static",
+            "action": "邓卫国侧头 → 语气放缓",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "院里替你兜着，赔偿不用你出。",
+                "emotion": "公事公办"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                25,
+                27
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国把失误说明推到沈砚面前。",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "不容拒绝",
+                "pose_position": "画面边缘，一只手刚从纸上移开"
+              }
+            ],
+            "keyframe": "一张纸被推到桌边，标题清晰可见：《关于云锦广场连廊设计失误的个人说明》。",
+            "camera_movement": "static",
+            "action": "邓卫国推纸 → 纸张滑到沈砚面前",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                25,
+                27
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国冷冷地逼沈砚签字保住执业资格。",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "冷冷、威胁",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "邓卫国微微俯身，目光冰冷，嘴唇轻启。",
+            "camera_movement": "push_in",
+            "action": "邓卫国俯身 → 冷冷逼视",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "签了，你还能保住执业资格。",
+                "emotion": "冷冷"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

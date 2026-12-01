@@ -1,0 +1,82 @@
+{
+  "scenes": [
+    {
+      "scene_id": "E02-S01",
+      "shots": [
+        {
+          "line_ids": [
+            "E02-L001",
+            "E02-L002"
+          ],
+          "beat": "setup",
+          "summary": "陈伯送来顾川留下的铁盒",
+          "shot_size": "medium",
+          "camera_angle": "eye_level",
+          "camera_movement": "static",
+          "keyframe": "晨光里林晚坐在窗边，陈伯双手递上一只旧铁盒",
+          "action": "陈伯敲门进来 → 递上铁盒",
+          "duration_sec": 5,
+          "characters": [
+            {
+              "character_id": "C01",
+              "expression": "憔悴",
+              "pose_position": "画面左侧，坐在窗边"
+            },
+            {
+              "character_id": "C03",
+              "expression": "恭敬",
+              "pose_position": "画面右侧，躬身站立"
+            }
+          ]
+        },
+        {
+          "line_ids": [
+            "E02-L003",
+            "E02-L004"
+          ],
+          "beat": "twist",
+          "summary": "铁盒里是顾川与陌生女人的旧照",
+          "shot_size": "close_up",
+          "camera_angle": "high",
+          "camera_movement": "push_in",
+          "keyframe": "打开的铁盒里躺着一张发黄的照片，照片上年轻的顾川和一个陌生女人在笑",
+          "action": "林晚打开铁盒 → 拿起照片翻到背面",
+          "duration_sec": 6,
+          "characters": [
+            {
+              "character_id": "C01",
+              "expression": "怔住",
+              "pose_position": "只见双手"
+            }
+          ]
+        },
+        {
+          "line_ids": [
+            "E02-L005",
+            "E02-L006"
+          ],
+          "beat": "emotion",
+          "summary": "林晚决定去找顾川",
+          "shot_size": "close",
+          "camera_angle": "low",
+          "camera_movement": "static",
+          "keyframe": "林晚合上铁盒站起身，晨光照在她脸上",
+          "action": "合上盖子 → 站起来",
+          "duration_sec": 4,
+          "characters": [
+            {
+              "character_id": "C01",
+              "expression": "坚定",
+              "pose_position": "画面中央，站立"
+            },
+            {
+              "character_id": "C03",
+              "expression": "担忧",
+              "pose_position": "画面边缘，站在门边"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

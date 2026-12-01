@@ -1,0 +1,300 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E01",
+  "scenes": [
+    {
+      "scene_id": "E01-S01",
+      "location_id": "L01",
+      "time_of_day": "day",
+      "weather_lighting": "阴天，光线昏暗",
+      "summary": "作者在未庄的屋子里思索如何为阿Q作传，为传的名目犯难，最终定下“正传”。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "作者坐在桌前，提笔悬空，眉头紧锁。桌上摊着几张白纸。",
+          "emotion": null,
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L001"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "要写阿Q，可这传的名目，该叫什么好？",
+          "emotion": "苦恼",
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他翻开一本书，手指点着目录上的“列传”“自传”“外传”等字样，逐一摇头。",
+          "emotion": null,
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L003"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "列传？阿Q不配。自传？我又不是他。",
+          "emotion": "无奈",
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L004"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他放下书，望向窗外，忽然一拍桌子。",
+          "emotion": null,
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L005"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "有了！就叫“正传”——闲话休题，言归正传！",
+          "emotion": "兴奋",
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L006"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他提笔在纸上写下“阿Q正传”四个字，随即又停住。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L007"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "可阿Q姓什么？我竟不知道。",
+          "emotion": "困惑",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L008"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S02",
+      "location_id": "L03",
+      "time_of_day": "day",
+      "weather_lighting": "午后，酒店内光线偏暗",
+      "summary": "阿Q在酒店喝酒，吹嘘自己与赵太爷是本家，旁人肃然起敬。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q坐在酒店长凳上，面前摆着两只空碗，已有醉意。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L009"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "远处传来锣声，铛铛作响。阿Q竖起耳朵。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L010"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "听见没？赵太爷的儿子进秀才了！",
+          "emotion": "得意",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L011"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "几个酒客转过头来。阿Q手舞足蹈，拍着胸脯。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L012"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "这于我也光采！我和赵太爷是本家！",
+          "emotion": "炫耀",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L013"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "细细排起来，我还比秀才长三辈呢！",
+          "emotion": "得意",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L014"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "旁听的人面面相觑，随即肃然起敬，有人点头。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L015"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S03",
+      "location_id": "L04",
+      "time_of_day": "day",
+      "weather_lighting": "次日，赵府厅堂，光线明亮",
+      "summary": "赵太爷怒斥阿Q，打他嘴巴，不许他姓赵。阿Q不敢抗辩，退出后被地保训斥。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q被地保带到赵府厅堂。赵太爷背着手站着，脸色铁青。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L016"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "赵太爷猛一转身，满脸涨红，指着阿Q的鼻子。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L017"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "阿Q，你这浑小子！你说我是你的本家么？",
+          "emotion": "愤怒",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L018"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q嘴唇动了动，没出声，脚往后挪了半步。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L019"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "赵太爷抢进几步，逼到阿Q面前。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L020"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "你敢胡说！我怎么会有你这样的本家？",
+          "emotion": "暴怒",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L021"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "你姓赵么？",
+          "emotion": "逼问",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L022"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q不开口，又想往后退。赵太爷跳过去，给了他一个嘴巴。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L023"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "你怎么会姓赵！——你那里配姓赵！",
+          "emotion": "咆哮",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L024"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q用手摸着左颊，不敢抗辩，和地保退了出去。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L025"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S04",
+      "location_id": "L08",
+      "time_of_day": "day",
+      "weather_lighting": "赵府门外，阴天",
+      "summary": "地保在门外训斥阿Q，阿Q谢了二百文酒钱，众人议论阿Q荒唐。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "地保把阿Q拉到墙角，板着脸训斥。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L026"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C13",
+          "text": "你太荒唐！自己去招打！",
+          "emotion": "训斥",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L027"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q低头摸着脸，从怀里掏出钱，数了二百文递给地保。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L028"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "地保爷，您拿好。",
+          "emotion": "讨好",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L029"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "地保收了钱，哼了一声走了。旁边几个闲人交头接耳。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L030"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "知道的人都说阿Q太荒唐，自己去招打；他大约未必姓赵。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L031"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q站在原地，摸着左颊，眼神茫然。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L032"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

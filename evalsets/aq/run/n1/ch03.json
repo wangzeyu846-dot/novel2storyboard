@@ -1,0 +1,179 @@
+{
+  "format_version": "0.1",
+  "chapter": 3,
+  "summary": "阿Q因被赵太爷打而出了名，大家仿佛格外尊敬他。春天某日，他先与王胡比赛捉虱子，因不如王胡而骂人，反被王胡打，感到生平第一件屈辱。随后遇见假洋鬼子，因骂“秃儿”被其用哭丧棒打，成为第二件屈辱。最后他欺负小尼姑，在酒店众人的笑声中得意起来，忘却了所有屈辱。",
+  "plot_points": [
+    {
+      "summary": "阿Q因被赵太爷打而出了名，大家仿佛格外尊敬他。",
+      "paragraphs": [
+        1,
+        4
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P03-01",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q在墙根与王胡并坐捉虱子，因自己捉得少而心生不平。",
+      "paragraphs": [
+        5,
+        7
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "王胡"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-02",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q骂王胡，王胡回骂，阿Q先动手，反被王胡抓住碰头，跌出六尺远。",
+      "paragraphs": [
+        8,
+        16
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "王胡"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-03",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q感到生平第一件屈辱，并怀疑因皇帝停考赵家威风减弱。",
+      "paragraphs": [
+        17,
+        18
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-04",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q看到假洋鬼子走来，心里咒骂，并低声骂出“秃儿”。",
+      "paragraphs": [
+        19,
+        22
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "假洋鬼子"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-05",
+      "chapter": 3
+    },
+    {
+      "summary": "假洋鬼子用哭丧棒打阿Q，阿Q分辩说骂的是孩子，仍被打，感到第二件屈辱。",
+      "paragraphs": [
+        23,
+        26
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "假洋鬼子"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-06",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q遇见小尼姑，为泄愤而调戏她，酒店里的人大笑，阿Q得意忘形。",
+      "paragraphs": [
+        27,
+        40
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小尼姑",
+        "酒店里的人"
+      ],
+      "location": "酒店",
+      "plot_point_id": "P03-07",
+      "chapter": 3
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "阿Q",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的流浪雇农，精神胜利法典型，欺软怕硬。"
+    },
+    {
+      "name": "赵太爷",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的权势人物，曾打阿Q。"
+    },
+    {
+      "name": "王胡",
+      "aliases": [
+        "王癞胡"
+      ],
+      "appearance_quotes": [
+        "这王胡，又癞又胡，别人都叫他王癞胡，阿Q却删去了一个癞字，然而非常渺视他。"
+      ],
+      "notes": "有络腮胡子，阿Q看不起他，却被他打。"
+    },
+    {
+      "name": "假洋鬼子",
+      "aliases": [
+        "钱太爷的大儿子",
+        "里通外国的人"
+      ],
+      "appearance_quotes": [
+        "他先前跑上城里去进洋学堂，不知怎么又跑到东洋去了，半年之后他回到家里来，腿也直了，辫子也不见了"
+      ],
+      "notes": "钱太爷的大儿子，剪了辫子，被阿Q厌恶。"
+    },
+    {
+      "name": "小尼姑",
+      "aliases": [
+        "伊"
+      ],
+      "appearance_quotes": [],
+      "notes": "静修庵的尼姑，被阿Q调戏。"
+    },
+    {
+      "name": "酒店里的人",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "看客，嘲笑阿Q和小尼姑。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "未庄",
+      "description_quotes": []
+    },
+    {
+      "name": "未庄街头",
+      "description_quotes": [
+        "在墙根的日光下"
+      ]
+    },
+    {
+      "name": "酒店",
+      "description_quotes": []
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

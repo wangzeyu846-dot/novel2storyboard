@@ -1,0 +1,201 @@
+[
+  {
+    "identity": {
+      "dataset_name": "aq",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n1",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_aq",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e0e4a1299efe38d5fdd932a2b5ae3fe8090cd0ad86445da597396e3cb51755ec",
+    "private_source_size_bytes": 110840,
+    "variant": "rubric_v2_repeat",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n1/ch06",
+        "status": "ok",
+        "scores": {
+          "accuracy": 4,
+          "completeness": 5
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_aq-rubric_v2_repeat-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "aq",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n2",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_aq",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e0e4a1299efe38d5fdd932a2b5ae3fe8090cd0ad86445da597396e3cb51755ec",
+    "private_source_size_bytes": 110840,
+    "variant": "rubric_v2_repeat",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n2/bible_draft",
+        "status": "ok",
+        "scores": {
+          "basis_honesty": 2
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_aq-rubric_v2_repeat-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "aq",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n3",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_aq",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e0e4a1299efe38d5fdd932a2b5ae3fe8090cd0ad86445da597396e3cb51755ec",
+    "private_source_size_bytes": 110840,
+    "variant": "rubric_v2_repeat",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n3/plan_draft",
+        "status": "ok",
+        "scores": {
+          "hook_boundary": 5,
+          "hook_concrete": 2,
+          "selection": 3,
+          "synopsis_facts": 5
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_aq-rubric_v2_repeat-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "aq",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n4",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_aq",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e0e4a1299efe38d5fdd932a2b5ae3fe8090cd0ad86445da597396e3cb51755ec",
+    "private_source_size_bytes": 110840,
+    "variant": "rubric_v2_repeat",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n4/E05",
+        "status": "ok",
+        "scores": {
+          "faithful": 5,
+          "narration": 5,
+          "playable": 5
+        },
+        "program": {
+          "dialogue_chars_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n4/E08",
+        "status": "ok",
+        "scores": {
+          "faithful": 5,
+          "narration": 5,
+          "playable": 5
+        },
+        "program": {
+          "dialogue_chars_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_aq-rubric_v2_repeat-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "aq",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n5",
+      "rubric_version": 3,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_aq",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e0e4a1299efe38d5fdd932a2b5ae3fe8090cd0ad86445da597396e3cb51755ec",
+    "private_source_size_bytes": 110840,
+    "variant": "rubric_v2_repeat",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n5/E06",
+        "status": "ok",
+        "scores": {
+          "drawable": 3,
+          "faithful": 4,
+          "one_beat": 3
+        },
+        "program": {
+          "duration_in_target": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "shots_in_target": {
+            "numerator": 1,
+            "denominator": 1
+          }
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_aq-rubric_v2_repeat-judge"
+    ]
+  }
+]

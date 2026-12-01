@@ -1,0 +1,44 @@
+# 密钥（绝不能提交）
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# 本机的流水线配置（从 n2s.example.toml 复制而来）
+n2s.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-linux/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+.uv-cache/
+
+# 桌面依赖与构建产物只在 Mac 上生成
+desktop/node_modules/
+desktop/dist/
+desktop/dist-electron/
+desktop/.npm-cache/
+desktop/test-results/
+desktop/build/
+desktop/release/
+desktop/.builder-cache/
+
+# Claude Code 沙箱在项目目录生成的占位文件
+.claude/
+.mcp.json
+
+# 运行产物（每次流水线运行的中间结果，可能含小说原文与模型输出）
+runs/
+# 评测运行记录（实验输出，不提交）
+evalruns/
+
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/

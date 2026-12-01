@@ -1,0 +1,28 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E07",
+  "scenes": [
+    {
+      "scene_id": "E07-S01",
+      "location_id": "L01",
+      "time_of_day": "day",
+      "weather_lighting": null,
+      "summary": "【待人工补充】",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "【待人工补充】阿Q受传统思想影响，认为应有女人，但观念矛盾。",
+          "emotion": null,
+          "plot_point_id": "P04-02",
+          "line_id": "E07-L001"
+        }
+      ]
+    }
+  ],
+  "degraded": true,
+  "issues": [
+    "模型连续 3 次输出不合格，已降级为保底结果，需要人工处理",
+    "scenes[1].lines[22].text：这句台词有 31 个字，超过单句上限 30 个字，请拆成多句"
+  ]
+}

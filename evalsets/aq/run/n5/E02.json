@@ -1,0 +1,584 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E02",
+    "title": "精神胜利法",
+    "source_chapters": [
+      2
+    ],
+    "synopsis": "阿Q无固定职业，做短工为生，因“真能做”的赞扬而高兴。闲人犯他癞疮疤的忌讳，他怒目而视，被打后以“儿子打老子”自我安慰。",
+    "scenes": [
+      {
+        "scene_id": "E02-S01",
+        "order": 1,
+        "location_id": "L01",
+        "time_of_day": "day",
+        "weather_lighting": "日头高照，土墙下晒着太阳",
+        "summary": "阿Q在未庄做短工，有人夸他“真能做”，他得意起来。",
+        "shots": [
+          {
+            "shot_id": "E02-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                3,
+                3
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q光膀子站土墙边，手攥汗巾。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "木然，略带期待",
+                "pose_position": "画面中央偏左，侧身站立，双手垂在身前"
+              }
+            ],
+            "keyframe": "阿Q瘦骨伶仃地站在土墙边，光着膀子，手里攥着一条汗巾，日头照在土墙上。",
+            "camera_movement": "static",
+            "action": "阿Q站在墙边 → 攥紧汗巾",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                3,
+                3
+              ]
+            },
+            "beat": "buildup",
+            "summary": "光头老头子称赞阿Q真能做。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "称赞，笑",
+                "pose_position": "画面右侧近景，面朝左，竖起大拇指"
+              }
+            ],
+            "keyframe": "光头老头子咧嘴笑着，朝阿Q方向竖起大拇指，背景是土墙和几个模糊人影。",
+            "camera_movement": "push_in",
+            "action": "光头老头子张嘴笑 → 竖起大拇指",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "阿Q真能做！",
+                "emotion": "称赞"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                3,
+                3
+              ]
+            },
+            "beat": "buildup",
+            "summary": "旁人交换眼色偷笑，阿Q得意搭汗巾。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "咧嘴得意",
+                "pose_position": "画面左侧，面朝右，汗巾搭上肩"
+              }
+            ],
+            "keyframe": "旁边几个人挤眉弄眼偷笑，阿Q咧开嘴，把汗巾往肩上一搭。",
+            "camera_movement": "pan",
+            "action": "旁人交换眼色偷笑 → 阿Q咧嘴搭汗巾",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                3,
+                3
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q内心欢喜，重复“真能做”。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "欢喜，陶醉",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "阿Q的脸部特写，眼睛发亮，嘴角上扬，沉浸在欢喜中。",
+            "camera_movement": "push_in",
+            "action": "阿Q眼神放空 → 嘴角翘起",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "真能做！他说我真能做！",
+                "emotion": "欢喜"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                3,
+                3
+              ]
+            },
+            "beat": "transition",
+            "summary": "阿Q挺胸又懒洋洋靠回墙根晒太阳。",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "满足，懒散",
+                "pose_position": "画面中央，靠墙半蹲，眯眼"
+              }
+            ],
+            "keyframe": "阿Q挺起胸膛，随即懒洋洋地靠回土墙根，眯着眼，阳光洒在身上。",
+            "camera_movement": "pull_out",
+            "action": "阿Q挺胸 → 靠回墙根眯眼",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E02-S02",
+        "order": 2,
+        "location_id": "L08",
+        "time_of_day": "day",
+        "weather_lighting": "日光白晃晃，照得土路发亮",
+        "summary": "闲人故意拿阿Q的癞疮疤开玩笑，阿Q怒目而视，闲人不怕，反而动手打他。",
+        "shots": [
+          {
+            "shot_id": "E02-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                6,
+                9
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q走在街上，闲人迎面假装吃惊。",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平常，微愣",
+                "pose_position": "画面左侧，朝右走"
+              }
+            ],
+            "keyframe": "阿Q走在土路上，几个闲人迎面走来，一见他便瞪眼张嘴假装吃惊。",
+            "camera_movement": "track",
+            "action": "阿Q迎面走 → 闲人停步假装吃惊",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                6,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "王胡戏弄说“亮起来了”。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "戏弄，坏笑",
+                "pose_position": "画面右侧近景，面朝左，手指前方"
+              }
+            ],
+            "keyframe": "王胡歪着嘴笑，手指向阿Q的头，眼神戏弄。",
+            "camera_movement": "push_in",
+            "action": "王胡抬手一指 → 咧嘴笑",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "哙，亮起来了。",
+                "emotion": "戏弄"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                6,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q猛地站住，疤通红瞪圆眼。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "愤怒，瞪眼",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "阿Q的脸部特写，癞疮疤通红，双眼瞪圆，嘴唇紧抿。",
+            "camera_movement": "static",
+            "action": "阿Q猛地站住 → 瞪圆眼睛",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                6,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "王胡继续嘲笑“保险灯”。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "嘲笑，得意",
+                "pose_position": "画面右侧中景，面朝左，手指前方"
+              }
+            ],
+            "keyframe": "王胡指着阿Q的头哈哈大笑，身后闲人跟着笑。",
+            "camera_movement": "static",
+            "action": "王胡大笑 → 手指阿Q",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "原来有保险灯在这里！",
+                "emotion": "嘲笑"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                10,
+                12
+              ]
+            },
+            "beat": "buildup",
+            "summary": "闲人围上来，阿Q憋出一句话。",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "嘴硬，窘迫",
+                "pose_position": "画面中央，仰头看周围"
+              }
+            ],
+            "keyframe": "闲人们围拢过来，阿Q被围在中间，嘴唇翕动，神情又怒又窘。",
+            "camera_movement": "push_in",
+            "action": "闲人围拢 → 阿Q嘴唇动了动",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                10,
+                12
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q嘴硬说“你还不配”。",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "嘴硬，心虚",
+                "pose_position": "画面中央，仰拍面部"
+              }
+            ],
+            "keyframe": "阿Q仰起脸，嘴硬地挤出话来，眼神却有些发虚。",
+            "camera_movement": "static",
+            "action": "阿Q仰脸 → 嘴硬开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "你还不配……",
+                "emotion": "嘴硬"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                10,
+                12
+              ]
+            },
+            "beat": "conflict",
+            "summary": "王胡揪住阿Q辫子往墙上碰头。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "凶狠",
+                "pose_position": "画面右侧，揪辫子前推"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "痛苦，龇牙",
+                "pose_position": "画面左侧，被拽向墙"
+              }
+            ],
+            "keyframe": "王胡一手揪住阿Q的黄辫子，把阿Q的头往墙上撞，阿Q身体歪斜。",
+            "camera_movement": "follow",
+            "action": "王胡揪辫子 → 阿Q头撞墙",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                10,
+                12
+              ]
+            },
+            "beat": "transition",
+            "summary": "闲人满意离去，阿Q靠墙揉额头。",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "茫然，疼痛",
+                "pose_position": "画面中央，靠墙站立"
+              }
+            ],
+            "keyframe": "闲人们心满意足地走远，阿Q靠着墙站立，一手揉着额头。",
+            "camera_movement": "pull_out",
+            "action": "闲人散去 → 阿Q揉额头",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                10,
+                12
+              ]
+            },
+            "beat": "twist",
+            "summary": "阿Q内心自我安慰“儿子打老子”。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "自我安慰，得意",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "阿Q揉着额头，眼神从茫然转为自我安慰的得意。",
+            "camera_movement": "push_in",
+            "action": "阿Q揉额头 → 眼神一亮",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "我总算被儿子打了。",
+                "emotion": "自我安慰"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                10,
+                12
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q感慨世界不像样。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "感慨，故作深沉",
+                "pose_position": "画面中央近景，侧头"
+              }
+            ],
+            "keyframe": "阿Q摇头晃脑，一副感慨模样，额头还红着。",
+            "camera_movement": "static",
+            "action": "阿Q摇头 → 叹气",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "现在的世界真不像样……",
+                "emotion": "感慨"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                10,
+                12
+              ]
+            },
+            "beat": "transition",
+            "summary": "阿Q拍土，心满意足得胜般走开。",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "心满意足，得胜",
+                "pose_position": "画面中央，迈步向远处走"
+              }
+            ],
+            "keyframe": "阿Q拍拍身上的土，挺起胸，迈步走开，脸上带着得胜的笑。",
+            "camera_movement": "pull_out",
+            "action": "阿Q拍土 → 挺胸走开",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

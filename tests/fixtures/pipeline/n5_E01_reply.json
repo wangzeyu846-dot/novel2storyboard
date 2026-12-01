@@ -1,0 +1,209 @@
+{
+  "scenes": [
+    {
+      "scene_id": "E01-S01",
+      "shots": [
+        {
+          "line_ids": [
+            "E01-L001"
+          ],
+          "beat": "setup",
+          "summary": "林晚冒雨回到老宅走廊",
+          "shot_size": "long",
+          "camera_angle": "eye_level",
+          "camera_movement": "follow",
+          "keyframe": "昏暗的走廊里，林晚提着滴水的伞走来，肩头湿了一片",
+          "action": "林晚收伞 → 沿走廊向前走",
+          "duration_sec": 3,
+          "characters": [
+            {
+              "character_id": "C01",
+              "expression": "疲惫",
+              "pose_position": "画面中央，正面走来"
+            }
+          ]
+        },
+        {
+          "line_ids": [
+            "E01-L002",
+            "E01-L003"
+          ],
+          "beat": "buildup",
+          "summary": "林晚发现边柜上的信",
+          "shot_size": "close",
+          "camera_angle": "eye_level",
+          "camera_movement": "push_in",
+          "keyframe": "边柜上压着一只没封口的信封，林晚停在柜前低头看着",
+          "action": "林晚停步 → 目光落在信封上",
+          "duration_sec": 5,
+          "characters": [
+            {
+              "character_id": "C01",
+              "expression": "震惊",
+              "pose_position": "画面右侧，侧脸低头"
+            }
+          ]
+        },
+        {
+          "line_ids": [
+            "E01-L004",
+            "E01-L005"
+          ],
+          "beat": "emotion",
+          "summary": "林晚读信后攥紧信纸",
+          "shot_size": "close_up",
+          "camera_angle": "high",
+          "camera_movement": "static",
+          "keyframe": "林晚发抖的手把信纸攥成一团",
+          "action": "抽出信纸 → 手发抖 → 攥进掌心",
+          "duration_sec": 4,
+          "characters": [
+            {
+              "character_id": "C01",
+              "expression": "压抑的愤怒",
+              "pose_position": "只见双手和下半张脸"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S02",
+      "shots": [
+        {
+          "line_ids": [
+            "E01-L006"
+          ],
+          "beat": "setup",
+          "summary": "顾川独坐在昏暗的书房",
+          "shot_size": "long",
+          "camera_angle": "eye_level",
+          "camera_movement": "static",
+          "keyframe": "只亮着绿罩台灯的书房，顾川背对门坐在书桌前",
+          "action": "无明显动作",
+          "duration_sec": 3,
+          "characters": [
+            {
+              "character_id": "C02",
+              "expression": "看不到表情",
+              "pose_position": "画面中央偏右，背影"
+            }
+          ]
+        },
+        {
+          "line_ids": [
+            "E01-L007",
+            "E01-L008"
+          ],
+          "beat": "conflict",
+          "summary": "林晚拍下信纸质问顾川",
+          "shot_size": "close",
+          "camera_angle": "low",
+          "camera_movement": "push_in",
+          "keyframe": "林晚站在桌边逆光处，一只手按着拍在桌上的信纸，盯着顾川的背影",
+          "action": "林晚把信纸拍在桌上 → 俯视顾川",
+          "duration_sec": 6,
+          "characters": [
+            {
+              "character_id": "C01",
+              "expression": "压抑的愤怒",
+              "pose_position": "画面左侧，站立"
+            },
+            {
+              "character_id": "C02",
+              "expression": "看不到表情",
+              "pose_position": "画面右侧，背对镜头坐着"
+            }
+          ]
+        },
+        {
+          "line_ids": [
+            "E01-L009",
+            "E01-L010"
+          ],
+          "beat": "conflict",
+          "summary": "顾川转身承认",
+          "shot_size": "medium",
+          "camera_angle": "eye_level",
+          "camera_movement": "static",
+          "keyframe": "顾川半转过身，台灯照亮他半边脸",
+          "action": "肩膀一僵 → 缓缓转身",
+          "duration_sec": 4,
+          "characters": [
+            {
+              "character_id": "C02",
+              "expression": "沉重",
+              "pose_position": "画面中央，坐姿半转身"
+            }
+          ]
+        },
+        {
+          "line_ids": [
+            "E01-L011"
+          ],
+          "beat": "conflict",
+          "summary": "林晚要他亲口说清楚",
+          "shot_size": "close",
+          "camera_angle": "eye_level",
+          "camera_movement": "static",
+          "keyframe": "林晚直视镜头方向，眼眶发红但没有流泪",
+          "action": "林晚盯着顾川，一动不动",
+          "duration_sec": 4,
+          "characters": [
+            {
+              "character_id": "C01",
+              "expression": "冷而倔强",
+              "pose_position": "画面中央，正面"
+            }
+          ]
+        },
+        {
+          "line_ids": [
+            "E01-L012",
+            "E01-L013"
+          ],
+          "beat": "twist",
+          "summary": "顾川请求给他一个晚上",
+          "shot_size": "close",
+          "camera_angle": "eye_level",
+          "camera_movement": "push_in",
+          "keyframe": "顾川低着头，窗外的雨打在玻璃上",
+          "action": "长久沉默 → 抬头开口",
+          "duration_sec": 6,
+          "characters": [
+            {
+              "character_id": "C02",
+              "expression": "疲惫",
+              "pose_position": "画面左侧，侧脸"
+            }
+          ]
+        },
+        {
+          "line_ids": [
+            "E01-L014"
+          ],
+          "beat": "transition",
+          "summary": "林晚转身离开书房",
+          "shot_size": "long",
+          "camera_angle": "eye_level",
+          "camera_movement": "pull_out",
+          "keyframe": "林晚的背影走向门口，顾川坐在原地望着她",
+          "action": "林晚转身 → 走出书房",
+          "duration_sec": 4,
+          "characters": [
+            {
+              "character_id": "C01",
+              "expression": "决绝",
+              "pose_position": "画面右侧，背影走远"
+            },
+            {
+              "character_id": "C02",
+              "expression": "失落",
+              "pose_position": "画面左侧，坐着"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

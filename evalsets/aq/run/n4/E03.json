@@ -1,0 +1,202 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E03",
+  "scenes": [
+    {
+      "scene_id": "E03-S01",
+      "location_id": "L01",
+      "time_of_day": "day",
+      "weather_lighting": "日头高照，土墙根下明晃晃的",
+      "summary": "闲人揪住阿Q的黄辫子，逼他自认“人打畜生”，阿Q改口“打虫豸”，仍被碰了响头，却以“第一个自轻自贱”自慰。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "未庄的土墙根下，几个闲人围住阿Q，其中一个一把揪住阿Q的黄辫子。",
+          "emotion": null,
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L001"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "撒手！这成什么样子！",
+          "emotion": "恼怒",
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "闲人不放，反而把辫子往上一提。阿Q歪着头，两只手都捏住了自己的辫根。",
+          "emotion": null,
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L003"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "阿Q，这不是儿子打老子，是人打畜生。自己说，人打畜生！",
+          "emotion": "得意",
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L004"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q眼珠一转，连忙陪笑。",
+          "emotion": null,
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L005"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "打虫豸，好不好？我是虫豸——还不放么？",
+          "emotion": "讨饶",
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L006"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "闲人并不放，仍旧在就近什么地方给他碰了五六个响头，这才心满意足地得胜走了。",
+          "emotion": null,
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L007"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q揉着额头，不到十秒钟，也心满意足地得胜走了。",
+          "emotion": null,
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L008"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "我是第一个能够自轻自贱的人！状元不也是第一个么？",
+          "emotion": "得意",
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L009"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "你算是什么东西！",
+          "emotion": "不屑",
+          "plot_point_id": "P02-07",
+          "line_id": "E03-L010"
+        }
+      ]
+    },
+    {
+      "scene_id": "E03-S02",
+      "location_id": "L01",
+      "time_of_day": "night",
+      "weather_lighting": "赛神夜，戏台锣鼓喧天，赌摊灯火通明",
+      "summary": "未庄赛神的晚上，阿Q在赌摊赢钱，兴高采烈之际人群打架，赌摊消失，洋钱不见，他第一次感到失败的苦痛。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "未庄赛神的晚上，戏台左近摆着许多赌摊。阿Q蹲在一个赌摊前，眼睛发亮。",
+          "emotion": null,
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L011"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "做戏的锣鼓，在阿Q耳朵里仿佛在十里之外；他只听得桩家的歌唱了。",
+          "emotion": null,
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L012"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q赢而又赢，铜钱变成角洋，角洋变成大洋，大洋又成了叠。",
+          "emotion": null,
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L013"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "天门两块！",
+          "emotion": "兴奋",
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L014"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "突然，不知谁和谁为什么打起架来。骂声、打声、脚步声混成一片。",
+          "emotion": null,
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L015"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q被推倒在地，昏头昏脑。等他爬起来，赌摊不见了，人们也不见了。",
+          "emotion": null,
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L016"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q摸摸身上，有几处很似乎有些痛。他如有所失地走进土谷祠。",
+          "emotion": null,
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L017"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q定一定神，伸手往怀里一摸，空了。他瞪大眼睛。",
+          "emotion": null,
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L018"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "很白很亮的一堆洋钱！而且是他的——现在不见了！",
+          "emotion": "痛惜",
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L019"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "说是算被儿子拿去了罢，总还是忽忽不乐。",
+          "emotion": "沮丧",
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L020"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "说自己是虫豸罢，也还是忽忽不乐。",
+          "emotion": "沮丧",
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L021"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q蹲在土谷祠的角落里，抱着头，第一次露出痛苦的神色。",
+          "emotion": null,
+          "plot_point_id": "P02-09",
+          "line_id": "E03-L022"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

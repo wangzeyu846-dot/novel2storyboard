@@ -1,0 +1,133 @@
+{
+  "format_version": "0.1",
+  "chapter": 5,
+  "summary": "沈砚和唐小满检测连廊，发现下挠加剧、焊缝贯穿裂纹、钢板厚度不合格，推断图纸被改且钢材被换。方建明透露钢材是邓卫国介绍的供应商，并愿提供证据。沈砚整理报告，苏晴约他明早到院长办公室对质，并提醒韩振东有证据称沈砚撒谎，让他带上父亲的名字。",
+  "plot_points": [
+    {
+      "summary": "沈砚和唐小满在连廊检测，发现下挠又增六毫米。",
+      "paragraphs": [
+        1,
+        7
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "连廊",
+      "plot_point_id": "P05-01",
+      "chapter": 5
+    },
+    {
+      "summary": "沈砚发现焊缝贯穿裂纹和钢板厚度不足，推断图纸被改、钢材被换。",
+      "paragraphs": [
+        8,
+        15
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "连廊",
+      "plot_point_id": "P05-02",
+      "chapter": 5
+    },
+    {
+      "summary": "方建明透露钢材是邓卫国介绍的供应商，并愿提供证据。",
+      "paragraphs": [
+        16,
+        23
+      ],
+      "importance": "core",
+      "characters": [
+        "方建明",
+        "沈砚"
+      ],
+      "location": "脚手架下",
+      "plot_point_id": "P05-03",
+      "chapter": 5
+    },
+    {
+      "summary": "沈砚整理出完整报告，决心揭露真相。",
+      "paragraphs": [
+        24,
+        27
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P05-04",
+      "chapter": 5
+    },
+    {
+      "summary": "苏晴约沈砚明早到院长办公室对质，并转告韩振东的警告。",
+      "paragraphs": [
+        28,
+        35
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "苏晴"
+      ],
+      "location": null,
+      "plot_point_id": "P05-05",
+      "chapter": 5
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "沈砚",
+      "aliases": [
+        "砚哥",
+        "沈工"
+      ],
+      "appearance_quotes": [],
+      "notes": "结构工程师，负责连廊检测，决心揭露偷工减料。"
+    },
+    {
+      "name": "唐小满",
+      "aliases": [
+        "小满"
+      ],
+      "appearance_quotes": [
+        "脸冻得红通通的"
+      ],
+      "notes": "沈砚的助手，参与现场检测。"
+    },
+    {
+      "name": "方建明",
+      "aliases": [
+        "方经理"
+      ],
+      "appearance_quotes": [],
+      "notes": "包工头，因钢材问题良心不安，愿提供证据。"
+    },
+    {
+      "name": "苏晴",
+      "aliases": [
+        "苏总监",
+        "苏总"
+      ],
+      "appearance_quotes": [],
+      "notes": "沈砚的盟友，安排对质会议。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "连廊",
+      "description_quotes": [
+        "连廊上的风比地面大得多。"
+      ]
+    },
+    {
+      "name": "脚手架下",
+      "description_quotes": []
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

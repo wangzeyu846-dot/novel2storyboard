@@ -1,0 +1,112 @@
+# 评测样本清单（任务 11，2026-11-19）
+# 标签口径：一集对应原文 > 800 字为“原文长”、< 600 字为“原文短”（目标 500～800，ADR-017）；
+# 剧本台词 > 250 字为“对白多”、< 120 字为“对白少”（目标 150～250）；
+# “降级”= 这一集的剧本或分镜重试用尽、用了保底结果，评测里照样评（它是流程真实交出去的东西）。
+
+[[samples]]
+key = "n1/ch01"
+tags = ["序言", "作者议论多"]
+
+[[samples]]
+key = "n1/ch02"
+tags = []
+
+[[samples]]
+key = "n1/ch03"
+tags = []
+
+[[samples]]
+key = "n1/ch04"
+tags = []
+
+[[samples]]
+key = "n1/ch05"
+tags = []
+
+[[samples]]
+key = "n1/ch06"
+tags = []
+
+[[samples]]
+key = "n1/ch07"
+tags = []
+
+[[samples]]
+key = "n1/ch08"
+tags = []
+
+[[samples]]
+key = "n1/ch09"
+tags = []
+
+[[samples]]
+key = "n2/bible_draft"
+tags = ["全书"]
+
+[[samples]]
+key = "n3/plan_draft"
+tags = ["全书", "Prompt 第 4 版"]
+
+[[samples]]
+key = "n4/E01"
+tags = ["开篇", "序言改编", "原文长"]
+
+[[samples]]
+key = "n4/E02"
+tags = ["原文长", "对白少"]
+
+[[samples]]
+key = "n4/E03"
+tags = []
+
+[[samples]]
+key = "n4/E04"
+tags = ["跨章节", "原文短"]
+
+[[samples]]
+key = "n4/E05"
+tags = ["原文长"]
+
+[[samples]]
+key = "n4/E06"
+tags = []
+
+[[samples]]
+key = "n4/E07"
+tags = ["降级", "原文长"]
+
+[[samples]]
+key = "n4/E08"
+tags = ["原文短", "对白少"]
+
+[[samples]]
+key = "n5/E01"
+tags = ["开篇", "序言改编", "原文长"]
+
+[[samples]]
+key = "n5/E02"
+tags = ["原文长", "对白少"]
+
+[[samples]]
+key = "n5/E03"
+tags = []
+
+[[samples]]
+key = "n5/E04"
+tags = ["跨章节", "原文短"]
+
+[[samples]]
+key = "n5/E05"
+tags = ["原文长"]
+
+[[samples]]
+key = "n5/E06"
+tags = []
+
+[[samples]]
+key = "n5/E07"
+tags = ["降级", "原文长"]
+
+[[samples]]
+key = "n5/E08"
+tags = ["原文短", "对白少"]

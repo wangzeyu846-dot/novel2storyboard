@@ -1,0 +1,284 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E07",
+  "scenes": [
+    {
+      "scene_id": "E07-S01",
+      "location_id": "L09",
+      "time_of_day": "day",
+      "weather_lighting": "室内日光灯，气氛紧绷",
+      "summary": "苏晴亮出录音，宣布第三方检测和上报住建部门，连廊停用加固。邓卫国情急之下喊出韩振东知情，韩振东拍桌呵斥但为时已晚。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "苏晴站起身，把手机放到桌上，屏幕亮着录音界面。",
+          "emotion": null,
+          "plot_point_id": "P06-08",
+          "line_id": "E07-L001"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "韩院长，您刚才的话，我都录下来了。",
+          "emotion": "冷静",
+          "plot_point_id": "P06-08",
+          "line_id": "E07-L002"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "拿一个过世的人去压他儿子，这就是贵院处理质量问题的方式？",
+          "emotion": "质问",
+          "plot_point_id": "P06-08",
+          "line_id": "E07-L003"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "韩振东脸色阴沉，没有接话。",
+          "emotion": null,
+          "plot_point_id": "P06-08",
+          "line_id": "E07-L004"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "今天下午，业主方会委托第三方检测。",
+          "emotion": "果断",
+          "plot_point_id": "P06-08",
+          "line_id": "E07-L005"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "同时把这份报告报给住建部门。连廊停用加固，开业推迟。",
+          "emotion": "坚决",
+          "plot_point_id": "P06-08",
+          "line_id": "E07-L006"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "邓卫国猛地站起来，椅子在地上划出刺耳的一声。",
+          "emotion": null,
+          "plot_point_id": "P06-09",
+          "line_id": "E07-L007"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "韩院！当初是你说钢材的事你来摆平——",
+          "emotion": "慌乱",
+          "plot_point_id": "P06-09",
+          "line_id": "E07-L008"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "韩振东一拍桌子，茶杯跳起。",
+          "emotion": null,
+          "plot_point_id": "P06-09",
+          "line_id": "E07-L009"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C06",
+          "text": "邓卫国！",
+          "emotion": "怒斥",
+          "plot_point_id": "P06-09",
+          "line_id": "E07-L010"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "可已经晚了。屋里每个人都听见了。沈砚缓缓抬眼看向韩振东。",
+          "emotion": null,
+          "plot_point_id": "P06-09",
+          "line_id": "E07-L011"
+        }
+      ]
+    },
+    {
+      "scene_id": "E07-S02",
+      "location_id": "L06",
+      "time_of_day": "day",
+      "weather_lighting": "阴天，工地冷清",
+      "summary": "一周后，云锦广场推迟开业，连廊全面加固。邓卫国被立案调查，韩振东停职。",
+      "lines": [
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "一周后，云锦广场宣布推迟开业，连廊全面加固。",
+          "emotion": null,
+          "plot_point_id": "P06-10",
+          "line_id": "E07-L012"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "工地围挡上贴着推迟开业的公告，连廊外搭起脚手架。",
+          "emotion": null,
+          "plot_point_id": "P06-10",
+          "line_id": "E07-L013"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "邓卫国被立案调查，韩振东停职。",
+          "emotion": null,
+          "plot_point_id": "P06-10",
+          "line_id": "E07-L014"
+        }
+      ]
+    },
+    {
+      "scene_id": "E07-S03",
+      "location_id": "L10",
+      "time_of_day": "day",
+      "weather_lighting": "阳光从窗户照进来，明亮",
+      "summary": "沈砚在城东租下小办公室，挂上工作室牌子，唐小满成为第一个员工。苏晴带着新合同来祝贺开张。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚把一块牌子挂在门口，上面写着：沈砚结构工作室。",
+          "emotion": null,
+          "plot_point_id": "P06-11",
+          "line_id": "E07-L015"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "唐小满抱着一箱文件从里面走出来，满头大汗。",
+          "emotion": null,
+          "plot_point_id": "P06-11",
+          "line_id": "E07-L016"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "沈工，第一个员工，唐小满报到！",
+          "emotion": "兴奋",
+          "plot_point_id": "P06-11",
+          "line_id": "E07-L017"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "苏晴推门进来，手里拿着一份合同。",
+          "emotion": null,
+          "plot_point_id": "P06-12",
+          "line_id": "E07-L018"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "恭喜，沈总。",
+          "emotion": "微笑",
+          "plot_point_id": "P06-12",
+          "line_id": "E07-L019"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "别，叫沈工就行。",
+          "emotion": "淡然",
+          "plot_point_id": "P06-12",
+          "line_id": "E07-L020"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "苏晴把合同递过去，沈砚接过。",
+          "emotion": null,
+          "plot_point_id": "P06-12",
+          "line_id": "E07-L021"
+        }
+      ]
+    },
+    {
+      "scene_id": "E07-S04",
+      "location_id": "L03",
+      "time_of_day": "night",
+      "weather_lighting": "台灯昏黄，屋内安静",
+      "summary": "沈砚打开父亲旧案档案，发现调查组组长是韩振东，并看到父亲留在草图背面的遗言。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚坐在书桌前，打开那个发黄的档案袋。",
+          "emotion": null,
+          "plot_point_id": "P06-13",
+          "line_id": "E07-L022"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "档案封面写着：澜江二桥事故调查报告。他一页页翻下去。",
+          "emotion": null,
+          "plot_point_id": "P06-13",
+          "line_id": "E07-L023"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "在最后一页的签名栏，他的手指停住了。",
+          "emotion": null,
+          "plot_point_id": "P06-13",
+          "line_id": "E07-L024"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "调查组组长：韩振东。",
+          "emotion": "震惊",
+          "plot_point_id": "P06-13",
+          "line_id": "E07-L025"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他从附件里抽出一张父亲亲手画的草图，翻到背面。",
+          "emotion": null,
+          "plot_point_id": "P06-13",
+          "line_id": "E07-L026"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "背面是一行褪了色的小字。",
+          "emotion": null,
+          "plot_point_id": "P06-13",
+          "line_id": "E07-L027"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "他们要我签字认错，我没签。",
+          "emotion": "沉重",
+          "plot_point_id": "P06-13",
+          "line_id": "E07-L028"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "砚儿，这座桥底下，埋着的不只是钢筋。",
+          "emotion": "凝重",
+          "plot_point_id": "P06-13",
+          "line_id": "E07-L029"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚盯着档案上韩振东的名字，手机突然响起，屏幕上是陌生号码。",
+          "emotion": null,
+          "plot_point_id": "P06-13",
+          "line_id": "E07-L030"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

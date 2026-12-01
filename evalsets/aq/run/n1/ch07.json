@@ -1,0 +1,182 @@
+{
+  "format_version": "0.1",
+  "chapter": 7,
+  "summary": "辛亥革命波及未庄，举人老爷的船夜泊赵府，引起全村恐慌。阿Q见革命党使举人老爷惧怕，心生向往，醉酒后高喊造反，未庄人惊惧，赵太爷等对他改称“老Q”以探口风。阿Q回土谷祠幻想革命后的复仇与享乐。次日，他得知赵秀才和假洋鬼子已抢先到静修庵革命，砸龙牌、抢宣德炉，阿Q懊悔自己错过。",
+  "plot_points": [
+    {
+      "summary": "举人老爷的乌篷船夜泊赵府河埠头，引起未庄人猜测与恐慌。",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "importance": "supporting",
+      "characters": [
+        "赵太爷",
+        "邹七嫂"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P07-01",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q见革命党使举人老爷害怕，心生快意，决定投降革命党。",
+      "paragraphs": [
+        4,
+        5
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P07-02",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q醉酒后高喊造反，未庄人惊惧，赵太爷等人改称“老Q”探口风。",
+      "paragraphs": [
+        6,
+        22
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷",
+        "秀才",
+        "赵白眼"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P07-03",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q回土谷祠，幻想革命后复仇、敛财和挑选女人。",
+      "paragraphs": [
+        23,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "管祠的老头子"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P07-04",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q到静修庵，得知赵秀才和假洋鬼子已来革过命，砸龙牌、抢宣德炉。",
+      "paragraphs": [
+        30,
+        41
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "老尼姑",
+        "赵秀才",
+        "假洋鬼子"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P07-05",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q懊悔自己睡着错过革命，又怪他们不招呼自己。",
+      "paragraphs": [
+        42,
+        43
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P07-06",
+      "chapter": 7
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "阿Q",
+      "aliases": [
+        "老Q",
+        "Q哥"
+      ],
+      "appearance_quotes": [],
+      "notes": "未庄的流浪雇农，革命中寻求改变。"
+    },
+    {
+      "name": "赵太爷",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄乡绅，对革命感到恐惧。"
+    },
+    {
+      "name": "秀才",
+      "aliases": [
+        "赵秀才"
+      ],
+      "appearance_quotes": [],
+      "notes": "赵太爷之子，投机革命。"
+    },
+    {
+      "name": "赵白眼",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵家本家，胆小怕事。"
+    },
+    {
+      "name": "邹七嫂",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵家邻居，消息灵通。"
+    },
+    {
+      "name": "管祠的老头子",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "看管土谷祠的老人。"
+    },
+    {
+      "name": "老尼姑",
+      "aliases": [],
+      "appearance_quotes": [
+        "两眼通红的说"
+      ],
+      "notes": "静修庵的尼姑，遭到革命冲击。"
+    },
+    {
+      "name": "假洋鬼子",
+      "aliases": [
+        "钱洋鬼子"
+      ],
+      "appearance_quotes": [],
+      "notes": "钱太爷的大儿子，投机革命。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "赵府",
+      "description_quotes": []
+    },
+    {
+      "name": "未庄",
+      "description_quotes": []
+    },
+    {
+      "name": "土谷祠",
+      "description_quotes": [
+        "烛火像元夜似的闪闪的跳"
+      ]
+    },
+    {
+      "name": "静修庵",
+      "description_quotes": [
+        "庵和春天时节一样静，白的墙壁和漆黑的门。"
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

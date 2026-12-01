@@ -1,0 +1,131 @@
+{
+  "format_version": "0.1",
+  "chapter": 2,
+  "summary": "沈砚被停职后回到家中，面对母亲谎称放假。他回忆起父亲生前在工地上的教诲，以及父亲因事故离开单位的往事。随后接到唐小满电话，得知邓卫国正在销毁云锦广场的晒图原件，意识到这是关键证据。沈砚决定立即返回设计院取图，出门时收到陌生号码的警告短信，暗示父亲当年因查得太多而遭遇不测。",
+  "plot_points": [
+    {
+      "summary": "沈砚回到家中，面对母亲谎称放假休息。",
+      "paragraphs": [
+        1,
+        6
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "母亲"
+      ],
+      "location": "沈砚家",
+      "plot_point_id": "P02-01",
+      "chapter": 2
+    },
+    {
+      "summary": "沈砚在房间内回忆父亲带他去工地时的教诲。",
+      "paragraphs": [
+        7,
+        17
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P02-02",
+      "chapter": 2
+    },
+    {
+      "summary": "唐小满来电告知邓卫国可能拿走硬盘并欲销毁晒图原件。",
+      "paragraphs": [
+        18,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": null,
+      "plot_point_id": "P02-03",
+      "chapter": 2
+    },
+    {
+      "summary": "沈砚决定返回设计院取回晒图原件。",
+      "paragraphs": [
+        30,
+        37
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "母亲"
+      ],
+      "location": "沈砚家",
+      "plot_point_id": "P02-04",
+      "chapter": 2
+    },
+    {
+      "summary": "沈砚出门时收到陌生号码警告短信。",
+      "paragraphs": [
+        38,
+        40
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P02-05",
+      "chapter": 2
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "沈砚",
+      "aliases": [
+        "砚儿",
+        "砚哥"
+      ],
+      "appearance_quotes": [],
+      "notes": "结构工程师，被停职后调查云锦广场图纸问题。"
+    },
+    {
+      "name": "母亲",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "沈砚的母亲，关心儿子，对丈夫往事讳莫如深。"
+    },
+    {
+      "name": "父亲",
+      "aliases": [],
+      "appearance_quotes": [
+        "照片里，一个穿蓝色工装的男人站在桥头，怀里抱着个五六岁的小男孩，两个人都在笑。"
+      ],
+      "notes": "沈砚的父亲，原澜江二桥技术员，因事故离开单位，已病故。"
+    },
+    {
+      "name": "唐小满",
+      "aliases": [
+        "小满"
+      ],
+      "appearance_quotes": [],
+      "notes": "设计院同事，向沈砚透露邓卫国的行动。"
+    },
+    {
+      "name": "邓卫国",
+      "aliases": [
+        "邓所"
+      ],
+      "appearance_quotes": [],
+      "notes": "设计所所长，疑似篡改图纸并销毁证据。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "沈砚家",
+      "description_quotes": [
+        "城东的老纺织厂宿舍，六层楼没有电梯，楼道灯坏了半个月也没人修。"
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

@@ -1,0 +1,784 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E08",
+    "title": "向吴妈求欢",
+    "source_chapters": [
+      4
+    ],
+    "synopsis": "阿Q在赵府舂米后与吴妈闲聊，突然跪下求欢。吴妈惊叫逃走，秀才赶来用竹杠打阿Q。",
+    "scenes": [
+      {
+        "scene_id": "E08-S01",
+        "order": 1,
+        "location_id": "L04",
+        "time_of_day": "night",
+        "weather_lighting": "厨房里点着一盏油灯，光线昏黄。",
+        "summary": "阿Q在赵府舂米后坐在厨房里吸旱烟，吴妈洗完碗碟也坐下，两人闲聊。阿Q心里想着女人，突然跪下向吴妈求欢。",
+        "shots": [
+          {
+            "shot_id": "E08-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q坐长凳吸旱烟",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "闲散出神",
+                "pose_position": "坐于画面中央长凳上，侧身"
+              }
+            ],
+            "keyframe": "昏黄油灯下，阿Q坐在长凳上，手握旱烟管，烟雾袅袅。",
+            "camera_movement": "static",
+            "action": "阿Q慢慢吸烟 → 烟管冒出轻烟",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "setup",
+            "summary": "吴妈端碗碟去洗",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "平静专注",
+                "pose_position": "画面左侧，身体前倾朝水缸"
+              }
+            ],
+            "keyframe": "吴妈端着一摞碗碟走向水缸，低头准备洗涮。",
+            "camera_movement": "pan",
+            "action": "吴妈端碗碟走向水缸 → 俯身开始洗涮",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "buildup",
+            "summary": "吴妈洗完坐下",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "放松",
+                "pose_position": "画面右侧，坐在长凳上，面向阿Q"
+              }
+            ],
+            "keyframe": "吴妈在阿Q对面的长凳上坐下，双手放在膝上。",
+            "camera_movement": "static",
+            "action": "吴妈擦手 → 在长凳上坐下",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "buildup",
+            "summary": "吴妈闲聊太太的事",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "闲聊八卦",
+                "pose_position": "画面中央近景，面朝阿Q方向"
+              }
+            ],
+            "keyframe": "吴妈微微侧头，嘴唇翕动，眼神随意。",
+            "camera_movement": "static",
+            "action": "吴妈开口说话 → 表情保持闲聊",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "太太两天没有吃饭哩，因为老爷要买一个小的……",
+                "emotion": "闲聊"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q内心遐想女人",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "遐想出神",
+                "pose_position": "画面中央特写，脸部占据大半"
+              }
+            ],
+            "keyframe": "阿Q眼神发直，嘴角微张，烟雾在脸前缭绕。",
+            "camera_movement": "push_in",
+            "action": "阿Q眼神逐渐迷离 → 画面推近至面部",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "女人……吴妈……这小孤孀……",
+                "emotion": "遐想"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "buildup",
+            "summary": "吴妈继续唠叨少奶奶",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "唠叨投入",
+                "pose_position": "画面右侧中景，面向左侧"
+              }
+            ],
+            "keyframe": "吴妈双手比划着，自顾自说话。",
+            "camera_movement": "static",
+            "action": "吴妈比划手势 → 继续说话",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "我们的少奶奶是八月里要生孩子了……",
+                "emotion": "唠叨"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q出神盯着吴妈",
+            "shot_size": "close_up",
+            "camera_angle": "pov",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "毫无察觉",
+                "pose_position": "画面中央，坐在长凳上"
+              }
+            ],
+            "keyframe": "阿Q的主观视角中，吴妈坐在对面，油灯光映在脸上。",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "女人……",
+                "emotion": "出神"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q放下烟管站起",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "神色异样",
+                "pose_position": "画面中央，站立姿态"
+              }
+            ],
+            "keyframe": "阿Q将旱烟管搁在凳上，身体已经站直。",
+            "camera_movement": "static",
+            "action": "阿Q放下烟管 → 站起身来",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "buildup",
+            "summary": "吴妈絮叨被站起打断",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "疑惑",
+                "pose_position": "画面右侧近景，面朝左上方"
+              }
+            ],
+            "keyframe": "吴妈抬头，话说到一半，脸上带一丝疑惑。",
+            "camera_movement": "static",
+            "action": "吴妈抬头看向阿Q → 话音渐止",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "我们的少奶奶……",
+                "emotion": "絮叨"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "twist",
+            "summary": "阿Q突然跪在吴妈面前",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "急切恳求",
+                "pose_position": "画面下方跪地，仰头"
+              },
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "惊愕",
+                "pose_position": "画面上方坐着，低头看阿Q"
+              }
+            ],
+            "keyframe": "阿Q双膝跪地，仰头对着吴妈，吴妈惊愕低头。",
+            "camera_movement": "push_in",
+            "action": "阿Q抢上前 → 双膝跪下",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S01-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                15,
+                23
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q跪地急切求欢",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "急切迫切",
+                "pose_position": "画面中央特写，仰头"
+              }
+            ],
+            "keyframe": "阿Q仰着脸，嘴唇张开，眼神急切。",
+            "camera_movement": "static",
+            "action": "阿Q仰头急切说话 → 表情紧绷",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "我和你困觉，我和你困觉！",
+                "emotion": "急切"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E08-S02",
+        "order": 2,
+        "location_id": "L04",
+        "time_of_day": "night",
+        "weather_lighting": "厨房里油灯昏黄，气氛骤然紧张。",
+        "summary": "吴妈惊叫逃走，阿Q愣住。秀才拿着大竹杠赶来，打阿Q的头和背，阿Q抱头逃出厨房。",
+        "shots": [
+          {
+            "shot_id": "E08-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "emotion",
+            "summary": "厨房寂静吴妈发抖",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "震惊恐惧",
+                "pose_position": "画面中央近景，坐姿僵硬"
+              }
+            ],
+            "keyframe": "吴妈僵坐着，全身微微发抖，油灯火焰静止。",
+            "camera_movement": "static",
+            "action": "吴妈愣住 → 身体开始发抖",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "conflict",
+            "summary": "吴妈惊叫出声",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "惊恐尖叫",
+                "pose_position": "画面中央特写，面部占据大半"
+              }
+            ],
+            "keyframe": "吴妈张大嘴巴，眼睛圆睁。",
+            "camera_movement": "push_in",
+            "action": "吴妈张嘴 → 发出惊叫",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "阿呀！",
+                "emotion": "惊叫"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "conflict",
+            "summary": "吴妈哭嚷着跑出厨房",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "哭腔惊惶",
+                "pose_position": "画面中央偏右，正跑向门口"
+              }
+            ],
+            "keyframe": "吴妈转身冲向门口，双手乱挥，背影仓皇。",
+            "camera_movement": "follow",
+            "action": "吴妈起身 → 边哭边跑向门外",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q对墙跪着发愣",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "慌张茫然",
+                "pose_position": "画面中央，面朝墙壁半站起"
+              }
+            ],
+            "keyframe": "阿Q仍跪对墙壁，两手扶着空板凳，神色慌张。",
+            "camera_movement": "pull_out",
+            "action": "阿Q扶凳慢慢站起 → 神色慌张",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q插烟管想舂米",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "强作镇定",
+                "pose_position": "画面中央，侧身站立"
+              }
+            ],
+            "keyframe": "阿Q把烟管往裤带里插，转身朝舂米处。",
+            "camera_movement": "static",
+            "action": "阿Q插烟管 → 转身欲走",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q头上挨了一竹杠",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "吃痛惊愕",
+                "pose_position": "画面中央近景，身体半转"
+              }
+            ],
+            "keyframe": "阿Q头部被竹杠击中，身体一震，表情扭曲。",
+            "camera_movement": "static",
+            "action": "竹杠落下 → 阿Q头被击中急转身",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "conflict",
+            "summary": "秀才持竹杠站在面前",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C07",
+                "outfit_id": null,
+                "expression": "怒不可遏",
+                "pose_position": "画面中央，正面站立，竹杠在手"
+              }
+            ],
+            "keyframe": "秀才手持大竹杠，怒目而立，挡在阿Q面前。",
+            "camera_movement": "static",
+            "action": "秀才站定 → 举起竹杠",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "conflict",
+            "summary": "秀才怒骂阿Q",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C07",
+                "outfit_id": null,
+                "expression": "愤怒斥骂",
+                "pose_position": "画面中央特写，面朝前方"
+              }
+            ],
+            "keyframe": "秀才面孔逼近，眉头紧锁，嘴张开怒骂。",
+            "camera_movement": "push_in",
+            "action": "秀才开口怒骂 → 面部逼近镜头",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C07",
+                "text": "你反了，……你这……",
+                "emotion": "怒骂"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "conflict",
+            "summary": "竹杠劈下阿Q抱头",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "痛苦畏缩",
+                "pose_position": "画面中央，蹲缩抱头"
+              }
+            ],
+            "keyframe": "阿Q双手抱头，竹杠打在他的指节上。",
+            "camera_movement": "static",
+            "action": "竹杠劈下 → 阿Q抱头缩身",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q冲出厨房门",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "狼狈逃窜",
+                "pose_position": "画面中央偏左，正向门外冲出"
+              }
+            ],
+            "keyframe": "阿Q冲出门槛，背上又挨一记竹杠，身体前扑。",
+            "camera_movement": "follow",
+            "action": "阿Q冲出厨房门 → 背上中杠前扑",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E08-S02-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                24,
+                29
+              ]
+            },
+            "beat": "conflict",
+            "summary": "秀才追骂忘八蛋",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C07",
+                "outfit_id": null,
+                "expression": "怒骂不休",
+                "pose_position": "画面中央近景，面朝门外"
+              }
+            ],
+            "keyframe": "秀才站在门口，竹杠拄地，怒容满面。",
+            "camera_movement": "static",
+            "action": "秀才朝门外怒骂 → 竹杠顿地",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C07",
+                "text": "忘八蛋！",
+                "emotion": "官话怒骂"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

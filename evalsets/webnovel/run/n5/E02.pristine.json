@@ -1,0 +1,984 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E02",
+    "title": "深夜取证",
+    "source_chapters": [
+      2
+    ],
+    "synopsis": "沈砚回家隐瞒停职，回忆父亲教诲。唐小满来电告知邓卫国可能拿走硬盘并欲销毁晒图原件，沈砚决定返回设计院，出门时收到陌生号码警告短信。",
+    "scenes": [
+      {
+        "scene_id": "E02-S01",
+        "order": 1,
+        "location_id": "L03",
+        "time_of_day": "night",
+        "weather_lighting": "楼道漆黑，家中暖黄灯光",
+        "summary": "沈砚深夜回家，对母亲谎称放假，独自回房。",
+        "shots": [
+          {
+            "shot_id": "E02-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                1,
+                6
+              ]
+            },
+            "beat": "setup",
+            "summary": "沈砚摸黑上楼，门口整理表情",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "疲惫但强作平静",
+                "pose_position": "站在门前，侧身面向门，手扶门把"
+              }
+            ],
+            "keyframe": "昏暗楼道中，沈砚站在家门口，手搭在门把上，低头深呼吸",
+            "camera_movement": "follow",
+            "action": "沈砚摸黑爬上五楼 → 在门口站定，收拾表情后开门",
+            "dialogues": [],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                1,
+                6
+              ]
+            },
+            "beat": "buildup",
+            "summary": "母亲惊喜问候，沈砚平静撒谎",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C07",
+                "outfit_id": null,
+                "expression": "惊喜，笑容满面",
+                "pose_position": "画面左侧，从厨房门口探出半个身子"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平静，眼神微闪",
+                "pose_position": "画面右侧，站在玄关，微微低头"
+              }
+            ],
+            "keyframe": "暖黄灯光下，母亲从厨房探出头，脸上带着惊喜的笑；沈砚站在玄关，表情平静",
+            "camera_movement": "static",
+            "action": "母亲探头笑问 → 沈砚换鞋，平静回答",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C07",
+                "text": "砚儿回来啦？今天怎么这么早？",
+                "emotion": "惊喜"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "项目交了，院里放我几天假。",
+                "emotion": "平静"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                1,
+                6
+              ]
+            },
+            "beat": "transition",
+            "summary": "母亲关切盛汤，沈砚回房",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C07",
+                "outfit_id": null,
+                "expression": "关切，忙碌",
+                "pose_position": "画面左侧，背对镜头走向灶台"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平淡，略显沉重",
+                "pose_position": "画面右侧，背影走向走廊"
+              }
+            ],
+            "keyframe": "母亲转身走向灶台，沈砚背影走向走廊尽头的房间门",
+            "camera_movement": "pan",
+            "action": "母亲转身去盛汤 → 沈砚嗯一声，走向自己房间",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C07",
+                "text": "那好啊，你多久没歇过了。锅里炖了排骨，我给你盛。",
+                "emotion": "关切"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E02-S02",
+        "order": 2,
+        "location_id": "L03",
+        "time_of_day": "night",
+        "weather_lighting": "房间内灯光昏暗",
+        "summary": "沈砚看着父亲旧照，回忆儿时工地教诲。",
+        "shots": [
+          {
+            "shot_id": "E02-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                7,
+                17
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚苦笑自语，望向旧相框",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "苦笑，自嘲",
+                "pose_position": "画面中央偏左，坐在床沿，侧脸"
+              }
+            ],
+            "keyframe": "沈砚坐在床边，嘴角挂着苦笑，目光投向墙上旧相框",
+            "camera_movement": "push_in",
+            "action": "沈砚低头苦笑 → 缓缓抬头望向墙上相框",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "放假。说出口的谎，比我想的还顺。",
+                "emotion": "苦笑"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                7,
+                17
+              ]
+            },
+            "beat": "setup",
+            "summary": "回忆儿时父亲带他上工地",
+            "shot_size": "long",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C08",
+                "outfit_id": null,
+                "expression": "认真，温和",
+                "pose_position": "画面中央，站立，肩上扛着孩子"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "好奇，天真",
+                "pose_position": "坐在父亲肩上，俯视下方"
+              }
+            ],
+            "keyframe": "阳光下的工地，父亲把年幼的沈砚架在肩上，脚下是密密麻麻的钢筋",
+            "camera_movement": "crane",
+            "action": "镜头从桥头拉远 → 父亲将沈砚架上肩头，指向前方",
+            "dialogues": [
+              {
+                "type": "narration",
+                "speaker_id": null,
+                "text": "沈砚七岁那年夏天，父亲带他去过澜江二桥工地。",
+                "emotion": null
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                7,
+                17
+              ]
+            },
+            "beat": "buildup",
+            "summary": "父亲认真讲解图纸与钢筋",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C08",
+                "outfit_id": null,
+                "expression": "严肃，认真",
+                "pose_position": "画面中央偏下，仰头，手指下方"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "懵懂，认真听",
+                "pose_position": "坐在父亲肩上，低头看父亲"
+              }
+            ],
+            "keyframe": "父亲仰头对肩上的小沈砚说话，手指着脚下钢筋，表情严肃",
+            "camera_movement": "static",
+            "action": "父亲指着钢筋 → 转头认真叮嘱小沈砚",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C08",
+                "text": "砚儿，你看这些线。图纸上每一根线，到了这儿就是一根钢筋。",
+                "emotion": "认真"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                7,
+                17
+              ]
+            },
+            "beat": "buildup",
+            "summary": "父亲强调少一根钢筋的后果",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C08",
+                "outfit_id": null,
+                "expression": "严肃，凝重",
+                "pose_position": "画面中央，仰头，特写"
+              }
+            ],
+            "keyframe": "父亲表情严肃，眼神凝重，手指仍指着下方钢筋",
+            "camera_movement": "push_in",
+            "action": "父亲转头直视镜头 → 语气加重",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C08",
+                "text": "少一根，桥上就可能少一车人。",
+                "emotion": "严肃"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                7,
+                17
+              ]
+            },
+            "beat": "emotion",
+            "summary": "小沈砚天真发问，父亲笑着回答",
+            "shot_size": "close",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "天真，好奇",
+                "pose_position": "画面左上方，坐在肩上低头"
+              },
+              {
+                "character_id": "C08",
+                "outfit_id": null,
+                "expression": "笑着，眼神坚定",
+                "pose_position": "画面右下方，仰头微笑"
+              }
+            ],
+            "keyframe": "小沈砚歪头提问，父亲仰头露出温和的笑容",
+            "camera_movement": "static",
+            "action": "小沈砚歪头问 → 父亲笑着仰头回答",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "那爸爸你会画错吗？",
+                "emotion": "天真"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C08",
+                "text": "爸爸不会。爸爸要是画错了，就自己站到桥底下去。",
+                "emotion": "笑着"
+              }
+            ],
+            "duration_sec": 7.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                7,
+                17
+              ]
+            },
+            "beat": "emotion",
+            "summary": "回忆结束，沈砚坚定铭记",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "坚定，怀念",
+                "pose_position": "画面中央，坐在床边，正面"
+              }
+            ],
+            "keyframe": "沈砚坐在昏暗房间里，眼神坚定，旧相框在背景墙上",
+            "camera_movement": "pull_out",
+            "action": "镜头从沈砚脸部拉远 → 他目光坚定地望向相框",
+            "dialogues": [
+              {
+                "type": "narration",
+                "speaker_id": null,
+                "text": "桥建成后第二年，父亲因一次事故离开单位，从此很少说话。",
+                "emotion": null
+              },
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "那句话，我一直记着。",
+                "emotion": "坚定"
+              }
+            ],
+            "duration_sec": 8.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E02-S03",
+        "order": 3,
+        "location_id": "L03",
+        "time_of_day": "night",
+        "weather_lighting": "房间内灯光昏暗",
+        "summary": "唐小满来电告知邓卫国拿走硬盘并欲销毁晒图原件。",
+        "shots": [
+          {
+            "shot_id": "E02-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                18,
+                29
+              ]
+            },
+            "beat": "setup",
+            "summary": "【待人工补充】",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              }
+            ],
+            "keyframe": "【待人工补充】",
+            "camera_movement": "static",
+            "action": "【待人工补充】",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "砚哥！你还好吗？",
+                "emotion": "压低声音"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "needs_human",
+            "issues": [
+              "模型多次输出不合格，这个镜头已降级为保底镜头，需要人工处理",
+              "说话人 C02 不在本镜头的出镜角色中；如果人不在画面里，台词类型应为 off_screen（画外音）",
+              "剧本：手机震动，沈砚接起电话。",
+              "原文：[18] 手机震了。\n[19] 是唐小满。\n[20] “砚哥！你还好吗？”电话那头的声音压得很低，背景里有打印机的嗡嗡声，“我在院里加班，我、我有件事必须告诉你。”\n[21] “你说。”\n[22] “下午你走以后，邓所去了你的工位，在那儿待了十几分钟。我当时还以为他是去帮你收东西……”\n[23] 沈砚闭了闭眼。硬盘去了哪儿，不用猜了。\n[24] “还有，”小满咽了口唾沫，“刚才邓所给我发消息，让我今晚把档案室里云锦广场的晒图原件全部拿出来，明早送去碎纸。他说是‘过期版本，占地方’。”\n[25] 沈砚猛地坐直了。\n[26] 晒图原件。\n[27] 设计院有个老规矩：每一版正式出图，都要晒一套蓝图存档。谁改了图，就要在原件上手写修改意见，签字，盖章。电脑里的文件可以改，纸上的笔迹改不了。\n[28] 邓卫国改他的图时，一定也在晒图上留了字。\n[29] 所以他才急着要销毁。"
+            ],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                18,
+                29
+              ]
+            },
+            "beat": "setup",
+            "summary": "【待人工补充】",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              }
+            ],
+            "keyframe": "【待人工补充】",
+            "camera_movement": "static",
+            "action": "【待人工补充】",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "我在院里加班，有件事必须告诉你。",
+                "emotion": "急切"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "你说。",
+                "emotion": "沉稳"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "needs_human",
+            "issues": [
+              "模型多次输出不合格，这个镜头已降级为保底镜头，需要人工处理",
+              "说话人 C02 不在本镜头的出镜角色中；如果人不在画面里，台词类型应为 off_screen（画外音）",
+              "原文：[18] 手机震了。\n[19] 是唐小满。\n[20] “砚哥！你还好吗？”电话那头的声音压得很低，背景里有打印机的嗡嗡声，“我在院里加班，我、我有件事必须告诉你。”\n[21] “你说。”\n[22] “下午你走以后，邓所去了你的工位，在那儿待了十几分钟。我当时还以为他是去帮你收东西……”\n[23] 沈砚闭了闭眼。硬盘去了哪儿，不用猜了。\n[24] “还有，”小满咽了口唾沫，“刚才邓所给我发消息，让我今晚把档案室里云锦广场的晒图原件全部拿出来，明早送去碎纸。他说是‘过期版本，占地方’。”\n[25] 沈砚猛地坐直了。\n[26] 晒图原件。\n[27] 设计院有个老规矩：每一版正式出图，都要晒一套蓝图存档。谁改了图，就要在原件上手写修改意见，签字，盖章。电脑里的文件可以改，纸上的笔迹改不了。\n[28] 邓卫国改他的图时，一定也在晒图上留了字。\n[29] 所以他才急着要销毁。"
+            ],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                18,
+                29
+              ]
+            },
+            "beat": "setup",
+            "summary": "【待人工补充】",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              }
+            ],
+            "keyframe": "【待人工补充】",
+            "camera_movement": "static",
+            "action": "【待人工补充】",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "下午你走以后，邓所去了你工位，待了十几分钟。",
+                "emotion": "紧张"
+              },
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "硬盘去了哪儿，不用猜了。",
+                "emotion": "了然"
+              }
+            ],
+            "duration_sec": 8.0,
+            "status": "needs_human",
+            "issues": [
+              "模型多次输出不合格，这个镜头已降级为保底镜头，需要人工处理",
+              "说话人 C02 不在本镜头的出镜角色中；如果人不在画面里，台词类型应为 off_screen（画外音）",
+              "剧本：沈砚闭了闭眼。",
+              "原文：[18] 手机震了。\n[19] 是唐小满。\n[20] “砚哥！你还好吗？”电话那头的声音压得很低，背景里有打印机的嗡嗡声，“我在院里加班，我、我有件事必须告诉你。”\n[21] “你说。”\n[22] “下午你走以后，邓所去了你的工位，在那儿待了十几分钟。我当时还以为他是去帮你收东西……”\n[23] 沈砚闭了闭眼。硬盘去了哪儿，不用猜了。\n[24] “还有，”小满咽了口唾沫，“刚才邓所给我发消息，让我今晚把档案室里云锦广场的晒图原件全部拿出来，明早送去碎纸。他说是‘过期版本，占地方’。”\n[25] 沈砚猛地坐直了。\n[26] 晒图原件。\n[27] 设计院有个老规矩：每一版正式出图，都要晒一套蓝图存档。谁改了图，就要在原件上手写修改意见，签字，盖章。电脑里的文件可以改，纸上的笔迹改不了。\n[28] 邓卫国改他的图时，一定也在晒图上留了字。\n[29] 所以他才急着要销毁。"
+            ],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                18,
+                29
+              ]
+            },
+            "beat": "setup",
+            "summary": "【待人工补充】",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              }
+            ],
+            "keyframe": "【待人工补充】",
+            "camera_movement": "static",
+            "action": "【待人工补充】",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "还有，邓所让我今晚把云锦广场的晒图原件全拿出来。",
+                "emotion": "焦急"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "needs_human",
+            "issues": [
+              "模型多次输出不合格，这个镜头已降级为保底镜头，需要人工处理",
+              "说话人 C02 不在本镜头的出镜角色中；如果人不在画面里，台词类型应为 off_screen（画外音）",
+              "原文：[18] 手机震了。\n[19] 是唐小满。\n[20] “砚哥！你还好吗？”电话那头的声音压得很低，背景里有打印机的嗡嗡声，“我在院里加班，我、我有件事必须告诉你。”\n[21] “你说。”\n[22] “下午你走以后，邓所去了你的工位，在那儿待了十几分钟。我当时还以为他是去帮你收东西……”\n[23] 沈砚闭了闭眼。硬盘去了哪儿，不用猜了。\n[24] “还有，”小满咽了口唾沫，“刚才邓所给我发消息，让我今晚把档案室里云锦广场的晒图原件全部拿出来，明早送去碎纸。他说是‘过期版本，占地方’。”\n[25] 沈砚猛地坐直了。\n[26] 晒图原件。\n[27] 设计院有个老规矩：每一版正式出图，都要晒一套蓝图存档。谁改了图，就要在原件上手写修改意见，签字，盖章。电脑里的文件可以改，纸上的笔迹改不了。\n[28] 邓卫国改他的图时，一定也在晒图上留了字。\n[29] 所以他才急着要销毁。"
+            ],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                18,
+                29
+              ]
+            },
+            "beat": "setup",
+            "summary": "【待人工补充】",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              }
+            ],
+            "keyframe": "【待人工补充】",
+            "camera_movement": "static",
+            "action": "【待人工补充】",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "明早送去碎纸，他说是过期版本占地方。",
+                "emotion": "不安"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "needs_human",
+            "issues": [
+              "模型多次输出不合格，这个镜头已降级为保底镜头，需要人工处理",
+              "说话人 C02 不在本镜头的出镜角色中；如果人不在画面里，台词类型应为 off_screen（画外音）",
+              "原文：[18] 手机震了。\n[19] 是唐小满。\n[20] “砚哥！你还好吗？”电话那头的声音压得很低，背景里有打印机的嗡嗡声，“我在院里加班，我、我有件事必须告诉你。”\n[21] “你说。”\n[22] “下午你走以后，邓所去了你的工位，在那儿待了十几分钟。我当时还以为他是去帮你收东西……”\n[23] 沈砚闭了闭眼。硬盘去了哪儿，不用猜了。\n[24] “还有，”小满咽了口唾沫，“刚才邓所给我发消息，让我今晚把档案室里云锦广场的晒图原件全部拿出来，明早送去碎纸。他说是‘过期版本，占地方’。”\n[25] 沈砚猛地坐直了。\n[26] 晒图原件。\n[27] 设计院有个老规矩：每一版正式出图，都要晒一套蓝图存档。谁改了图，就要在原件上手写修改意见，签字，盖章。电脑里的文件可以改，纸上的笔迹改不了。\n[28] 邓卫国改他的图时，一定也在晒图上留了字。\n[29] 所以他才急着要销毁。"
+            ],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                18,
+                29
+              ]
+            },
+            "beat": "twist",
+            "summary": "沈砚猛地坐直，想到笔迹证据",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "警觉转为笃定",
+                "pose_position": "画面中央，坐在床沿，身体前倾"
+              }
+            ],
+            "keyframe": "沈砚猛地从床边坐直，身体前倾，眼神笃定",
+            "camera_movement": "static",
+            "action": "沈砚猛地坐直 → 眼神笃定，心中已有判断",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "晒图原件。纸上的笔迹，改不了。",
+                "emotion": "警觉"
+              },
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "邓卫国改图时，一定也在晒图上留了字。",
+                "emotion": "笃定"
+              }
+            ],
+            "duration_sec": 7.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E02-S04",
+        "order": 4,
+        "location_id": "L03",
+        "time_of_day": "night",
+        "weather_lighting": "房间内灯光昏暗",
+        "summary": "沈砚决定返回设计院取回晒图原件。",
+        "shots": [
+          {
+            "shot_id": "E02-S04-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                30,
+                37
+              ]
+            },
+            "beat": "setup",
+            "summary": "【待人工补充】",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              }
+            ],
+            "keyframe": "【待人工补充】",
+            "camera_movement": "static",
+            "action": "【待人工补充】",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "小满，档案室的钥匙在你那儿？",
+                "emotion": "冷静"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "在……在我这儿。砚哥你想干嘛？",
+                "emotion": "迟疑"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "needs_human",
+            "issues": [
+              "模型多次输出不合格，这个镜头已降级为保底镜头，需要人工处理",
+              "说话人 C02 不在本镜头的出镜角色中；如果人不在画面里，台词类型应为 off_screen（画外音）",
+              "原文：[30] “小满，”沈砚的声音很稳，“档案室的钥匙在你那儿？”\n[31] “在……在我这儿。砚哥你想干嘛？”\n[32] “你别动那些图。我现在过来。”\n[33] “可是你停职了，门禁卡……”\n[34] “我的卡周五才失效。”\n[35] 他挂了电话，抓起外套往外走。\n[36] “砚儿，排骨还没吃呢！”\n[37] “妈，我回院里拿点东西，马上回来。”"
+            ],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S04-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                30,
+                37
+              ]
+            },
+            "beat": "setup",
+            "summary": "【待人工补充】",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "【待人工补充】",
+                "pose_position": "【待人工补充】"
+              }
+            ],
+            "keyframe": "【待人工补充】",
+            "camera_movement": "static",
+            "action": "【待人工补充】",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "你别动那些图。我现在过来。",
+                "emotion": "果断"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "可是你停职了，门禁卡……",
+                "emotion": "担心"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "我的卡周五才失效。",
+                "emotion": "沉稳"
+              }
+            ],
+            "duration_sec": 7.0,
+            "status": "needs_human",
+            "issues": [
+              "模型多次输出不合格，这个镜头已降级为保底镜头，需要人工处理",
+              "说话人 C02 不在本镜头的出镜角色中；如果人不在画面里，台词类型应为 off_screen（画外音）",
+              "原文：[30] “小满，”沈砚的声音很稳，“档案室的钥匙在你那儿？”\n[31] “在……在我这儿。砚哥你想干嘛？”\n[32] “你别动那些图。我现在过来。”\n[33] “可是你停职了，门禁卡……”\n[34] “我的卡周五才失效。”\n[35] 他挂了电话，抓起外套往外走。\n[36] “砚儿，排骨还没吃呢！”\n[37] “妈，我回院里拿点东西，马上回来。”"
+            ],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S04-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                30,
+                37
+              ]
+            },
+            "beat": "transition",
+            "summary": "沈砚挂电话出门，母亲着急呼喊",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "匆忙，坚决",
+                "pose_position": "画面右侧，背对镜头走向门口"
+              },
+              {
+                "character_id": "C07",
+                "outfit_id": null,
+                "expression": "着急，担忧",
+                "pose_position": "画面左侧后方，从厨房探身"
+              }
+            ],
+            "keyframe": "沈砚披上外套快步走向门口，母亲从厨房方向探身呼喊",
+            "camera_movement": "pan",
+            "action": "沈砚挂断电话披外套 → 快步出门，母亲在身后喊",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C07",
+                "text": "砚儿，排骨还没吃呢！",
+                "emotion": "着急"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "妈，我回院里拿点东西，马上回来。",
+                "emotion": "匆忙"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E02-S05",
+        "order": 5,
+        "location_id": "L03",
+        "time_of_day": "night",
+        "weather_lighting": "楼道漆黑",
+        "summary": "沈砚出门瞬间收到陌生号码警告短信。",
+        "shots": [
+          {
+            "shot_id": "E02-S05-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                38,
+                40
+              ]
+            },
+            "beat": "setup",
+            "summary": "门关上瞬间，手机亮起陌生短信",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "疑惑，警惕",
+                "pose_position": "画面中央，站在楼道，低头看手机"
+              }
+            ],
+            "keyframe": "昏暗楼道中，沈砚低头看着亮起的手机屏幕，屏幕上显示陌生号码短信",
+            "camera_movement": "static",
+            "action": "门关上 → 手机屏幕亮起，沈砚低头查看",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S05-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                38,
+                40
+              ]
+            },
+            "beat": "conflict",
+            "summary": "短信内容：别查了，你爸当年查太多",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "震惊，凝重",
+                "pose_position": "画面中央，手机在面前，脸在背景虚化"
+              }
+            ],
+            "keyframe": "手机屏幕特写，短信文字清晰可见，背景是沈砚模糊的脸",
+            "camera_movement": "push_in",
+            "action": "镜头推进手机屏幕 → 短信文字逐渐清晰",
+            "dialogues": [
+              {
+                "type": "narration",
+                "speaker_id": null,
+                "text": "短信只有一句话：别查了。你爸当年，就是查得太多。",
+                "emotion": null
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S05-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 2,
+              "paragraphs": [
+                38,
+                40
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚手指收紧，仍跨出家门",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "凝重，坚定",
+                "pose_position": "画面中央，迈步向前，侧身"
+              }
+            ],
+            "keyframe": "沈砚握紧手机，眼神坚毅，迈步走向漆黑的楼道",
+            "camera_movement": "follow",
+            "action": "沈砚手指收紧手机 → 抬头迈步跨出家门",
+            "dialogues": [],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

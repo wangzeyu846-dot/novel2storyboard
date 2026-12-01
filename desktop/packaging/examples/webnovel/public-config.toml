@@ -1,0 +1,59 @@
+# 镜书执行配置，不含密钥。
+max_repair_retries = 2
+max_network_retries = 3
+max_feedback_issues = 20
+max_cost_per_run = 10.0
+
+[models."flash"]
+name = "deepseek-flash"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+input_price = 2.0
+output_price = 8.0
+json_mode = true
+thinking = "off"
+thinking_param = "thinking"
+
+[models."pro"]
+name = "deepseek-v4-pro"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+input_price = 9.0
+output_price = 27.0
+json_mode = true
+thinking = "off"
+thinking_param = "thinking"
+
+[nodes."n1"]
+model = "pro"
+temperature = 0.7
+max_output_tokens = 8000
+
+[nodes."n2"]
+model = "flash"
+temperature = 0.7
+max_output_tokens = 8000
+
+[nodes."n3"]
+model = "pro"
+temperature = 0.7
+max_output_tokens = 8000
+
+[nodes."n4"]
+model = "flash"
+temperature = 0.7
+max_output_tokens = 8000
+
+[nodes."n5"]
+model = "flash"
+temperature = 0.7
+max_output_tokens = 16000
+
+[targets]
+duration_sec = [60, 90]
+shots = [15, 25]
+dialogue_chars = [150, 250]
+source_chars = [500, 800]
+max_line_chars = 30
+seconds_per_quoted_char = 0.2
+seconds_per_other_char = 0.11

@@ -1,0 +1,353 @@
+{
+  "format_version": "0.1",
+  "decisions": [
+    {
+      "plot_point_id": "P01-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-04",
+      "decision": "merge",
+      "merged_into": "P01-03",
+      "reason": "回忆内容可融入对峙对话，单独成戏太短。"
+    },
+    {
+      "plot_point_id": "P01-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-02",
+      "decision": "merge",
+      "merged_into": "P03-01",
+      "reason": "找到图纸与进入档案室连续，可合并表现。"
+    },
+    {
+      "plot_point_id": "P03-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-06",
+      "decision": "merge",
+      "merged_into": "P04-05",
+      "reason": "落款信息可在同一场景中带出。"
+    },
+    {
+      "plot_point_id": "P05-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-04",
+      "decision": "merge",
+      "merged_into": "P05-03",
+      "reason": "整理报告为后续行动，可并入对话。"
+    },
+    {
+      "plot_point_id": "P05-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-02",
+      "decision": "merge",
+      "merged_into": "P06-01",
+      "reason": "开场发言顺序可省略。"
+    },
+    {
+      "plot_point_id": "P06-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-08",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-09",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-10",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-11",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-12",
+      "decision": "merge",
+      "merged_into": "P06-11",
+      "reason": "苏晴祝贺与工作室成立场景可合并。"
+    },
+    {
+      "plot_point_id": "P06-13",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    }
+  ],
+  "episodes": [
+    {
+      "title": "会议室陷阱",
+      "synopsis": "邓卫国当众质问连廊设计图签字，沈砚承认但发现图纸被改。邓卫国反咬并暗示系统记录不利，逼沈砚签失误说明，沈砚拒绝后离开，回到工位发现存有原始计算书的硬盘丢失。",
+      "plot_point_ids": [
+        "P01-01",
+        "P01-02",
+        "P01-03",
+        "P01-05",
+        "P01-06",
+        "P01-07"
+      ],
+      "hook": "沈砚拉开抽屉，发现存有原始计算书的硬盘不翼而飞。",
+      "episode_id": "E01"
+    },
+    {
+      "title": "深夜取证",
+      "synopsis": "沈砚回家隐瞒停职，回忆父亲教诲。唐小满来电告知邓卫国可能拿走硬盘并欲销毁晒图原件，沈砚决定返回设计院，出门时收到陌生号码警告短信。",
+      "plot_point_ids": [
+        "P02-01",
+        "P02-02",
+        "P02-03",
+        "P02-04",
+        "P02-05"
+      ],
+      "hook": "沈砚盯着手机上的警告短信，还是跨出了家门。",
+      "episode_id": "E02"
+    },
+    {
+      "title": "档案室对峙",
+      "synopsis": "沈砚和唐小满深夜进入设计院，在档案室找到云锦广场图纸，发现主梁型号被改小且有邓卫国签名。沈砚拍照拿走原件，邓卫国突然出现指责盗取资料，沈砚赌他不敢声张，邓卫国放行但下令封板。",
+      "plot_point_ids": [
+        "P03-01",
+        "P03-03",
+        "P03-04",
+        "P03-05",
+        "P03-06"
+      ],
+      "hook": "邓卫国阴沉着脸让开路，沈砚攥紧图纸走出档案室。",
+      "episode_id": "E03"
+    },
+    {
+      "title": "24小时",
+      "synopsis": "沈砚赶到工地阻止封闭连廊，方建明拒绝停手。苏晴到场指出设计院发函归责沈砚，沈砚出示证据指认邓卫国改图，并请求一天实测。苏晴暂停封板，给予24小时，并告知发函落款是院长韩振东。",
+      "plot_point_ids": [
+        "P04-01",
+        "P04-02",
+        "P04-03",
+        "P04-04",
+        "P04-05"
+      ],
+      "hook": "沈砚得知发函落款竟是院长韩振东，愣在原地。",
+      "episode_id": "E04"
+    },
+    {
+      "title": "关键证据",
+      "synopsis": "沈砚和唐小满在连廊检测，发现下挠又增六毫米，并发现焊缝贯穿裂纹和钢板厚度不足。方建明透露钢材是邓卫国介绍的供应商，愿意提供证据。苏晴约沈砚明早对质，并转告韩振东的警告。",
+      "plot_point_ids": [
+        "P05-01",
+        "P05-02",
+        "P05-03",
+        "P05-05"
+      ],
+      "hook": "苏晴转告韩振东的警告，沈砚却坚持明早赴约。",
+      "episode_id": "E05"
+    },
+    {
+      "title": "院长办公室对质",
+      "synopsis": "韩振东、邓卫国、苏晴等人在院长办公室会面。沈砚出示证据，邓卫国辩称优化设计并甩锅施工方。方建明拿出邓卫国介绍供应商的证据，韩振东拿出沈砚父亲旧案档案，暗示证据会反噬。沈砚震惊但坚持连廊数据问题。",
+      "plot_point_ids": [
+        "P06-01",
+        "P06-03",
+        "P06-04",
+        "P06-05",
+        "P06-06",
+        "P06-07"
+      ],
+      "hook": "韩振东将旧案档案推到沈砚面前，沈砚看着档案，手指微微发抖。",
+      "episode_id": "E06"
+    },
+    {
+      "title": "尘埃落定与新谜团",
+      "synopsis": "苏晴录音并宣布第三方检测、上报住建部门，连廊停用加固。邓卫国情急之下暴露韩振东知情。一周后，邓卫国被立案调查，韩振东停职。沈砚自立门户成立工作室，唐小满成为第一个员工，苏晴带来新合同祝贺。沈砚打开父亲旧案档案，发现调查组组长是韩振东，并看到父亲遗言。",
+      "plot_point_ids": [
+        "P06-08",
+        "P06-09",
+        "P06-10",
+        "P06-11",
+        "P06-13"
+      ],
+      "hook": "沈砚盯着档案上韩振东的名字，手机突然响起，屏幕上是陌生号码。",
+      "episode_id": "E07"
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

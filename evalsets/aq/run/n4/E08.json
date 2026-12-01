@@ -1,0 +1,202 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E08",
+  "scenes": [
+    {
+      "scene_id": "E08-S01",
+      "location_id": "L04",
+      "time_of_day": "night",
+      "weather_lighting": "厨房里点着一盏油灯，光线昏黄。",
+      "summary": "阿Q在赵府舂米后坐在厨房里吸旱烟，吴妈洗完碗碟也坐下，两人闲聊。阿Q心里想着女人，突然跪下向吴妈求欢。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "厨房里，阿Q坐在长凳上，手里握着旱烟管，慢慢吸着。",
+          "emotion": null,
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L001"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "吴妈端着一摞碗碟走到水缸边，低头洗涮。",
+          "emotion": null,
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "吴妈洗完碗碟，在阿Q对面的长凳上坐下。",
+          "emotion": null,
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L003"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C06",
+          "text": "太太两天没有吃饭哩，因为老爷要买一个小的……",
+          "emotion": "闲聊",
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L004"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "女人……吴妈……这小孤孀……",
+          "emotion": "遐想",
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L005"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C06",
+          "text": "我们的少奶奶是八月里要生孩子了……",
+          "emotion": "唠叨",
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L006"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "女人……",
+          "emotion": "出神",
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L007"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q放下烟管，站了起来。",
+          "emotion": null,
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L008"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C06",
+          "text": "我们的少奶奶……",
+          "emotion": "絮叨",
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L009"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q突然抢上前，对着吴妈跪下。",
+          "emotion": null,
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L010"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "我和你困觉，我和你困觉！",
+          "emotion": "急切",
+          "plot_point_id": "P04-03",
+          "line_id": "E08-L011"
+        }
+      ]
+    },
+    {
+      "scene_id": "E08-S02",
+      "location_id": "L04",
+      "time_of_day": "night",
+      "weather_lighting": "厨房里油灯昏黄，气氛骤然紧张。",
+      "summary": "吴妈惊叫逃走，阿Q愣住。秀才拿着大竹杠赶来，打阿Q的头和背，阿Q抱头逃出厨房。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "厨房里一刹时很寂然。吴妈愣了一息，突然全身发抖。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L012"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C06",
+          "text": "阿呀！",
+          "emotion": "惊叫",
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L013"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "吴妈大叫着往外跑，边跑边嚷，声音里带出哭腔。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L014"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q对着墙壁跪着发愣，两手扶着空板凳，慢慢站起来，神色慌张。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L015"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q将烟管插在裤带上，正想去舂米。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L016"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "蓬的一声，阿Q头上挨了很粗的一下。他急忙回转身。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L017"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "秀才拿着一枝大竹杠站在他面前。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L018"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C07",
+          "text": "你反了，……你这……",
+          "emotion": "怒骂",
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L019"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "大竹杠又向阿Q劈下来。阿Q两手抱头，竹杠打在他的指节上。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L020"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q冲出厨房门，背上又着了一下。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L021"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C07",
+          "text": "忘八蛋！",
+          "emotion": "官话怒骂",
+          "plot_point_id": "P04-04",
+          "line_id": "E08-L022"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

@@ -1,0 +1,1106 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E06",
+    "title": "院长办公室对质",
+    "source_chapters": [
+      6
+    ],
+    "synopsis": "韩振东、邓卫国、苏晴等人在院长办公室会面。沈砚出示证据，邓卫国辩称优化设计并甩锅施工方。方建明拿出邓卫国介绍供应商的证据，韩振东拿出沈砚父亲旧案档案，暗示证据会反噬。沈砚震惊但坚持连廊数据问题。",
+    "scenes": [
+      {
+        "scene_id": "E06-S01",
+        "order": 1,
+        "location_id": "L09",
+        "time_of_day": "day",
+        "weather_lighting": "上午阳光从百叶窗缝隙透入，办公室内光线偏暖",
+        "summary": "众人齐聚院长办公室，沈砚出示连廊检测证据，邓卫国狡辩并甩锅施工方，方建明反手拿出邓卫国介绍供应商的证据。",
+        "shots": [
+          {
+            "shot_id": "E06-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                1,
+                3
+              ]
+            },
+            "beat": "setup",
+            "summary": "院长办公室内众人各就各位",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "从容",
+                "pose_position": "坐在办公桌后，双手泡茶"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "倨傲",
+                "pose_position": "坐在左侧，眼皮不抬"
+              },
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "冷静",
+                "pose_position": "坐在沙发上"
+              },
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "警惕",
+                "pose_position": "站在门边"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "严肃",
+                "pose_position": "站在房间中央"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "紧张",
+                "pose_position": "缩在沈砚身后抱文件"
+              }
+            ],
+            "keyframe": "红木办公桌后韩振东泡茶，左侧邓卫国穿新西装眼皮不抬，沙发苏晴，门边方建明，沈砚身后唐小满抱文件缩着",
+            "camera_movement": "pan",
+            "action": "镜头从韩振东摇到门边的方建明 → 停住",
+            "dialogues": [],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                4,
+                5
+              ]
+            },
+            "beat": "setup",
+            "summary": "韩振东让苏晴先说",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "从容",
+                "pose_position": "坐在办公桌后，抬头"
+              }
+            ],
+            "keyframe": "韩振东放下茶杯，目光转向苏晴方向",
+            "camera_movement": "static",
+            "action": "韩振东抬头 → 看向苏晴",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "人都到齐了。苏总监，您是业主，您先说。",
+                "emotion": "从容"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                4,
+                5
+              ]
+            },
+            "beat": "setup",
+            "summary": "苏晴让沈砚来说",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "果断",
+                "pose_position": "坐在沙发上，侧头"
+              }
+            ],
+            "keyframe": "苏晴坐在沙发上，微微侧头看向沈砚",
+            "camera_movement": "static",
+            "action": "苏晴转头 → 目光落在沈砚身上",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "我不说，我听。沈工，你来。",
+                "emotion": "果断"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                6,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚把证据一份份摆上桌",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "冷静",
+                "pose_position": "站在桌前，俯身放文件"
+              }
+            ],
+            "keyframe": "桌面上摊开计算书、晒图照片、下挠曲线、探伤报告、测厚记录，沈砚的手正放下最后一份",
+            "camera_movement": "push_in",
+            "action": "沈砚将报告一份份放到桌上 → 手停在最后一份上",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                6,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚指出计算书下挠值清楚",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "冷静",
+                "pose_position": "站在桌前，手指点文件"
+              }
+            ],
+            "keyframe": "沈砚手指点在计算书的下挠值一栏",
+            "camera_movement": "static",
+            "action": "沈砚手指点向计算书 → 抬眼看向众人",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "这份计算书是原设计，下挠值算得清清楚楚。",
+                "emotion": "冷静"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                6,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚展示晒图照片被改参数",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "冷静",
+                "pose_position": "站在桌前，手指点照片"
+              }
+            ],
+            "keyframe": "晒图照片上关键参数处有涂改痕迹，沈砚的指尖停在旁边",
+            "camera_movement": "static",
+            "action": "沈砚指尖移到涂改处 → 轻敲两下",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "晒图照片上，有人把关键参数改了。",
+                "emotion": "冷静"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                6,
+                7
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚通报下挠增六毫米和焊缝裂纹",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉重",
+                "pose_position": "站在桌前，举报告"
+              }
+            ],
+            "keyframe": "沈砚面色沉重，手里举着探伤报告",
+            "camera_movement": "push_in",
+            "action": "沈砚举起探伤报告 → 目光扫向邓卫国",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "实测下挠又增六毫米，探伤发现焊缝贯穿裂纹。",
+                "emotion": "沉重"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                6,
+                7
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚强调钢板厚度不足且数据有出处",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "坚定",
+                "pose_position": "站在桌前，手按文件"
+              }
+            ],
+            "keyframe": "沈砚站在桌前，一手按着测厚记录，身姿笔挺",
+            "camera_movement": "static",
+            "action": "沈砚手掌按在测厚记录上 → 微微抬起下巴",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "钢板厚度也不足，每一份数据都有出处。",
+                "emotion": "坚定"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                6,
+                7
+              ]
+            },
+            "beat": "emotion",
+            "summary": "办公室陷入安静",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [],
+            "keyframe": "办公室全景，众人沉默，空调出风口在画面上方",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                8,
+                8
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国承认字是他写的但称是优化设计",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "坦然又辩解",
+                "pose_position": "坐在左侧，靠椅背"
+              }
+            ],
+            "keyframe": "邓卫国靠在椅背上，嘴角微撇，眼神坦然中带辩解",
+            "camera_movement": "static",
+            "action": "邓卫国抬了抬眼皮 → 又垂下目光",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "晒图上的字是我写的，我认。",
+                "emotion": "坦然"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "可那是正常的优化设计。",
+                "emotion": "辩解"
+              }
+            ],
+            "duration_sec": 5.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                8,
+                8
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国甩锅施工方采购",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "推脱",
+                "pose_position": "坐在左侧，摊手"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "冷峻",
+                "pose_position": "背对镜头站在前景"
+              }
+            ],
+            "keyframe": "越过沈砚肩头，邓卫国摊手作无辜状",
+            "camera_movement": "static",
+            "action": "邓卫国摊开双手 → 耸肩",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "钢材是施工方采购的，跟设计院有什么关系？",
+                "emotion": "推脱"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K12",
+            "order": 12,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                9,
+                10
+              ]
+            },
+            "beat": "twist",
+            "summary": "方建明上前放牛皮纸袋",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "紧张但坚决",
+                "pose_position": "站在桌前，手按纸袋"
+              }
+            ],
+            "keyframe": "方建明走到桌前，将一个牛皮纸袋放在桌面上",
+            "camera_movement": "follow",
+            "action": "方建明从门边走到桌前 → 放下纸袋",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K13",
+            "order": 13,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                9,
+                10
+              ]
+            },
+            "beat": "twist",
+            "summary": "方建明指出供应商是邓卫国介绍的",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "紧张但坚决",
+                "pose_position": "站在桌前，手指点纸袋"
+              }
+            ],
+            "keyframe": "方建明直视邓卫国，手指点在牛皮纸袋上",
+            "camera_movement": "push_in",
+            "action": "方建明手指点纸袋 → 目光逼向邓卫国",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "有关系。邓所长，供应商是你介绍的。",
+                "emotion": "紧张但坚决"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K14",
+            "order": 14,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                9,
+                10
+              ]
+            },
+            "beat": "conflict",
+            "summary": "方建明念出邓卫国那句自己人价格好商量",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "压低声音、紧张",
+                "pose_position": "站在桌前，手持纸条"
+              }
+            ],
+            "keyframe": "方建明从纸袋中抽出一张纸，上面有手写联系方式",
+            "camera_movement": "static",
+            "action": "方建明抽出纸条 → 压低声音念出",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "这是你发给我的联系方式，还有你那句——",
+                "emotion": "紧张"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "自己人，价格好商量。",
+                "emotion": "压低声音"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S01-K15",
+            "order": 15,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                9,
+                10
+              ]
+            },
+            "beat": "emotion",
+            "summary": "邓卫国脸色骤变手按桌沿",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "脸色骤变、惊慌",
+                "pose_position": "坐在左侧，手按桌沿"
+              }
+            ],
+            "keyframe": "邓卫国脸色骤变，嘴角抽动，一只手按在桌沿",
+            "camera_movement": "static",
+            "action": "邓卫国嘴角抽动 → 手按紧桌沿",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E06-S02",
+        "order": 2,
+        "location_id": "L09",
+        "time_of_day": "day",
+        "weather_lighting": "百叶窗光影斜切，办公室气氛凝滞",
+        "summary": "韩振东拿出沈砚父亲旧案档案，暗示证据会反噬；沈砚震惊但坚持连廊数据问题。",
+        "shots": [
+          {
+            "shot_id": "E06-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                11,
+                14
+              ]
+            },
+            "beat": "twist",
+            "summary": "韩振东笑着拿出泛黄档案袋",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "意味深长的笑",
+                "pose_position": "坐在办公桌后，手持档案袋"
+              }
+            ],
+            "keyframe": "韩振东面带笑意，从抽屉里取出一个发黄的档案袋",
+            "camera_movement": "static",
+            "action": "韩振东拉开抽屉 → 取出档案袋放在桌上",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                11,
+                14
+              ]
+            },
+            "beat": "buildup",
+            "summary": "韩振东说沈砚像父亲沈国平",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "平静而意味深长",
+                "pose_position": "坐在办公桌后，手拍档案袋"
+              }
+            ],
+            "keyframe": "韩振东目光落在沈砚身上，手轻拍档案袋",
+            "camera_movement": "push_in",
+            "action": "韩振东抬眼看向沈砚 → 轻拍档案袋",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "小沈，你很像你父亲。",
+                "emotion": "意味深长"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "沈国平，澜江二桥的技术员。",
+                "emotion": "平静"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                11,
+                14
+              ]
+            },
+            "beat": "conflict",
+            "summary": "韩振东讲述父亲当年举报偷工减料",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "慢条斯理",
+                "pose_position": "坐在办公桌后，身体前倾"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "僵住",
+                "pose_position": "背对镜头站在前景"
+              }
+            ],
+            "keyframe": "越过沈砚肩头，韩振东慢条斯理地说话，档案袋在桌上",
+            "camera_movement": "static",
+            "action": "韩振东身体微微前倾 → 双手交叠",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "二十年前，他也拿着一堆数据，说上级偷工减料。",
+                "emotion": "慢条斯理"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                11,
+                14
+              ]
+            },
+            "beat": "conflict",
+            "summary": "韩振东说调查组认定是计算错误",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "压迫",
+                "pose_position": "坐在办公桌后"
+              }
+            ],
+            "keyframe": "韩振东目光压迫，语气笃定",
+            "camera_movement": "push_in",
+            "action": "韩振东目光压向沈砚 → 嘴角微沉",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "结果呢？调查组查了三个月，认定是他自己计算错误。",
+                "emotion": "压迫"
+              }
+            ],
+            "duration_sec": 5.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                11,
+                14
+              ]
+            },
+            "beat": "conflict",
+            "summary": "韩振东冷淡说出开除记档",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "冷淡",
+                "pose_position": "坐在办公桌后"
+              }
+            ],
+            "keyframe": "韩振东面无表情，眼神冷淡",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "开除，档案里记了一笔。",
+                "emotion": "冷淡"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                11,
+                14
+              ]
+            },
+            "beat": "buildup",
+            "summary": "韩振东把档案袋推到沈砚面前",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "平静",
+                "pose_position": "坐在办公桌后，手推档案袋"
+              }
+            ],
+            "keyframe": "泛黄的档案袋被推到桌边，沈砚的手出现在画面边缘",
+            "camera_movement": "static",
+            "action": "档案袋从桌中滑到桌边 → 停住",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                11,
+                14
+              ]
+            },
+            "beat": "conflict",
+            "summary": "韩振东逼问沈砚是否确定交出证据",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "逼问、压迫",
+                "pose_position": "坐在办公桌后，身体前压"
+              }
+            ],
+            "keyframe": "韩振东目光如刀，身体微微前压",
+            "camera_movement": "push_in",
+            "action": "韩振东向前压身 → 目光锁定沈砚",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "你父亲那份证据，最后成了他自己的罪证。",
+                "emotion": "意味深长"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "今天这份，你确定要交出去？",
+                "emotion": "逼问"
+              }
+            ],
+            "duration_sec": 7.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                15,
+                18
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚手指碰到档案袋僵住，内心震动",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "震动、僵住",
+                "pose_position": "站在桌前，手指触档案袋"
+              }
+            ],
+            "keyframe": "沈砚手指碰到档案袋边缘，整个人僵住，眼神震动",
+            "camera_movement": "static",
+            "action": "沈砚手指触到档案袋 → 僵住不动",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "原来那条短信，是从这里来的。",
+                "emotion": "震动"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                15,
+                18
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚内心浮现父亲阳台抽烟的画面",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "酸楚、失神",
+                "pose_position": "站在桌前，手指仍触档案袋"
+              }
+            ],
+            "keyframe": "沈砚眼眶微红，眼神失焦，仿佛看到父亲在阳台抽烟的幻影",
+            "camera_movement": "pull_out",
+            "action": "沈砚眼神失焦 → 画面轻微虚化",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "原来父亲坐在阳台上抽掉的那些烟，是为了这个。",
+                "emotion": "酸楚"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                15,
+                18
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚抬头手指微抖仍按档案袋",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沙哑但坚定",
+                "pose_position": "站在桌前，手按档案袋，抬头"
+              }
+            ],
+            "keyframe": "沈砚抬起头，手指按在档案袋上微微发抖",
+            "camera_movement": "static",
+            "action": "沈砚缓缓抬头 → 手指发抖但未松开",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                15,
+                18
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚说会自己查父亲的事但连廊数据在此",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沙哑但坚定",
+                "pose_position": "站在桌前，一手指报告"
+              }
+            ],
+            "keyframe": "沈砚直视韩振东，手指仍按档案袋，另一只手指向桌上的连廊报告",
+            "camera_movement": "push_in",
+            "action": "沈砚目光从档案袋移向韩振东 → 手指向连廊报告",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "韩院长，我父亲有没有算错，我会自己去查。",
+                "emotion": "沙哑但坚定"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "可今天这条连廊，数据摆在这里。",
+                "emotion": "坚定"
+              }
+            ],
+            "duration_sec": 7.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K12",
+            "order": 12,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                15,
+                18
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚决然说谁算错了一目了然",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "决然",
+                "pose_position": "站在桌前，直视前方"
+              }
+            ],
+            "keyframe": "沈砚眼神决然，下巴微扬",
+            "camera_movement": "static",
+            "action": "沈砚下巴微扬 → 目光不移",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "是谁算错了，一目了然。",
+                "emotion": "决然"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E06-S02-K13",
+            "order": 13,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                15,
+                18
+              ]
+            },
+            "beat": "transition",
+            "summary": "韩振东沉声开口年轻人",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "沉声、不悦",
+                "pose_position": "坐在办公桌后"
+              }
+            ],
+            "keyframe": "韩振东沉下脸，嘴唇微启",
+            "camera_movement": "static",
+            "action": "韩振东沉下脸 → 开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "年轻人——",
+                "emotion": "沉声"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

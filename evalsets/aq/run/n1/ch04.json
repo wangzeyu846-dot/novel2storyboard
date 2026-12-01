@@ -1,0 +1,219 @@
+{
+  "format_version": "0.1",
+  "chapter": 4,
+  "summary": "阿Q因调戏小尼姑而飘飘然，开始渴望女人。在赵太爷家舂米时，他竟向女仆吴妈求欢，被秀才痛打。吴妈哭闹欲寻短见，赵家上下惊动。地保出面调停，阿Q被迫接受苛刻条件，赔罪赔钱，失去布衫和工钱，最后身无分文。",
+  "plot_points": [
+    {
+      "summary": "阿Q因小尼姑之事感到异样，难以入睡，开始幻想女人。",
+      "paragraphs": [
+        1,
+        8
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P04-01",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q受传统思想影响，认为应有女人，但观念矛盾。",
+      "paragraphs": [
+        9,
+        14
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P04-02",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q在赵府舂米后与吴妈闲聊，突然跪下求欢。",
+      "paragraphs": [
+        15,
+        23
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈"
+      ],
+      "location": "赵府厨房",
+      "plot_point_id": "P04-03",
+      "chapter": 4
+    },
+    {
+      "summary": "吴妈惊叫逃走，秀才赶来用竹杠打阿Q。",
+      "paragraphs": [
+        24,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈",
+        "秀才"
+      ],
+      "location": "赵府厨房",
+      "plot_point_id": "P04-04",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q逃到舂米场，被打后反而安心，继续舂米。",
+      "paragraphs": [
+        30,
+        30
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "赵府舂米场",
+      "plot_point_id": "P04-05",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q被内院热闹吸引，发现吴妈哭闹，赵太爷持竹杠追打。",
+      "paragraphs": [
+        31,
+        36
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷",
+        "吴妈",
+        "少奶奶",
+        "邹七嫂",
+        "赵白眼",
+        "赵司晨",
+        "太太"
+      ],
+      "location": "赵府内院",
+      "plot_point_id": "P04-06",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q逃回土谷祠，地保前来教训并索要酒钱。",
+      "paragraphs": [
+        37,
+        39
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "地保"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P04-07",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q被迫接受五项条件，赔罪赔钱，生活陷入困顿。",
+      "paragraphs": [
+        40,
+        45
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P04-08",
+      "chapter": 4
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "阿Q",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的流浪雇农，自尊自大又麻木愚昧。"
+    },
+    {
+      "name": "吴妈",
+      "aliases": [
+        "小孤孀"
+      ],
+      "appearance_quotes": [],
+      "notes": "赵太爷家唯一的女仆，年轻守寡。"
+    },
+    {
+      "name": "秀才",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵太爷的儿子，用竹杠打阿Q。"
+    },
+    {
+      "name": "赵太爷",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的权势人物，严厉维护礼教。"
+    },
+    {
+      "name": "少奶奶",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "秀才的妻子，即将生产。"
+    },
+    {
+      "name": "邹七嫂",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵家邻居，劝解吴妈。"
+    },
+    {
+      "name": "赵白眼",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵家本家。"
+    },
+    {
+      "name": "赵司晨",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵家本家。"
+    },
+    {
+      "name": "太太",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵太爷的妻子，因丈夫买妾而绝食。"
+    },
+    {
+      "name": "地保",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "地方差役，借机勒索阿Q。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "土谷祠",
+      "description_quotes": []
+    },
+    {
+      "name": "赵府厨房",
+      "description_quotes": []
+    },
+    {
+      "name": "赵府舂米场",
+      "description_quotes": []
+    },
+    {
+      "name": "赵府内院",
+      "description_quotes": []
+    },
+    {
+      "name": "赵府",
+      "description_quotes": []
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

@@ -1,0 +1,146 @@
+{
+  "format_version": "0.1",
+  "chapter": 3,
+  "summary": "沈砚与唐小满深夜潜入档案室，找到云锦广场连廊被邓卫国私自改小主梁型号的图纸。邓卫国突然出现，威胁二人并试图掩盖，最终沈砚带走图纸，邓卫国则下令封板隐藏焊缝。",
+  "plot_points": [
+    {
+      "summary": "沈砚和唐小满深夜进入设计院，小满紧张但坚持帮忙。",
+      "paragraphs": [
+        1,
+        7
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "华衡设计院大厅",
+      "plot_point_id": "P03-01",
+      "chapter": 3
+    },
+    {
+      "summary": "两人在地下档案室找到云锦广场图纸。",
+      "paragraphs": [
+        8,
+        10
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-02",
+      "chapter": 3
+    },
+    {
+      "summary": "沈砚发现主梁型号被改小，并有邓卫国签名和所长章。",
+      "paragraphs": [
+        11,
+        16
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-03",
+      "chapter": 3
+    },
+    {
+      "summary": "沈砚拍照并拿走图纸原件，小满担心交差。",
+      "paragraphs": [
+        17,
+        24
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-04",
+      "chapter": 3
+    },
+    {
+      "summary": "邓卫国突然出现，指责二人盗取资料并威胁报警。",
+      "paragraphs": [
+        25,
+        34
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满",
+        "邓卫国"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-05",
+      "chapter": 3
+    },
+    {
+      "summary": "沈砚赌邓卫国不敢声张，邓卫国最终放行但下令封板隐藏焊缝。",
+      "paragraphs": [
+        35,
+        43
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满",
+        "邓卫国"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-06",
+      "chapter": 3
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "沈砚",
+      "aliases": [
+        "砚哥"
+      ],
+      "appearance_quotes": [],
+      "notes": "被停职的设计师，执着于查明真相。"
+    },
+    {
+      "name": "唐小满",
+      "aliases": [
+        "小满"
+      ],
+      "appearance_quotes": [
+        "她是个圆脸姑娘，扎着高马尾，套着一件大两号的灰色卫衣，怀里紧紧抱着一串钥匙，像抱着一颗炸弹。"
+      ],
+      "notes": "实习生，感激沈砚的帮助，冒险协助。"
+    },
+    {
+      "name": "邓卫国",
+      "aliases": [
+        "邓所",
+        "邓所长"
+      ],
+      "appearance_quotes": [
+        "他手里拎着车钥匙，夹克没扣，大概是从家里赶过来的，一张脸在惨白的灯光下发青。"
+      ],
+      "notes": "设计院所长，篡改图纸并试图掩盖。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "华衡设计院大厅",
+      "description_quotes": [
+        "晚上十点，华衡设计院一片漆黑，只有一楼保安室还亮着灯。"
+      ]
+    },
+    {
+      "name": "档案室",
+      "description_quotes": [
+        "铁皮柜一排排立着，空气里全是旧纸和樟脑丸的味道。"
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

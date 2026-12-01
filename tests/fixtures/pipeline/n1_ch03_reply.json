@@ -1,0 +1,85 @@
+{
+  "summary": "天亮雨停。陈伯送来顾川留下的铁盒，里面是他与一个陌生女人的旧照片和一句道歉。林晚决定去找他。",
+  "plot_points": [
+    {
+      "summary": "雨停了，林晚一夜没睡",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "importance": "color",
+      "characters": [
+        "林晚"
+      ],
+      "location": "顾家老宅卧室"
+    },
+    {
+      "summary": "陈伯送来顾川留下的旧铁盒",
+      "paragraphs": [
+        3,
+        3
+      ],
+      "importance": "core",
+      "characters": [
+        "林晚",
+        "陈伯"
+      ],
+      "location": "顾家老宅卧室"
+    },
+    {
+      "summary": "铁盒里是顾川和陌生女人的旧照片与道歉留言",
+      "paragraphs": [
+        4,
+        5
+      ],
+      "importance": "core",
+      "characters": [
+        "林晚"
+      ],
+      "location": "顾家老宅卧室"
+    },
+    {
+      "summary": "林晚合上铁盒，决定去找顾川",
+      "paragraphs": [
+        6,
+        7
+      ],
+      "importance": "core",
+      "characters": [
+        "林晚",
+        "陈伯"
+      ],
+      "location": "顾家老宅卧室"
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "林晚",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": null
+    },
+    {
+      "name": "陈伯",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": null
+    },
+    {
+      "name": "顾川",
+      "aliases": [
+        "先生"
+      ],
+      "appearance_quotes": [],
+      "notes": "一早出门，留下铁盒"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "顾家老宅卧室",
+      "description_quotes": [
+        "坐在卧室的窗边"
+      ]
+    }
+  ]
+}

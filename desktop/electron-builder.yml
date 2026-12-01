@@ -1,0 +1,116 @@
+appId: com.jingshu.desktop
+productName: 镜书
+directories:
+  output: release
+  buildResources: packaging
+electronDist: node_modules/electron/dist
+asar: true
+npmRebuild: false
+afterPack: scripts/sign-mac.mjs
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+  - '!node_modules/**/*'
+extraResources:
+  - from: build/backend/jingshu-server
+    to: backend/jingshu-server
+  - from: ../n2s.example.toml
+    to: n2s.example.toml
+  - from: ../docs/eval/report.md
+    to: reports/report.md
+  - from: ../docs/eval/dashboard-summary.json
+    to: reports/dashboard-summary.json
+  - from: ../THIRD_PARTY_NOTICES.md
+    to: THIRD_PARTY_NOTICES.md
+  - from: packaging/licenses
+    to: licenses
+    filter:
+      - XlsxWriter-3.3.4-LICENSE.txt
+      - cpython/LICENSE.build-standalone
+      - cpython/LICENSE.bzip2.txt
+      - cpython/LICENSE.expat.txt
+      - cpython/LICENSE.libffi.txt
+      - cpython/LICENSE.liblzma.txt
+      - cpython/LICENSE.mpdecimal.txt
+      - cpython/LICENSE.openssl-3.txt
+      - cpython/LICENSE.sqlite.txt
+      - cpython/LICENSE.txt
+      - electron/LICENSE
+      - electron/LICENSE.chromium
+      - electron/LICENSE.mantle
+      - electron/LICENSE.node
+      - electron/LICENSE.reactiveobjc
+      - electron/LICENSE.squirrel
+      - electron/LICENSES.chromium.html
+      - manifest.json
+      - markdown-it-py-4.3.0-LICENSE
+      - mdurl-0.1.2-LICENSE
+      - npm/react-dom/LICENSE
+      - npm/react/LICENSE
+      - npm/scheduler/LICENSE
+      - python/annotated-doc/LICENSE
+      - python/annotated-types/LICENSE
+      - python/anyio/LICENSE
+      - python/click/LICENSE.txt
+      - python/fastapi/LICENSE
+      - python/h11/LICENSE.txt
+      - python/httpcore2/LICENSE.md
+      - python/httpx2/LICENSE.md
+      - python/idna/LICENSE.md
+      - python/jiter/LICENSE
+      - python/markdown-it-py/LICENSE.markdown-it
+      - python/openai/LICENSE
+      - python/openai/httpx-aiohttp-LICENSE
+      - python/opentelemetry-api/LICENSE
+      - python/pydantic-core/LICENSE
+      - python/pydantic/LICENSE
+      - python/pygments/AUTHORS
+      - python/pygments/LICENSE
+      - python/pyinstaller/COPYING.txt
+      - python/sniffio/LICENSE
+      - python/sniffio/LICENSE.APACHE2
+      - python/sniffio/LICENSE.MIT
+      - python/starlette/LICENSE.md
+      - python/truststore/LICENSE
+      - python/typing-extensions/LICENSE
+      - python/typing-inspection/LICENSE
+      - python/uvicorn/LICENSE.md
+      - rust/jiter-crates.txt
+      - rust/pydantic-core-crates.txt
+  - from: packaging/examples/webnovel
+    to: examples/webnovel
+    filter:
+      - manifest.json
+      - public-config.toml
+      - source.json
+      - settings.json
+      - state.json
+      - n1/ch0[1-6].json
+      - n2/bible_draft.json
+      - n3/plan_draft.json
+      - review1/{bible,plan,points}.json
+      - n4/E0[1-3].json
+      - n5/E0[1-3].json
+      - n5/E0[1-3].pristine.json
+mac:
+  target:
+    - target: dmg
+      arch: arm64
+  category: public.app-category.productivity
+  # 由 afterPack 直接执行临时签名，避开内建签名的证书查找。
+  identity: null
+  hardenedRuntime: false
+  notarize: false
+  artifactName: novel2storyboard-${version}-${arch}.${ext}
+dmg:
+  title: 镜书 ${version}
+  contents:
+    - x: 140
+      y: 180
+      type: file
+    - x: 400
+      y: 180
+      type: link
+      path: /Applications
+publish: null

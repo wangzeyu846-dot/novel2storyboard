@@ -1,0 +1,413 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E09",
+  "scenes": [
+    {
+      "scene_id": "E09-S01",
+      "location_id": "L07",
+      "time_of_day": "day",
+      "weather_lighting": "正午日光从高窗斜入，照出满屋灰尘",
+      "summary": "阿Q被推进破衙门的小屋，与两个乡下人搭话，直言自己因想造反被抓。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q被推进一间小屋，栅栏门在脚跟后合上。",
+          "emotion": null,
+          "plot_point_id": "P09-02",
+          "line_id": "E09-L001"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他踉跄一下，抬头看见屋角还蹲着两个人。",
+          "emotion": null,
+          "plot_point_id": "P09-02",
+          "line_id": "E09-L002"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "你们也是乡下人？",
+          "emotion": "试探",
+          "plot_point_id": "P09-02",
+          "line_id": "E09-L003"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "我是因为想造反。",
+          "emotion": "爽利",
+          "plot_point_id": "P09-02",
+          "line_id": "E09-L004"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "两个乡下人互相看了一眼，没再说话。",
+          "emotion": null,
+          "plot_point_id": "P09-02",
+          "line_id": "E09-L005"
+        }
+      ]
+    },
+    {
+      "scene_id": "E09-S02",
+      "location_id": "L07",
+      "time_of_day": "day",
+      "weather_lighting": "大堂昏暗，案上点着油灯",
+      "summary": "阿Q被带上大堂，见到光头老头子，不由自主跪下。老头子审问，阿Q提到假洋鬼子不准他革命。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q被兵丁押上大堂，案后坐着光头老头子，两旁站满长衫人物。",
+          "emotion": null,
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L006"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q膝盖一软，跪了下去。",
+          "emotion": null,
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L007"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "你从实招来罢，免得吃苦。",
+          "emotion": "沉静",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L008"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "我早都知道了。招了可以放你。",
+          "emotion": "笃定",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L009"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "我本来要……来投……",
+          "emotion": "胡涂",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L010"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "那么，为什么不来的呢？",
+          "emotion": "和气",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L011"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "假洋鬼子不准我！",
+          "emotion": "愤然",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L012"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "胡说！此刻说，也迟了。",
+          "emotion": "严厉",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L013"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "现在你的同党在那里？",
+          "emotion": "逼问",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L014"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "什么？……",
+          "emotion": "茫然",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L015"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "那一晚打劫赵家的一伙人。",
+          "emotion": "清楚",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L016"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "他们没有来叫我。他们自己搬走了。",
+          "emotion": "愤愤",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L017"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "走到那里去了呢？说出来便放你了。",
+          "emotion": "更和气",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L018"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "我不知道，……他们没有来叫我……",
+          "emotion": "无辜",
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L019"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "老头子使了一个眼色，兵丁把阿Q抓回栅栏门里。",
+          "emotion": null,
+          "plot_point_id": "P09-04",
+          "line_id": "E09-L020"
+        }
+      ]
+    },
+    {
+      "scene_id": "E09-S03",
+      "location_id": "L07",
+      "time_of_day": "day",
+      "weather_lighting": "次日清晨，大堂光线清冷",
+      "summary": "阿Q第二次受审，被要求画花押，他战战兢兢画了一个不圆的圆圈。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "第二天上午，阿Q又被带上大堂，照旧跪下。",
+          "emotion": null,
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L021"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "你还有什么话说么？",
+          "emotion": "和气",
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L022"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "没有。",
+          "emotion": "木然",
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L023"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "长衫人物把一张纸和一支笔塞到阿Q手里。阿Q手一抖，几乎拿不住。",
+          "emotion": null,
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L024"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "我……我……不认得字。",
+          "emotion": "惶恐",
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L025"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "长衫人物指了指纸上一处。",
+          "emotion": null,
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L026"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "那么，便宜你，画一个圆圈！",
+          "emotion": "随意",
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L027"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q伏在地上，捏着笔的手不停发抖，使尽力气画下去。笔尖一抖，圆圈向外一耸，画成了瓜子模样。",
+          "emotion": null,
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L028"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "圈而不圆，是我行状上的污点。",
+          "emotion": "羞愧",
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L029"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "长衫人物一把抽走纸笔，兵丁把阿Q第二次抓进栅栏门。",
+          "emotion": null,
+          "plot_point_id": "P09-05",
+          "line_id": "E09-L030"
+        }
+      ]
+    },
+    {
+      "scene_id": "E09-S04",
+      "location_id": "L07",
+      "time_of_day": "day",
+      "weather_lighting": "上午日光白亮，照在衙门石阶上",
+      "summary": "阿Q第三次受审，被穿上白背心、反缚双手，押出衙门。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "第三次带上大堂，光头老头子照例坐着，阿Q照例跪下。",
+          "emotion": null,
+          "plot_point_id": "P09-07",
+          "line_id": "E09-L031"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "你还有什么话么？",
+          "emotion": "和气",
+          "plot_point_id": "P09-07",
+          "line_id": "E09-L032"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "没有。",
+          "emotion": "木然",
+          "plot_point_id": "P09-07",
+          "line_id": "E09-L033"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "几个短衫人物忽然给阿Q套上一件白背心，上面写着黑字。",
+          "emotion": null,
+          "plot_point_id": "P09-07",
+          "line_id": "E09-L034"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "这像是带孝，晦气。",
+          "emotion": "气苦",
+          "plot_point_id": "P09-07",
+          "line_id": "E09-L035"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q的两手被反缚起来，兵丁把他一直推出衙门外。",
+          "emotion": null,
+          "plot_point_id": "P09-07",
+          "line_id": "E09-L036"
+        }
+      ]
+    },
+    {
+      "scene_id": "E09-S05",
+      "location_id": "L08",
+      "time_of_day": "day",
+      "weather_lighting": "日头高照，街上尘土飞扬",
+      "summary": "阿Q被抬上无篷车游街示众，忽然明白自己将被杀头；他认得路，却不知这是游街。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q被抬上一辆没有篷的车，前面是背洋炮的兵和团丁，两旁挤满张着嘴的看客。",
+          "emotion": null,
+          "plot_point_id": "P09-08",
+          "line_id": "E09-L037"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "这岂不是去杀头么？",
+          "emotion": "惊急",
+          "plot_point_id": "P09-08",
+          "line_id": "E09-L038"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q两眼发黑，耳朵里喤的一声，身子晃了晃。",
+          "emotion": null,
+          "plot_point_id": "P09-08",
+          "line_id": "E09-L039"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "人生天地间，大约本来有时也未免要杀头的。",
+          "emotion": "泰然",
+          "plot_point_id": "P09-08",
+          "line_id": "E09-L040"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "车拐过街角，阿Q认得这条路，有些诧异。",
+          "emotion": null,
+          "plot_point_id": "P09-08",
+          "line_id": "E09-L041"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "怎么不向着法场走呢？",
+          "emotion": "诧异",
+          "plot_point_id": "P09-08",
+          "line_id": "E09-L042"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "人群里忽然闪过吴妈的脸。阿Q张了张嘴。",
+          "emotion": null,
+          "plot_point_id": "P09-08",
+          "line_id": "E09-L043"
+        },
+        {
+          "type": "off_screen",
+          "speaker_id": "C01",
+          "text": "好……",
+          "emotion": "想唱",
+          "plot_point_id": "P09-08",
+          "line_id": "E09-L044"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他只喊出半句，声音被看客的喧嚷淹没了。",
+          "emotion": null,
+          "plot_point_id": "P09-08",
+          "line_id": "E09-L045"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

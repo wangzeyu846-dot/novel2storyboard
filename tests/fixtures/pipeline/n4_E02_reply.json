@@ -1,0 +1,54 @@
+{
+  "scenes": [
+    {
+      "location_id": "L04",
+      "time_of_day": "dawn",
+      "weather_lighting": "雨后初晴，晨光从窗外照进来",
+      "summary": "陈伯送来顾川留下的铁盒，林晚决定去找他。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "天亮了。林晚坐在窗边，手里还捏着皱了的信纸。陈伯敲门进来，递上一个旧铁盒。",
+          "emotion": null,
+          "plot_point_id": "P03-02"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "先生一早出门了，让我把这个交给您。",
+          "emotion": "恭敬",
+          "plot_point_id": "P03-02"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "林晚打开铁盒，里面是一张发黄的照片：年轻的顾川站在一个陌生女人身边。",
+          "emotion": null,
+          "plot_point_id": "P03-03"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "照片背面写着：对不起，我本该早点告诉你。",
+          "emotion": null,
+          "plot_point_id": "P03-03"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "林晚看了很久，把照片放回铁盒，合上盖子，站起身。",
+          "emotion": null,
+          "plot_point_id": "P03-04"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "陈伯，备车，我要去找他。",
+          "emotion": "坚定",
+          "plot_point_id": "P03-04"
+        }
+      ]
+    }
+  ]
+}

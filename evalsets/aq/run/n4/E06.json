@@ -1,0 +1,266 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E06",
+  "scenes": [
+    {
+      "scene_id": "E06-S01",
+      "location_id": "L08",
+      "time_of_day": "day",
+      "weather_lighting": "午后日光，尘土飞扬",
+      "summary": "假洋鬼子挥哭丧棒打阿Q，阿Q辩解仍被打，感到第二件屈辱，随后自我安慰走开。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "假洋鬼子举着黄漆棍子，大步冲阿Q走来。",
+          "emotion": null,
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L001"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q缩紧脖子，耸起肩膀。",
+          "emotion": null,
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "棍子啪地打在阿Q头上。",
+          "emotion": null,
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L003"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "我说他！",
+          "emotion": "慌张",
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L004"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q指着旁边一个孩子。",
+          "emotion": null,
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L005"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "棍子又落下，拍！拍拍！",
+          "emotion": null,
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L006"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "这大约是生平第二件屈辱。",
+          "emotion": "麻木",
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L007"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q摸摸头，慢慢往前走。",
+          "emotion": null,
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L008"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "打完就完了，倒轻松些。",
+          "emotion": "自慰",
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L009"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "快到酒店门口，阿Q脸上露出笑意。",
+          "emotion": null,
+          "plot_point_id": "P03-06",
+          "line_id": "E06-L010"
+        }
+      ]
+    },
+    {
+      "scene_id": "E06-S02",
+      "location_id": "L08",
+      "time_of_day": "day",
+      "weather_lighting": "午后日光，街道嘈杂",
+      "summary": "阿Q遇见小尼姑，为泄愤而调戏她，酒店里的人大笑，阿Q得意忘形。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "小尼姑低头走来，光头新剃。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L011"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "怪不得晦气，原来见了你！",
+          "emotion": "敌忾",
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L012"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q迎上去，大声吐一口唾沫。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L013"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "咳，开！",
+          "emotion": "挑衅",
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L014"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "小尼姑不睬，低头快走。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L015"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q伸手摩她新剃的头皮，呆笑。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L016"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "秃儿！快回去，和尚等着你……",
+          "emotion": "戏弄",
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L017"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "你怎么动手动脚……",
+          "emotion": "羞愤",
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L018"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "小尼姑满脸通红，赶快走。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L019"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "酒店里的人哈哈大笑。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L020"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "和尚动得，我动不得？",
+          "emotion": "得意",
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L021"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q扭住小尼姑的面颊。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L022"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "酒店里的人又大笑。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L023"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q更得意，用力一拧才放手。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L024"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "王胡、假洋鬼子，全忘了。",
+          "emotion": "飘飘然",
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L025"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "今天的一切晦气都报了仇。",
+          "emotion": "得意",
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L026"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q飘飘然，仿佛要飞起来。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L027"
+        },
+        {
+          "type": "off_screen",
+          "speaker_id": "C05",
+          "text": "这断子绝孙的阿Q！",
+          "emotion": "哭腔",
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L028"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "哈哈哈！",
+          "emotion": "得意",
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L029"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "酒店里的人也九分得意地笑。",
+          "emotion": null,
+          "plot_point_id": "P03-07",
+          "line_id": "E06-L030"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

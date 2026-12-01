@@ -1,0 +1,1123 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E05",
+    "title": "屈辱的碰撞",
+    "source_chapters": [
+      3
+    ],
+    "synopsis": "阿Q与王胡并坐捉虱子，因自己捉得少而心生不平，骂王胡后反被抓住碰头。阿Q看到假洋鬼子走来，心里咒骂，并低声骂出“秃儿”。",
+    "scenes": [
+      {
+        "scene_id": "E05-S01",
+        "order": 1,
+        "location_id": "L01",
+        "time_of_day": "day",
+        "weather_lighting": "春日阳光照在墙根，暖融融的",
+        "summary": "阿Q醉醺醺地走到墙根，看见王胡赤膊捉虱子，便并排坐下也捉起来，却捉得少，心里不平衡。",
+        "shots": [
+          {
+            "shot_id": "E05-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q醉醺醺歪斜走在未庄街上",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "醉意朦胧，眼神发直",
+                "pose_position": "画面中央，身体歪斜前倾，双臂自然晃荡"
+              }
+            ],
+            "keyframe": "春日土街上，阿Q脚步歪斜、身子前倾，双手晃荡，街边土墙投下斜影",
+            "camera_movement": "follow",
+            "action": "阿Q从画面右侧歪斜走入 → 走到街心停住晃了晃",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "setup",
+            "summary": "墙根日光下王胡赤膊捉虱子",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "专注而漠然",
+                "pose_position": "画面下方偏左，蹲坐墙根，双手翻着夹袄"
+              }
+            ],
+            "keyframe": "墙根暖阳下，王胡赤着膊蹲坐，低头翻检破夹袄",
+            "camera_movement": "push_in",
+            "action": "王胡低头翻检夹袄 → 捏起一物凑近眼前",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q身上发痒，斜眼瞥王胡",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "疑惑发痒，带着提防",
+                "pose_position": "画面中央偏右，侧身站立，头微低斜眼"
+              }
+            ],
+            "keyframe": "阿Q侧脸近景，眉头微皱，眼珠斜向一侧，一只手挠着肩头",
+            "camera_movement": "static",
+            "action": "阿Q抬手挠肩 → 眼珠斜瞥向画面外",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q心中轻蔑地数落王胡",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "轻蔑，不屑",
+                "pose_position": "画面中央，面部特写，头微微偏斜"
+              }
+            ],
+            "keyframe": "阿Q面部特写，嘴角下撇，眼神轻蔑地斜视",
+            "camera_movement": "push_in",
+            "action": "阿Q嘴角一撇 → 眼神更斜",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "这王胡，又癞又胡，别人叫他王癞胡，我偏删去一个癞字。",
+                "emotion": "轻蔑"
+              }
+            ],
+            "duration_sec": 5.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q心里嫌王胡络腮胡新奇",
+            "shot_size": "close",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "不屑，眯眼打量",
+                "pose_position": "画面左下前景，只露肩头和侧脸"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "浑然不觉，低头捉虱",
+                "pose_position": "画面中景偏右，蹲坐墙根"
+              }
+            ],
+            "keyframe": "越过阿Q肩头，远处王胡蹲坐墙根，络腮胡清晰可见",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "癞不足为奇，只有这一部络腮胡子，实在新奇得叫人看不上眼。",
+                "emotion": "不屑"
+              }
+            ],
+            "duration_sec": 6.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q并排坐下脱袄翻检",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "故作镇定",
+                "pose_position": "画面右侧蹲坐，双手翻着夹袄"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "漠然",
+                "pose_position": "画面左侧蹲坐，低头捉虱"
+              }
+            ],
+            "keyframe": "墙根下阿Q与王胡并排蹲坐，阿Q脱下破夹袄搭在膝上翻检",
+            "camera_movement": "static",
+            "action": "阿Q一屁股坐下 → 脱下夹袄摊开翻检",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q翻检许久只捉到三四个",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "失望，皱眉",
+                "pose_position": "画面中央，俯身低头，双手在夹袄上"
+              }
+            ],
+            "keyframe": "阿Q摊开的破夹袄上，指尖捏着几只小虱子，神情失望",
+            "camera_movement": "static",
+            "action": "指尖拨弄夹袄 → 捏起一只小虱子",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "王胡一个接一个捉虱咬得响",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "满足，漫不经心",
+                "pose_position": "画面中央偏左，侧身低头"
+              }
+            ],
+            "keyframe": "王胡侧脸，手指捏着虱子送进嘴里，嘴唇微动",
+            "camera_movement": "push_in",
+            "action": "王胡捏起虱子 → 送进嘴里咬响",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q心里不平，觉得成何体统",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "不平，愤懑",
+                "pose_position": "画面中央，面部特写，头微低"
+              }
+            ],
+            "keyframe": "阿Q面部特写，腮帮鼓起，眼神愤愤不平",
+            "camera_movement": "push_in",
+            "action": "阿Q腮帮鼓起 → 眼神由斜视转为恼怒",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "看不上眼的王胡尚且这么多，自己倒这样少，成何体统！",
+                "emotion": "不平"
+              }
+            ],
+            "duration_sec": 5.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                5,
+                7
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q狠命咬虱却不及王胡响",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "恨恨，用力过猛",
+                "pose_position": "画面中央，仰头，嘴唇前突"
+              }
+            ],
+            "keyframe": "阿Q仰头把虱子塞进厚嘴唇，狠命一咬，腮帮紧绷",
+            "camera_movement": "static",
+            "action": "阿Q把虱子塞进嘴 → 狠命一咬，眉头拧紧",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E05-S02",
+        "order": 2,
+        "location_id": "L01",
+        "time_of_day": "day",
+        "weather_lighting": "日光依旧，墙根下尘土微扬",
+        "summary": "阿Q因捉虱子不如王胡而发怒，骂王胡后先动手，反被王胡抓住辫子碰头，跌出六尺远。",
+        "shots": [
+          {
+            "shot_id": "E05-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q癞疮通红，摔衣吐唾沫",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "恼怒，面红耳赤",
+                "pose_position": "画面中央站立，双手甩开，衣服落在脚边"
+              }
+            ],
+            "keyframe": "阿Q站着，癞疮疤块块通红，衣服摔在地上，正吐出一口唾沫",
+            "camera_movement": "static",
+            "action": "阿Q把衣服摔在地上 → 吐一口唾沫",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q愤恨骂出毛虫",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "愤恨，咬牙",
+                "pose_position": "画面中央，面部特写，头前倾"
+              }
+            ],
+            "keyframe": "阿Q面部特写，咬牙切齿，眼中冒火",
+            "camera_movement": "push_in",
+            "action": "阿Q嘴唇一咧 → 咬牙骂出",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "这毛虫！",
+                "emotion": "愤恨"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "王胡轻蔑抬眼",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "轻蔑，冷淡",
+                "pose_position": "画面中央偏左，蹲坐，头微抬"
+              }
+            ],
+            "keyframe": "王胡蹲坐原地，缓缓抬起眼皮，目光轻蔑",
+            "camera_movement": "static",
+            "action": "王胡低头 → 缓缓抬起眼来",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "王胡回骂癞皮狗",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "轻蔑，挑衅",
+                "pose_position": "画面中央，面部特写，下巴微扬"
+              }
+            ],
+            "keyframe": "王胡面部特写，嘴角挂着讥笑，眼神挑衅",
+            "camera_movement": "push_in",
+            "action": "王胡嘴角一挑 → 开口回骂",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "癞皮狗，你骂谁？",
+                "emotion": "轻蔑"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q叉腰昂头站起",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "武勇，故作强硬",
+                "pose_position": "画面中央，站立叉腰，下巴抬起"
+              }
+            ],
+            "keyframe": "阿Q站直身子，两手叉腰，昂着头，衣襟敞开",
+            "camera_movement": "static",
+            "action": "阿Q从蹲坐站起 → 两手叉腰昂头",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q强硬回嘴谁认便骂谁",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "武勇，逞强",
+                "pose_position": "画面中央，面部特写，仰头"
+              }
+            ],
+            "keyframe": "阿Q面部特写，昂头瞪眼，嘴张着",
+            "camera_movement": "push_in",
+            "action": "阿Q下巴一扬 → 大声回嘴",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "谁认便骂谁！",
+                "emotion": "武勇"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "王胡站起披上衣服",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "沉着，带着威胁",
+                "pose_position": "画面中央偏左，站立，双手拢衣"
+              }
+            ],
+            "keyframe": "王胡站起来，把破夹袄披上肩头，身形比阿Q壮实",
+            "camera_movement": "static",
+            "action": "王胡从墙根站起 → 披上衣服",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "王胡威胁骨头痒了么",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "威胁，阴沉",
+                "pose_position": "画面中央，面部特写，头微低"
+              }
+            ],
+            "keyframe": "王胡面部特写，眯眼盯着前方，嘴角下沉",
+            "camera_movement": "push_in",
+            "action": "王胡眯眼 → 冷冷开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "你的骨头痒了么？",
+                "emotion": "威胁"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q抢先一拳打去",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "凶狠，抢先发难",
+                "pose_position": "画面左侧，跨步前冲，右拳挥出"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "冷眼相对",
+                "pose_position": "画面右侧，站立未动"
+              }
+            ],
+            "keyframe": "阿Q跨步抢进，右拳挥出，王胡立在对面",
+            "camera_movement": "track",
+            "action": "阿Q跨步上前 → 挥出右拳",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "twist",
+            "summary": "王胡抓住阿Q一拉，阿Q跌进去",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "惊愕，失去平衡",
+                "pose_position": "画面中央，身体前倾，双脚踉跄"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "冷静用力",
+                "pose_position": "画面右侧，一手抓住对方手腕"
+              }
+            ],
+            "keyframe": "王胡一手抓住阿Q手腕，阿Q身子前倾踉跄，脚步凌乱",
+            "camera_movement": "pan",
+            "action": "王胡抓住阿Q手腕 → 顺势一拉，阿Q踉跄扑近",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "王胡扭住辫子往墙上碰头",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "痛苦，挣扎",
+                "pose_position": "画面中央偏左，弯腰低头，被按向墙"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "发狠",
+                "pose_position": "画面右侧，一手揪辫，一手按头"
+              }
+            ],
+            "keyframe": "王胡扭住阿Q辫子，把阿Q的头按向土墙，阿Q弯腰挣扎",
+            "camera_movement": "static",
+            "action": "王胡扭辫 → 把阿Q的头按向墙面",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K12",
+            "order": 12,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q歪头慌张喊君子动口",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "慌张，求饶",
+                "pose_position": "画面中央，头被按歪，脸朝镜头"
+              }
+            ],
+            "keyframe": "阿Q被按着歪头，脸涨红，嘴张着喊叫",
+            "camera_movement": "static",
+            "action": "阿Q歪着头 → 张嘴急喊",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "君子动口不动手！",
+                "emotion": "歪着头，慌张"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K13",
+            "order": 13,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "conflict",
+            "summary": "王胡不理，一连碰了五下",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "晕眩痛苦",
+                "pose_position": "画面中央偏左，弯腰被按在墙边"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "发狠不止",
+                "pose_position": "画面右侧，一手按头"
+              }
+            ],
+            "keyframe": "王胡按着阿Q的头在墙上连碰，尘土扬起，阿Q身子发软",
+            "camera_movement": "static",
+            "action": "王胡按头往墙上连碰五下 → 阿Q身子瘫软",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K14",
+            "order": 14,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                8,
+                16
+              ]
+            },
+            "beat": "transition",
+            "summary": "王胡一推，阿Q跌出六尺远",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "狼狈，晕头转向",
+                "pose_position": "画面下方远处，跌坐在地"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "满足，漠然",
+                "pose_position": "画面中景偏右，转身欲走"
+              }
+            ],
+            "keyframe": "阿Q跌坐远处地上，王胡拍拍手转身离去，墙根尘土未散",
+            "camera_movement": "pull_out",
+            "action": "王胡用力一推 → 阿Q跌出六尺远，王胡转身走开",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E05-S03",
+        "order": 3,
+        "location_id": "L01",
+        "time_of_day": "day",
+        "weather_lighting": "日光偏斜，远处人影渐近",
+        "summary": "阿Q看见假洋鬼子走来，心里咒骂，因正气忿，不由低声骂出“秃儿”。",
+        "shots": [
+          {
+            "shot_id": "E05-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                19,
+                22
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q爬起揉额，远远看见人来",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "晕眩，警觉",
+                "pose_position": "画面中央，半起身，一手撑地一手揉额"
+              }
+            ],
+            "keyframe": "阿Q从地上爬起，一手揉着额头，抬眼望向街道远处",
+            "camera_movement": "static",
+            "action": "阿Q撑地爬起 → 抬手揉额，抬头远望",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                19,
+                22
+              ]
+            },
+            "beat": "setup",
+            "summary": "来人假洋鬼子腿直直戴假辫",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "矜持，目空一切",
+                "pose_position": "画面中央远处，直腿迈步走来"
+              }
+            ],
+            "keyframe": "街道远处，假洋鬼子迈着直腿走来，头上假辫子垂着，身影渐渐清晰",
+            "camera_movement": "push_in",
+            "action": "假洋鬼子从远处走来 → 身形渐近",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                19,
+                22
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q心里骂假洋鬼子里通外国",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "厌恶，鄙夷",
+                "pose_position": "画面中央，面部特写，侧脸斜视"
+              }
+            ],
+            "keyframe": "阿Q面部特写，眉头紧皱，眼神厌恶地斜视远处",
+            "camera_movement": "push_in",
+            "action": "阿Q眉头一皱 → 眼神变得厌恶",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "假洋鬼子！里通外国的人！",
+                "emotion": "厌恶"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                19,
+                22
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q心中认定假辫子不配做人",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "痛绝，憎恶",
+                "pose_position": "画面中央偏右，侧脸近景"
+              }
+            ],
+            "keyframe": "阿Q侧脸近景，嘴角紧抿，眼神痛绝",
+            "camera_movement": "static",
+            "action": "阿Q嘴角紧抿 → 眼神更沉",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "辫子而至于假，就是没有了做人的资格。",
+                "emotion": "痛绝"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                19,
+                22
+              ]
+            },
+            "beat": "buildup",
+            "summary": "假洋鬼子渐渐走近",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "倨傲，漠然",
+                "pose_position": "画面中央，站立迈步，身形渐大"
+              }
+            ],
+            "keyframe": "假洋鬼子走近，直腿迈步，假辫子在肩后晃动，神情倨傲",
+            "camera_movement": "push_in",
+            "action": "假洋鬼子一步步走近 → 停在画面中景",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                19,
+                22
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q气忿要报仇，嘴唇动了动",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "气忿，暗藏报仇之意",
+                "pose_position": "画面中央偏左，侧身站立，头微低"
+              }
+            ],
+            "keyframe": "阿Q侧脸近景，嘴唇微动，眼神愤恨地盯着前方",
+            "camera_movement": "static",
+            "action": "阿Q嘴唇动了动 → 眼神更狠",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 3,
+              "paragraphs": [
+                19,
+                22
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q低声骂出秃儿驴",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "低声，愤恨",
+                "pose_position": "画面中央，面部特写，头微侧"
+              }
+            ],
+            "keyframe": "阿Q面部特写，嘴唇半张，眼神愤恨，低声吐字",
+            "camera_movement": "push_in",
+            "action": "阿Q嘴唇翕动 → 低声骂出，眼神闪躲",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "秃儿。驴……",
+                "emotion": "低声，愤恨"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

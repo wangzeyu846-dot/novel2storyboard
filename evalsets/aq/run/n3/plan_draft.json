@@ -1,0 +1,765 @@
+{
+  "format_version": "0.1",
+  "decisions": [
+    {
+      "plot_point_id": "P01-01",
+      "decision": "merge",
+      "merged_into": "P01-02",
+      "reason": "作者作传愿望与内心矛盾与传记名目讨论合并，作为开篇背景。"
+    },
+    {
+      "plot_point_id": "P01-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-04",
+      "decision": "merge",
+      "merged_into": "P01-03",
+      "reason": "名字写法讨论与姓的来历合并，简化阿Q身份介绍。"
+    },
+    {
+      "plot_point_id": "P01-05",
+      "decision": "merge",
+      "merged_into": "P01-03",
+      "reason": "籍贯讨论与姓的来历合并，避免重复。"
+    },
+    {
+      "plot_point_id": "P01-06",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "作者自我安慰的细节对主线无影响，可删。"
+    },
+    {
+      "plot_point_id": "P01-07",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "序言结束语无实质内容，删。"
+    },
+    {
+      "plot_point_id": "P02-01",
+      "decision": "merge",
+      "merged_into": "P02-02",
+      "reason": "吹嘘先前阔与无固定职业合并，展示阿Q境况。"
+    },
+    {
+      "plot_point_id": "P02-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-03",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "自尊自负的内心描写对主线影响小，删。"
+    },
+    {
+      "plot_point_id": "P02-04",
+      "decision": "merge",
+      "merged_into": "P02-05",
+      "reason": "癞疮疤忌讳与闲人犯讳合并，直接进入冲突。"
+    },
+    {
+      "plot_point_id": "P02-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-08",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "日常活动描述与主线关系不大，删。"
+    },
+    {
+      "plot_point_id": "P02-09",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-10",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-02",
+      "decision": "merge",
+      "merged_into": "P03-03",
+      "reason": "捉虱子起因与冲突合并。"
+    },
+    {
+      "plot_point_id": "P03-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-04",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "阿Q内心屈辱及怀疑可并入后文，删。"
+    },
+    {
+      "plot_point_id": "P03-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-01",
+      "decision": "merge",
+      "merged_into": "P04-02",
+      "reason": "幻想女人与观念矛盾合并，展示阿Q心理。"
+    },
+    {
+      "plot_point_id": "P04-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-05",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "阿Q被打后继续舂米与主线关联小，删。"
+    },
+    {
+      "plot_point_id": "P04-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-08",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-01",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "过渡性描写，删。"
+    },
+    {
+      "plot_point_id": "P05-02",
+      "decision": "merge",
+      "merged_into": "P05-03",
+      "reason": "女人躲避与无人做工合并，体现阿Q处境。"
+    },
+    {
+      "plot_point_id": "P05-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-04",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "被赶出与无人做工重复，删。"
+    },
+    {
+      "plot_point_id": "P05-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-06",
+      "decision": "merge",
+      "merged_into": "P05-07",
+      "reason": "相遇怒骂与扭打合并。"
+    },
+    {
+      "plot_point_id": "P05-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-08",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "扭打后散去无重要信息，删。"
+    },
+    {
+      "plot_point_id": "P05-09",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-10",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-11",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-12",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-13",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-02",
+      "decision": "merge",
+      "merged_into": "P06-01",
+      "reason": "掌柜对话与阿Q回来合并。"
+    },
+    {
+      "plot_point_id": "P06-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-04",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "城里见闻描述对主线影响小，删。"
+    },
+    {
+      "plot_point_id": "P06-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-08",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-09",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-10",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-11",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P07-01",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "乌篷船夜泊是背景铺垫，可删。"
+    },
+    {
+      "plot_point_id": "P07-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P07-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P07-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P07-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P07-06",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "懊悔与错过革命可并入后文，删。"
+    },
+    {
+      "plot_point_id": "P08-01",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "未庄变化背景，删。"
+    },
+    {
+      "plot_point_id": "P08-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P08-03",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "对小D盘辫的愤怒与主线关系小，删。"
+    },
+    {
+      "plot_point_id": "P08-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P08-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P08-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P08-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P08-08",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P09-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P09-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P09-03",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "大堂环境描写可并入审问情节，删。"
+    },
+    {
+      "plot_point_id": "P09-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P09-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P09-06",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "举人老爷与把总争吵与阿Q主线关联小，删。"
+    },
+    {
+      "plot_point_id": "P09-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P09-08",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P09-09",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P09-10",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P09-11",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "阿Q死后各方反应对主线收尾非必要，删。"
+    }
+  ],
+  "episodes": [
+    {
+      "title": "阿Q是谁",
+      "synopsis": "作者为阿Q作传，探讨其名目，最终定为“正传”。阿Q因自称姓赵被赵太爷打骂，从此不知其姓，名字写法也难确定。",
+      "plot_point_ids": [
+        "P01-02",
+        "P01-03"
+      ],
+      "hook": "阿Q到底姓什么？他为何连姓都不能有？",
+      "episode_id": "E01"
+    },
+    {
+      "title": "精神胜利法",
+      "synopsis": "阿Q无固定职业，做短工为生，因“真能做”的赞扬而高兴。闲人犯他癞疮疤的忌讳，他怒目而视，被打后以“儿子打老子”自我安慰。",
+      "plot_point_ids": [
+        "P02-02",
+        "P02-05",
+        "P02-06"
+      ],
+      "hook": "阿Q被打了，却说自己赢了，他还能怎么自我安慰？",
+      "episode_id": "E02"
+    },
+    {
+      "title": "自轻自贱的胜利",
+      "synopsis": "闲人逼阿Q自认“人打畜生”，阿Q改口“打虫豸”，被打后以“第一个自轻自贱”自慰。阿Q在赌摊赢钱却遭抢劫，感到失败的苦痛。",
+      "plot_point_ids": [
+        "P02-07",
+        "P02-09"
+      ],
+      "hook": "阿Q真的能永远用精神胜利法化解痛苦吗？",
+      "episode_id": "E03"
+    },
+    {
+      "title": "转败为胜",
+      "synopsis": "阿Q打自己耳光，当作打了别人，转败为胜，心满意足睡去。阿Q因被赵太爷打而出了名，大家仿佛格外尊敬他。",
+      "plot_point_ids": [
+        "P02-10",
+        "P03-01"
+      ],
+      "hook": "阿Q的“胜利”能持续多久？",
+      "episode_id": "E04"
+    },
+    {
+      "title": "屈辱的碰撞",
+      "synopsis": "阿Q与王胡并坐捉虱子，因自己捉得少而心生不平，骂王胡后反被抓住碰头。阿Q看到假洋鬼子走来，心里咒骂，并低声骂出“秃儿”。",
+      "plot_point_ids": [
+        "P03-03",
+        "P03-05"
+      ],
+      "hook": "阿Q接连受辱，他会如何反应？",
+      "episode_id": "E05"
+    },
+    {
+      "title": "两件屈辱",
+      "synopsis": "假洋鬼子用哭丧棒打阿Q，阿Q分辩说骂的是孩子，仍被打，感到第二件屈辱。阿Q遇见小尼姑，为泄愤而调戏她，酒店里的人大笑，阿Q得意忘形。",
+      "plot_point_ids": [
+        "P03-06",
+        "P03-07"
+      ],
+      "hook": "调戏小尼姑后，阿Q的内心起了什么变化？",
+      "episode_id": "E06"
+    },
+    {
+      "title": "女人的幻想",
+      "synopsis": "阿Q因小尼姑之事感到异样，难以入睡，开始幻想女人。阿Q受传统思想影响，认为应有女人，但观念矛盾。",
+      "plot_point_ids": [
+        "P04-02"
+      ],
+      "hook": "阿Q会做出什么出格的举动？",
+      "episode_id": "E07"
+    },
+    {
+      "title": "向吴妈求欢",
+      "synopsis": "阿Q在赵府舂米后与吴妈闲聊，突然跪下求欢。吴妈惊叫逃走，秀才赶来用竹杠打阿Q。",
+      "plot_point_ids": [
+        "P04-03",
+        "P04-04"
+      ],
+      "hook": "阿Q闯下大祸，赵家会如何处置他？",
+      "episode_id": "E08"
+    },
+    {
+      "title": "赵家的惩罚",
+      "synopsis": "阿Q被内院热闹吸引，发现吴妈哭闹，赵太爷持竹杠追打。阿Q逃回土谷祠，地保前来教训并索要酒钱。",
+      "plot_point_ids": [
+        "P04-06",
+        "P04-07"
+      ],
+      "hook": "阿Q被迫接受什么条件？",
+      "episode_id": "E09"
+    },
+    {
+      "title": "困顿的日子",
+      "synopsis": "阿Q被迫接受五项条件，赔罪赔钱，生活陷入困顿。阿Q发现酒店不赊账、老头子催他走、无人叫他做工。",
+      "plot_point_ids": [
+        "P04-08",
+        "P05-03"
+      ],
+      "hook": "阿Q如何生存下去？",
+      "episode_id": "E10"
+    },
+    {
+      "title": "与小D的争斗",
+      "synopsis": "阿Q得知是小D抢了饭碗，气愤地唱戏泄愤。阿Q在钱府照壁前与小D相遇，互相怒骂，扭打起来，势均力敌。",
+      "plot_point_ids": [
+        "P05-05",
+        "P05-07"
+      ],
+      "hook": "阿Q能夺回饭碗吗？",
+      "episode_id": "E11"
+    },
+    {
+      "title": "饥饿求食",
+      "synopsis": "阿Q饥饿难耐，变卖衣物后决定出门求食。阿Q走到静修庵外，爬墙进入菜园，拔萝卜时被小尼姑发现，老尼姑出来指责。",
+      "plot_point_ids": [
+        "P05-09",
+        "P05-10",
+        "P05-11"
+      ],
+      "hook": "阿Q能逃脱吗？",
+      "episode_id": "E12"
+    },
+    {
+      "title": "进城之路",
+      "synopsis": "阿Q逃跑，被黑狗追赶，丢萝卜脱身。阿Q拾萝卜离开，吃完后决定进城。",
+      "plot_point_ids": [
+        "P05-12",
+        "P05-13"
+      ],
+      "hook": "阿Q进城后会有怎样的遭遇？",
+      "episode_id": "E13"
+    },
+    {
+      "title": "衣锦还乡",
+      "synopsis": "阿Q中秋后回到未庄，在酒店用现钱买酒，穿着新衣，众人对他刮目相看。阿Q的中兴史传遍全未庄，人们探听出他在举人老爷家帮忙，但因不满而离开。",
+      "plot_point_ids": [
+        "P06-01",
+        "P06-03"
+      ],
+      "hook": "阿Q的“中兴”背后藏着什么秘密？",
+      "episode_id": "E14"
+    },
+    {
+      "title": "杀革命党的威风",
+      "synopsis": "阿Q讲述杀革命党的场景，并突然用手劈向王胡后颈，吓坏众人。阿Q带回的旧衣物在未庄女人中引起轰动，她们争相购买并追问他还有没有货。",
+      "plot_point_ids": [
+        "P06-05",
+        "P06-06"
+      ],
+      "hook": "阿Q的货来自哪里？",
+      "episode_id": "E15"
+    },
+    {
+      "title": "赵家的买卖",
+      "synopsis": "赵太爷一家得知阿Q有便宜货，托邹七嫂去寻他，并特准点油灯等待。阿Q来赵府，赵太爷问旧物，阿Q说只剩门幕。",
+      "plot_point_ids": [
+        "P06-07",
+        "P06-08"
+      ],
+      "hook": "赵太爷会买下门幕吗？",
+      "episode_id": "E16"
+    },
+    {
+      "title": "地位的跌落",
+      "synopsis": "赵太爷对阿Q失望，与秀才商议提防他，但决定不驱逐，并叮嘱邹七嫂保密。地保上门索取门幕和孝敬钱，村人对阿Q转为敬而远之。",
+      "plot_point_ids": [
+        "P06-09",
+        "P06-10"
+      ],
+      "hook": "阿Q的真实底细会被揭穿吗？",
+      "episode_id": "E17"
+    },
+    {
+      "title": "小贼的真相",
+      "synopsis": "闲人们探出阿Q其实是个不敢再偷的小贼，他的地位从此一落千丈。",
+      "plot_point_ids": [
+        "P06-11"
+      ],
+      "hook": "阿Q将如何面对接下来的变故？",
+      "episode_id": "E18"
+    },
+    {
+      "title": "革命来了",
+      "synopsis": "阿Q见革命党使举人老爷害怕，心生快意，决定投降革命党。阿Q醉酒后高喊造反，未庄人惊惧，赵太爷等人改称“老Q”探口风。",
+      "plot_point_ids": [
+        "P07-02",
+        "P07-03"
+      ],
+      "hook": "阿Q的“革命”会带来什么？",
+      "episode_id": "E19"
+    },
+    {
+      "title": "革命幻想",
+      "synopsis": "阿Q回土谷祠，幻想革命后复仇、敛财和挑选女人。阿Q到静修庵，得知赵秀才和假洋鬼子已来革过命，砸龙牌、抢宣德炉。",
+      "plot_point_ids": [
+        "P07-04",
+        "P07-05"
+      ],
+      "hook": "阿Q能实现他的幻想吗？",
+      "episode_id": "E20"
+    },
+    {
+      "title": "盘辫风潮",
+      "synopsis": "未庄兴起盘辫风潮，阿Q也学样盘辫。赵秀才托假洋鬼子买来银桃子，身份大增，阿Q悟出要结识革命党。",
+      "plot_point_ids": [
+        "P08-02",
+        "P08-04"
+      ],
+      "hook": "阿Q能接近革命党吗？",
+      "episode_id": "E21"
+    },
+    {
+      "title": "投靠被拒",
+      "synopsis": "阿Q去钱府找假洋鬼子，见他向赵白眼等人吹嘘革命。阿Q鼓起勇气开口，却被假洋鬼子赶出钱府。",
+      "plot_point_ids": [
+        "P08-05",
+        "P08-06"
+      ],
+      "hook": "阿Q的出路在哪里？",
+      "episode_id": "E22"
+    },
+    {
+      "title": "赵家遭抢",
+      "synopsis": "阿Q绝望，深夜回土谷祠途中遇见小D，得知赵家遭抢。阿Q目睹赵家被抢，因未参与而痛恨假洋鬼子，决意告发。",
+      "plot_point_ids": [
+        "P08-07",
+        "P08-08"
+      ],
+      "hook": "阿Q会去告发吗？",
+      "episode_id": "E23"
+    },
+    {
+      "title": "被捕",
+      "synopsis": "阿Q在半夜被一队兵、团丁、警察和侦探包围土谷祠抓走。阿Q被关进县城破衙门的小屋，与两个乡下人交谈，承认自己因想造反被抓。",
+      "plot_point_ids": [
+        "P09-01",
+        "P09-02"
+      ],
+      "hook": "阿Q将面临怎样的审判？",
+      "episode_id": "E24"
+    },
+    {
+      "title": "画花押",
+      "synopsis": "阿Q被带上大堂，老头子审问阿Q，阿Q提到假洋鬼子不准他投革命党，并说抢劫的人没有叫他。阿Q第二次受审，被要求画花押，他因不识字而画了一个不圆的圆圈。",
+      "plot_point_ids": [
+        "P09-04",
+        "P09-05"
+      ],
+      "hook": "阿Q的命运将如何？",
+      "episode_id": "E25"
+    },
+    {
+      "title": "游街示众",
+      "synopsis": "阿Q第三次受审后被穿上白背心，反缚双手，押出衙门。阿Q被抬上无篷车游街示众，意识到自己将被杀头。",
+      "plot_point_ids": [
+        "P09-07",
+        "P09-08"
+      ],
+      "hook": "阿Q在生命的最后时刻会想什么？",
+      "episode_id": "E26"
+    },
+    {
+      "title": "大团圆",
+      "synopsis": "阿Q在人群中看到吴妈，想唱戏却因手被捆而作罢，只喊出半句“过了二十年又是一个”。阿Q回想起饿狼的眼睛，感到围观者的眼睛更可怕，最终在恐惧中被枪毙。",
+      "plot_point_ids": [
+        "P09-09",
+        "P09-10"
+      ],
+      "hook": "阿Q死了，未庄人会如何评价他？",
+      "episode_id": "E27"
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

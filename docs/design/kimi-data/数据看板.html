@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>镜书 · 数据看板定稿设计</title>
+  <link rel="stylesheet" href="./数据看板.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="应用导航示意">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div><strong>镜书</strong><small>NOVEL TO STORYBOARD</small></div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item" type="button"><span class="nav-icon">▤</span>作品</button>
+        <button class="nav-item" type="button"><span class="nav-icon">✓</span>人工审核</button>
+        <button class="nav-item active" type="button" aria-current="page"><span class="nav-icon">▥</span>数据看板</button>
+      </nav>
+      <p class="side-label">当前范围</p>
+      <div class="side-scope"><strong id="side-title">山海邮局</strong><small id="side-subtitle">单部作品 · 只读统计</small></div>
+      <div class="side-bottom"><strong>定稿静态设计</strong>所有数字均为示意，不读取作品，不调用模型。</div>
+    </aside>
+
+    <main class="main">
+      <header class="toolbar">
+        <h1>数据看板</h1>
+        <span class="readonly">只读 · 不修改作品</span>
+        <span class="spacer"></span>
+        <span class="capture-time">截至 2026-11-28 20:00（北京时间）</span>
+        <button class="demo-badge" id="theme-toggle" type="button">切换深浅色</button>
+      </header>
+
+      <div class="dashboard-scroll">
+        <div class="dashboard-content">
+          <div class="page-head">
+            <div>
+              <h2 id="page-title">山海邮局</h2>
+              <p id="page-description">从可靠记录中回看生成消耗、修复过程与当前人工处理进度。历史事实与当前快照分开呈现。</p>
+            </div>
+            <span class="demo-badge">全部数字为示意</span>
+          </div>
+
+          <section class="controls" aria-label="看板范围与场景切换">
+            <div class="control">
+              <span>统计范围</span>
+              <div class="scope-tabs">
+                <button id="scope-project" type="button">单部作品</button>
+                <button id="scope-all" type="button">全部汇总</button>
+              </div>
+            </div>
+            <label class="control"><span>作品</span><select class="select" id="project-select"><option>山海邮局（示意）</option></select></label>
+            <label class="control"><span>日趋势窗口</span><select class="select"><option>近 7 天 · 北京时间</option></select></label>
+            <label class="control"><span>设计场景</span><select class="select" id="scenario-select">
+              <option value="project">单部作品 · 正常</option>
+              <option value="all">全部汇总 · 示例单列</option>
+              <option value="upgrade">刚升级 · 旧记录可读</option>
+              <option value="mixed">新旧混合 · 部分记录</option>
+              <option value="empty">可靠空窗口 · 无样本</option>
+              <option value="busy">作品正忙 · 暂不可用</option>
+              <option value="corrupt">作品损坏 · 当前不可用</option>
+            </select></label>
+            <p class="range-note">2026-11-22 至 2026-11-28<br>按可靠响应时间归入北京时间自然日</p>
+          </section>
+
+          <div class="state-legend" aria-label="六种数据状态图例">
+            <span>● 正常｜实线</span><span>○ 无样本｜点线</span><span>◌ 未记录｜虚线</span>
+            <span>◇ 未知｜双线</span><span>◨ 部分记录｜虚线章＋纹理</span><span>× 不可用｜双线</span>
+          </div>
+          <div class="scope-message" id="scope-message" role="status"></div>
+
+          <section class="dashboard-section" aria-labelledby="works-heading">
+            <div class="section-heading">
+              <h2 id="works-heading">作品数据</h2>
+              <p>先看来路，再看数字</p>
+              <p class="section-note" id="works-note">比例均由服务端汇总原始分子与分母；页面不平均各作品百分比。</p>
+            </div>
+            <div class="coverage-strip" id="coverage-strip"></div>
+            <div id="metric-groups"></div>
+
+            <div class="metric-group">
+              <h3>按天趋势与分组构成</h3>
+              <div class="chart-grid" id="bar-charts"></div>
+              <div class="chart-grid" id="trend-charts"></div>
+              <div class="date-unknown" id="date-unknown"></div>
+            </div>
+          </section>
+
+          <section class="example-section" id="example-section" aria-labelledby="example-heading" hidden>
+            <div class="example-head"><h2 id="example-heading">内置示例 · 独立展示</h2><span>不混入上方全部真实作品的任何分子、分母</span></div>
+            <div class="example-body">
+              <div><span>浏览与导出</span><strong>免费，不调用模型</strong></div>
+              <div><span>示例历史用量</span><strong>◌ 未记录，不按 0 汇总</strong></div>
+              <div><span>包含方式</span><strong>单列；不计入真实作品消耗</strong></div>
+            </div>
+          </section>
+
+          <section class="evaluation-section" aria-labelledby="evaluation-heading">
+            <div class="section-heading">
+              <h2 id="evaluation-heading">评测数据</h2>
+              <p>同一实验、同一重复编号独立成组</p>
+              <p class="section-note">这是冻结评测集上的实验结果，不是当前作品的质量评分。</p>
+            </div>
+            <div class="eval-warning">
+              <strong>标注来源：AI 助手代标注，非作者本人评分。</strong>
+              评委均分与人工一致率只用于比较实验；不能解释成作品质量、艺术表现或上线结论。不同评测集、评分卡、节点、实验和重复编号不混合。
+            </div>
+            <div class="eval-context">
+              <div><span>评测集名称</span><strong>港口故事冻结集 v3（示意）</strong></div>
+              <div><span>评测集版本 / 指纹</span><strong>v3 · eval: 7f3a…c912（示意）</strong></div>
+              <div><span>节点</span><strong>N5 · 分镜拆解</strong></div>
+              <div><span>评分卡版本</span><strong>镜数与时长评分卡 v2（示意）</strong></div>
+              <div><span>评分卡指纹</span><strong>rubric: 28bd…a610（示意）</strong></div>
+              <div><span>实验 / 配置</span><strong>实验 3 · 拆节点流程 · 配置 B</strong></div>
+              <div><span>重复编号</span><strong>第 1 次重复 · 不与其他重复合并</strong></div>
+              <div><span>评委模型</span><strong>DeepSeek（历史示意记录）</strong></div>
+              <div><span>样本数与日期</span><strong>30 个有效样本 · 2026-11-27</strong></div>
+            </div>
+            <div class="eval-grid">
+              <article class="eval-card">
+                <h3>程序指标 · 逐项列出</h3>
+                <div class="eval-rows">
+                  <div class="eval-row"><div class="eval-row-head"><strong>目标镜数范围</strong><b>60.0%</b></div><p><strong>18 个符合 ÷ 30 个适用样本</strong>；不适用样本不进入分母。</p><div class="eval-meter"><span style="--value:60%"></span></div></div>
+                  <div class="eval-row"><div class="eval-row-head"><strong>目标时长范围</strong><b>40.0%</b></div><p><strong>12 个符合 ÷ 30 个适用样本</strong>；不是通用通过率。</p><div class="eval-meter"><span style="--value:40%"></span></div></div>
+                  <div class="eval-row"><div class="eval-row-head"><strong>原文段落覆盖</strong><b>90.0%</b></div><p><strong>27 个符合 ÷ 30 个适用样本</strong>；逐项保留各自口径。</p><div class="eval-meter"><span style="--value:90%"></span></div></div>
+                </div>
+                <div class="eval-meta">程序校验结果 · 不合成一个“总通过率” · 数字均为示意</div>
+              </article>
+              <article class="eval-card">
+                <h3>评委维度均分 · 5 分制</h3>
+                <div class="eval-rows">
+                  <div class="eval-row"><div class="eval-row-head"><strong>结构完整性</strong><b>4.12 / 5</b></div><p><strong>有效分数和 123.6 ÷ 30 个有效评分</strong>；无效评分不当作 0 分。</p><div class="eval-meter"><span style="--value:82.4%"></span></div></div>
+                  <div class="eval-row"><div class="eval-row-head"><strong>可拍摄性</strong><b>3.85 / 5</b></div><p><strong>有效分数和 115.5 ÷ 30 个有效评分</strong>；不同维度分别计算。</p><div class="eval-meter"><span style="--value:77%"></span></div></div>
+                </div>
+                <div class="eval-meta">仅属于本评测集、评分卡、实验与第 1 次重复 · 数字均为示意</div>
+              </article>
+              <article class="eval-card">
+                <h3>人工与评委一致程度</h3>
+                <div class="eval-rows">
+                  <div class="eval-row"><div class="eval-row-head"><strong>完全一致率</strong><b>53.3%</b></div><p><strong>完全相同 16 对 ÷ 30 个有效配对</strong>。</p><div class="eval-meter"><span style="--value:53.3%"></span></div></div>
+                  <div class="eval-row"><div class="eval-row-head"><strong>相差不超过 1 分</strong><b>96.7%</b></div><p><strong>绝对差 ≤ 1 的 29 对 ÷ 同一组 30 个有效配对</strong>。</p><div class="eval-meter"><span style="--value:96.7%"></span></div></div>
+                </div>
+                <div class="eval-meta">“人工”侧为 AI 助手代标注，非作者本人评分 · 数字均为示意</div>
+              </article>
+              <article class="eval-card">
+                <h3>阅读限制与版本边界</h3>
+                <div class="eval-rows">
+                  <div class="eval-row"><div class="eval-row-head"><strong>小样本，只作实验线索</strong></div><p>本组仅运行第 1 次重复、30 个有效样本；不能外推为稳定结论。</p></div>
+                  <div class="eval-row"><div class="eval-row-head"><strong>历史版本不可倒填</strong></div><p>缺少评分卡版本时显示“未知版本”，不使用当前评分卡补写历史。</p></div>
+                  <div class="eval-row"><div class="eval-row-head"><strong>不重复累计</strong></div><p>重复运行分别展示；不将多次重复混合成一个更大的样本数。</p></div>
+                </div>
+                <div class="eval-meta">本区为设计定稿中的固定限制说明，不是可关闭的临时提示。</div>
+              </article>
+            </div>
+            <div class="eval-limits"><strong>再次强调：评测分数不是当前作品的质量评分。</strong>它既不代表作者满意度，也不代表分镜的艺术质量；当前作品是否可继续，仍应回到正式分镜与人工审核。</div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const state = params.get('state') || 'project';
+    const theme = params.get('theme') === 'dark' ? 'dark' : 'light';
+    document.documentElement.dataset.theme = theme;
+    if (params.get('full') === '1') document.documentElement.classList.add('full-preview');
+
+    const labels = { ok: '● 正常', empty: '○ 无样本', unrecorded: '◌ 未记录', unknown: '◇ 未知', partial: '◨ 部分记录', unavailable: '× 不可用' };
+    const scenes = {
+      project: {
+        title: '山海邮局', side: '单部作品 · 只读统计', scope: 'project',
+        description: '从可靠记录中回看生成消耗、修复过程与当前人工处理进度。历史事实与当前快照分开呈现。',
+        message: '<strong>● 正常：</strong>本页使用完整的新格式记录与可读当前快照。金额为本地估算，不是供应商实扣账单。',
+        coverage: ['1 部作品 · 不含内置示例', '68／68 次响应有完整记录', '近 7 天 · 北京时间自然日'],
+        bars: 'normal', trends: 'normal', date: '日期未知的历史记录：0 条。本窗口没有缺日期的数据被并入今天。'
+      },
+      all: {
+        title: '全部作品汇总', side: '全部汇总 · 示例单列', scope: 'all',
+        description: '汇总真实作品的原始分子与分母；内置示例始终单列，不进入真实作品消耗与质量相关统计。',
+        message: '<strong>● 正常：</strong>汇总 3 部可读真实作品。所有比例先相加原始分子、分母，再计算；不是 3 部作品百分比的平均。',
+        coverage: ['3 部真实作品 · 示例另列', '206／206 次响应有完整记录', '近 7 天 · 北京时间自然日'],
+        bars: 'all', trends: 'all', date: '日期未知的历史记录：0 条。内置示例未记录的历史用量不进入汇总，也不按 0 处理。'
+      },
+      upgrade: {
+        title: '山海邮局 · 刚升级', side: '单部作品 · 旧记录可读', scope: 'project',
+        description: '旧 call 与结构完整的旧 summary 继续提供历史事实；只有新版本才开始记录的指标显示“未记录”。当前镜头与审核进度仍从可读快照获得。',
+        message: '<strong>◨ 旧记录仍可读：</strong>68 条旧 call 用于响应计数、token、估算费用与合法耗时均值；52 条结构完整旧 summary 用于内容重试和一次通过率。旧记录中的 0 token 是“未知”，不是真实 0。完整生成耗时、网络重试、保底、作者操作和按天趋势才是新版本才开始记录的指标。',
+        coverage: ['1 部作品 · 旧 call／summary 可读', '旧 call 68／68 条 · 完整旧 summary 52／68 条', '旧记录日期未知 · 不进入按天趋势'],
+        bars: 'normal', trends: 'unrecorded', date: '日期未知的历史记录：68 次旧 call 保留在适用总量中，来自旧记录、日期未知；不混入今天。按天趋势为新版本才开始记录的指标，当前显示“未记录”。'
+      },
+      mixed: {
+        title: '山海邮局 · 新旧混合', side: '单部作品 · 覆盖有限', scope: 'project',
+        description: '旧记录只提供部分字段，新记录提供完整口径。每项指标分别说明实际覆盖，不把缺字段当作 0。',
+        message: '<strong>◨ 部分记录：</strong>68 次响应中，46 次为新格式完整记录，22 次为旧格式有限记录。总量与分组、比例使用各自可行的分母。',
+        coverage: ['46 次新格式＋22 次旧格式', '完整字段覆盖 46／68 次响应', '可靠日期覆盖 46／68 次响应'],
+        bars: 'mixed', trends: 'mixed', date: '日期未知的历史记录：22 次旧格式响应，已知估算费用合计 ¥0.74（示意）。只保留在适用总量中，不混入今天，也不在趋势图补零。'
+      },
+      empty: {
+        title: '山海邮局 · 空窗口', side: '单部作品 · 近 7 天无样本', scope: 'project',
+        description: '记录功能正常，只是所选窗口内没有生成样本。可靠的次数与金额可为 0；没有分母的比例显示“暂无数据”。',
+        message: '<strong>○ 无样本：</strong>近 7 天记录覆盖完整，但没有模型响应。0 次与 ¥0.00 是可靠事实；所有 0÷0 的比例均显示“暂无数据”，绝不显示 0%。',
+        coverage: ['1 部作品 · 当前快照可读', '窗口记录完整 · 0 次模型响应', '近 7 天 · 无生成样本'],
+        bars: 'empty', trends: 'empty', date: '日期未知的历史记录：不在本窗口趋势内；此处没有将无样本误画成一条 0% 曲线。'
+      },
+      busy: {
+        title: '山海邮局 · 作品正忙', side: '单部作品 · 暂停读取', scope: 'project',
+        description: '流水线正在写入产物。为避免把写了一半的文件当成完整事实，作品数据暂时不可用。',
+        message: '<strong>× 暂不可用：</strong>作品正在生成或保存，暂不读取作品统计与当前快照。这不是 0，也不是永久丢失；待任务结束后重新读取。',
+        coverage: ['1 部作品 · 正忙', '统计覆盖暂不可确认', '保留时间窗口 · 不生成伪零线'],
+        bars: 'unavailable', trends: 'unavailable', date: '日期未知的历史记录：正忙时无法重新核对，暂不给出数量；不并入今天。', busy: true
+      },
+      corrupt: {
+        title: '山海邮局 · 作品损坏', side: '单部作品 · 读取失败', scope: 'project',
+        description: '当前正式产物无法解析。能从历史记录确认的事实与无法确认含义的字段分开处理，绝不静默填 0。',
+        message: '<strong>× 当前快照不可用：</strong>作品文件损坏，当前镜头与审核进度不可读。部分历史总量可保留；无法确认含义的用量、耗时与比例标为“未知”。',
+        coverage: ['1 部作品 · 正式产物损坏', '当前快照 0 项可读 · 不是 0 个镜头', '历史字段含义需逐项核对'],
+        bars: 'unknown', trends: 'unknown', date: '日期未知的历史记录：数量与日期均无法可靠确认，显示“未知”，不按 0 条，也不混入今天。', corrupt: true
+      }
+    };
+    const scene = scenes[state] || scenes.project;
+    document.getElementById('page-title').textContent = scene.title;
+    document.getElementById('side-title').textContent = scene.title;
+    document.getElementById('side-subtitle').textContent = scene.side;
+    document.getElementById('page-description').textContent = scene.description;
+    document.getElementById('scope-message').innerHTML = scene.message;
+    document.getElementById('scope-message').className = 'scope-message' + (scene.busy ? ' busy' : '') + (scene.corrupt ? ' corrupt' : '');
+    document.getElementById('coverage-strip').innerHTML = ['统计范围', '记录覆盖', '时间基准'].map((name, i) => `<div class="coverage-item"><span>${name}</span><strong>${scene.coverage[i]}</strong></div>`).join('');
+    document.getElementById('scope-project').classList.toggle('active', scene.scope === 'project');
+    document.getElementById('scope-all').classList.toggle('active', scene.scope === 'all');
+    document.getElementById('example-section').hidden = state !== 'all';
+    document.getElementById('scenario-select').value = state;
+    document.getElementById('project-select').disabled = state === 'all';
+
+    const metric = (title, status, value, definition, denominator, reason = '', unit = '') => ({ title, status, value, definition, denominator, reason, unit });
+    const unavailable = title => metric(title, 'unavailable', '暂不可用', '作品正忙，停止读取可能尚未写完的产物。', '分母与分子均未读取；不是 0。', '任务结束后重新读取。');
+    const unknown = (title, note = '历史字段含义无法可靠确认。') => metric(title, 'unknown', '未知', note, '未知不按 0，也不进入比例分母。', '需要可验证的历史记录。');
+    const unrecorded = (title, definition) => metric(title, 'unrecorded', '未记录', definition, '旧版本没有此记录；不能用 0 或当前值补齐。', '仅历史指标受影响。');
+
+    function normalMetrics(all = false) {
+      const n = all ? { r: 206, input: '948,000', output: '336,000', cost: '9.78', retry: 21, pass: '180', network: 15, fallback: 36, shots: 720, fallbackRuns: 6, runs: 72, human: 12, current: 360, saves: 51, handles: 12, deletes: 6, approvals: 15, reopens: 3, reviewed: 9, generated: 15, planned: 36, ungenerated: 21 } : { r: 68, input: '316,000', output: '112,000', cost: '3.26', retry: 7, pass: '60', network: 5, fallback: 12, shots: 240, fallbackRuns: 2, runs: 24, human: 4, current: 120, saves: 17, handles: 4, deletes: 2, approvals: 5, reopens: 1, reviewed: 3, generated: 5, planned: 12, ungenerated: 7 };
+      return [
+        metric('已记录模型响应', 'ok', n.r, '有效模型响应总数；按步骤、模型分组。', `分组总数 ${n.r} 次；无比例分母。`, '', '次'),
+        metric('已记录输入 / 输出 token', 'ok', `${n.input} / ${n.output}`, '输入与输出分别求和，不合并成“总 token”。', `有用量响应 ${n.r}／全部已记录响应 ${n.r} 次。`, '', 'token'),
+        metric('已记录估算费用', 'ok', `¥${n.cost}`, '已知计价响应的估算和；不是供应商实扣。', `计价覆盖 ${n.r}／${n.r} 次响应；未知失败费用不含在内。`),
+        metric('已返回响应平均耗时', 'ok', '18.6', '成功响应耗时和 ÷ 有合法耗时的响应数。', `${all ? '3,831.6' : '1,264.8'} 秒 ÷ ${n.r} 次成功响应；不含失败与退避。`, '', '秒'),
+        metric('已记录完整生成耗时', 'ok', '42.8', '完整成功生成耗时和 ÷ 完整成功生成数。', `${all ? '3,081.6' : '1,027.2'} 秒 ÷ ${n.runs} 次完整成功生成；不以旧响应耗时替代。`, '', '秒'),
+        metric('内容重试次数 / 发生率', 'ok', `${n.retry} 次 · ${all ? '10.2' : '10.3'}%`, '内容修复产生的重试次数，以及有重试的完整修复记录占比。', `有重试 ${n.retry} 条 ÷ 完整修复记录 ${n.r} 条；另记录总重试 ${n.retry} 次。`),
+        metric('修复记录一次通过率', 'ok', all ? '87.4%' : '88.2%', '首次无问题且无重试的完整记录占比；指程序修补后通过。', `${n.pass} 条一次通过 ÷ ${n.r} 条完整修复记录；不是艺术质量评分。`),
+        metric('网络重试次数 / 发生率', 'ok', `${n.network} 次 · ${all ? '7.3' : '7.4'}%`, '实际第 2 次及以后请求数；仅汇总，不展示逐请求明细。', `发生网络重试 ${n.network} 次逻辑调用 ÷ 网络链完整逻辑调用 ${n.r} 次。`),
+        metric('实际保底镜头数 / 比例', 'ok', `${n.fallback} 个 · 5.0%`, '实际保底镜头数 ÷ 同批成功保存的 N5 总镜头。', `${n.fallback} 个实际保底镜头 ÷ ${n.shots} 个同批成功保存 N5 镜头。`),
+        metric('发生保底的生成比例', 'ok', all ? '8.3%' : '8.3%', '发生保底的完整成功生成占有保底统计的完整成功生成比例。', `${n.fallbackRuns} 次发生保底 ÷ ${n.runs} 次有保底统计的完整成功生成。`),
+        metric('当前待人工处理镜头', 'ok', `${n.human} 个 · ${all ? '3.3' : '3.3'}%`, '当前 NEEDS_HUMAN 镜头数 ÷ 当前可读正式镜头。', `${n.human} 个当前待处理 ÷ ${n.current} 个当前可读正式镜头；不是历史保底率。`),
+        metric('已记录作者内容保存', 'ok', n.saves, '成功且有内容变化的 save 次数；无变化保存不计入。', '仅作者内容保存；处理、删除与审核操作另计。', '', '次'),
+        metric('已记录处理 / 删除 / 审核确认', 'ok', `${n.handles} / ${n.deletes} / ${n.approvals}`, `处理 ${n.handles} 次、删除 ${n.deletes} 次、确认 ${n.approvals} 次；退回 ${n.reopens} 次另列。`, 'handle、delete、approve、reopen 分别计数，不合成“作者修改”。', '', '次'),
+        metric('当前有效审核进度', 'ok', '60.0%', '有效已确认集 ÷ 已生成且可读集；另列计划与未生成集。', `${n.reviewed} 集有效已确认 ÷ ${n.generated} 集已生成且可读；计划 ${n.planned} 集，未生成 ${n.ungenerated} 集。`)
+      ];
+    }
+
+    function mixedMetrics() {
+      return [
+        metric('已记录模型响应', 'partial', '68', '有效响应总数可保留；步骤与模型分组只使用字段完整的记录。', '完整分组覆盖 46／68 次；旧格式 22 次仅计入响应总数。', '部分记录：46 次新格式＋22 次旧格式。', '次'),
+        metric('已记录输入 / 输出 token', 'partial', '218,000 / 74,000', '仅求和有可靠用量字段的输入与输出 token。', '有用量响应 46／全部已记录响应 68 次；22 次未知不按 0。', 'token 覆盖 46／68 次。', 'token'),
+        metric('已记录估算费用', 'partial', '¥2.88', '可确认计价的响应估算和；不是供应商实扣。', '46 次新格式＋22 次旧记录金额可确认；未知失败费用不含。', '金额覆盖 68／68 次，其他字段覆盖有限。'),
+        metric('已返回响应平均耗时', 'partial', '16.8', '仅对有合法成功耗时的响应求平均。', '772.8 秒 ÷ 46 次成功且有合法耗时；其余 22 次不补 0。', '合法耗时覆盖 46／68 次。', '秒'),
+        metric('已记录完整生成耗时', 'partial', '39.2', '只用完整成功生成的起止记录。', '627.2 秒 ÷ 16 次完整成功生成；完整生成覆盖 16／24 次。', '完整起止字段覆盖 16／24 次。', '秒'),
+        metric('内容重试次数 / 发生率', 'partial', '5 次 · 10.9%', '新格式完整修复记录中的内容重试；旧记录只保留已知次数。', '有重试 5 条 ÷ 46 条完整修复记录；完整修复覆盖 46／68 次。', '发生率分母不含 22 次旧记录。'),
+        metric('修复记录一次通过率', 'partial', '82.6%', '首次无问题且无重试；指程序修补后通过。', '38 条一次通过 ÷ 46 条完整修复记录；覆盖 46／68 次。', '不是艺术质量评分。'),
+        metric('网络重试次数 / 发生率', 'partial', '3 次 · 6.5%', '仅汇总第 2 次及以后请求，不展示逐请求明细。', '3 次发生重试的逻辑调用 ÷ 46 次网络链完整逻辑调用；覆盖 46／68 次。', '旧记录网络链不完整。'),
+        metric('实际保底镜头数 / 比例', 'partial', '8 个 · 5.0%', '仅使用同批 N5 总数可核对的保存记录。', '8 个实际保底镜头 ÷ 160 个同批成功保存 N5 镜头；镜头覆盖 160／240 个。', '其余 80 个镜头缺少同批口径。'),
+        metric('发生保底的生成比例', 'partial', '12.5%', '有保底统计的完整成功生成中，实际发生保底的比例。', '2 次发生保底 ÷ 16 次有保底统计的完整成功生成；覆盖 16／24 次。', '8 次旧生成不进入分母。'),
+        normalMetrics(false)[10],
+        metric('已记录作者内容保存', 'partial', '11', '成功且有内容变化的 save 次数；仅统计已覆盖日期。', '操作记录覆盖近 7 天中的 5／7 天；11 月 22–23 日未记录。', '不是完整窗口的总保存次数。', '次'),
+        metric('已记录处理 / 删除 / 审核确认', 'partial', '3 / 1 / 5', '处理 3 次、删除 1 次、确认 5 次；退回 1 次另列。', '操作记录覆盖 5／7 天；四类分别计数，不合成“作者修改”。', '缺记录的 2 天不按 0 次。', '次'),
+        normalMetrics(false)[13]
+      ];
+    }
+
+    function emptyMetrics() {
+      return [
+        metric('已记录模型响应', 'empty', '0', '窗口记录完整，确实没有有效模型响应。', '0 次响应；无比例分母。', '可靠的 0，不是未知。', '次'),
+        metric('已记录输入 / 输出 token', 'empty', '0 / 0', '窗口内没有响应，因此没有输入或输出用量。', '有用量响应 0／全部已记录响应 0 次。', '可靠的 0；不显示 token 比例。', 'token'),
+        metric('已记录估算费用', 'empty', '¥0.00', '完整记录的空窗口，没有已知计价响应。', '已知计价响应 0 次；不是缺失价格。', '可靠的 0 元。'),
+        metric('已返回响应平均耗时', 'empty', '暂无数据', '成功响应耗时和 ÷ 有合法耗时的响应数。', '有效耗时 0 秒 ÷ 0 次成功响应；分母为 0。', '无样本，不显示 0 秒均值。'),
+        metric('已记录完整生成耗时', 'empty', '暂无数据', '完整成功生成耗时和 ÷ 完整成功生成数。', '完整成功生成 0 次；分母为 0。', '无样本，不显示 0 秒均值。'),
+        metric('内容重试次数 / 发生率', 'empty', '0 次 · 暂无数据', '没有内容重试；发生率没有可用分母。', '有重试 0 条 ÷ 完整修复记录 0 条；不显示 0%。', '次数为 0，比例无样本。'),
+        metric('修复记录一次通过率', 'empty', '暂无数据', '首次无问题且无重试的完整记录占比。', '一次通过 0 条 ÷ 完整修复记录 0 条；不显示 0%。', '无样本，不能评价一次通过表现。'),
+        metric('网络重试次数 / 发生率', 'empty', '0 次 · 暂无数据', '没有实际第 2 次及以后请求；只显示汇总。', '发生重试 0 次 ÷ 网络链完整逻辑调用 0 次；不显示 0%。', '次数为 0，比例无样本。'),
+        metric('实际保底镜头数 / 比例', 'empty', '暂无数据', '窗口内没有同批成功保存的 N5 镜头。', '实际保底 0 个 ÷ 同批成功保存 N5 镜头 0 个；不显示 0%。', '无样本，不画 0% 比例。'),
+        metric('发生保底的生成比例', 'empty', '暂无数据', '窗口内没有有保底统计的完整成功生成。', '发生保底 0 次 ÷ 有统计的完整成功生成 0 次；不显示 0%。', '无样本，不能计算比例。'),
+        metric('当前待人工处理镜头', 'ok', '0 个 · 0.0%', '当前 NEEDS_HUMAN 镜头 ÷ 当前可读正式镜头。', '0 个当前待处理 ÷ 120 个当前可读正式镜头。', '当前快照分母有效，因此 0.0% 有意义。'),
+        metric('已记录作者内容保存', 'empty', '0', '成功且有内容变化的 save 次数。', '完整记录窗口内确实没有作者内容保存。', '可靠的 0 次。', '次'),
+        metric('已记录处理 / 删除 / 审核确认', 'empty', '0 / 0 / 0', '处理 0 次、删除 0 次、确认 0 次；退回 0 次另列。', '四类分别计数，不合成“作者修改”。', '可靠的 0 次。', '次'),
+        normalMetrics(false)[13]
+      ];
+    }
+
+    function getMetrics() {
+      if (state === 'all') return normalMetrics(true);
+      if (state === 'mixed') return mixedMetrics();
+      if (state === 'empty') return emptyMetrics();
+      if (state === 'busy') return ['已记录模型响应', '已记录输入 / 输出 token', '已记录估算费用', '已返回响应平均耗时', '已记录完整生成耗时', '内容重试次数 / 发生率', '修复记录一次通过率', '网络重试次数 / 发生率', '实际保底镜头数 / 比例', '发生保底的生成比例', '当前待人工处理镜头', '已记录作者内容保存', '已记录处理 / 删除 / 审核确认', '当前有效审核进度'].map(unavailable);
+      if (state === 'corrupt') {
+        const items = normalMetrics(false).map((m, i) => [0, 5, 6, 7, 11, 12].includes(i) ? unknown(m.title, '历史总量存在，但覆盖范围和字段含义无法可靠核对。') : unknown(m.title));
+        items[10] = metric('当前待人工处理镜头', 'unavailable', '暂不可用', '当前正式镜头文件损坏，无法读取 NEEDS_HUMAN。', '当前可读正式镜头数未知；不是 0 个。', '先修复或恢复作品文件。');
+        items[13] = metric('当前有效审核进度', 'unavailable', '暂不可用', '已生成且可读集、有效确认状态均无法核对。', '有效已确认集与已生成且可读集均未知；计划 12 集仍可保留。', '不显示 0% 审核进度。');
+        return items;
+      }
+      if (state === 'upgrade') {
+        return [
+          metric('已记录模型响应', 'partial', '68', '旧 call 记录计数；来自旧记录 · 日期未知。', '旧 call 68／68 条可读并计入响应总数；无比例分母，不进入按天趋势。', '旧记录有数量，不是“未记录”。', '次'),
+          metric('已记录输入 / 输出 token', 'partial', '316,000 / 未知', '输入旧记录均为正数，照常求和；输出旧记录含 0，输出总量显示“未知”。', '输入覆盖 68／68 条；输出 41 条为正数、27 条旧值为 0，旧值 0 不当作真实 0。', '来自旧记录；未知 token 不补 0。', 'token'),
+          metric('已记录估算费用', 'ok', '¥3.26', '旧 call 中已知计价响应的估算和；旧记录估算，非实扣。', '旧 call 68／68 条有估算值；未知失败费用不含，日期未知不进入趋势。', '历史金额可读，不是“未记录”。'),
+          metric('已返回响应平均耗时', 'partial', '18.6', '只用旧 call 中合法的成功响应耗时；不含失败与退避。', '1,190.4 秒 ÷ 64 条合法成功响应；合法耗时覆盖 64／68 条旧 call。', '4 条缺少合法耗时，不按 0 秒纳入。', '秒'),
+          unrecorded('已记录完整生成耗时', '新版本才开始记录完整生成起止；不能用旧 call 的响应耗时替代。'),
+          metric('内容重试次数 / 发生率', 'partial', '5 次 · 9.6%', '只用结构完整的旧 summary 计算内容重试次数与发生记录数。', '有重试 5 条 ÷ 结构完整旧 summary 52 条；summary 覆盖 52／68 条，缺 summary 的 16 条不计入分母。', '次数与发生率都不使用缺失 summary。'),
+          metric('修复记录一次通过率', 'partial', '86.5%', '只用结构完整旧 summary；首次无问题且无重试，指程序修补后通过。', '45 条一次通过 ÷ 52 条结构完整旧 summary；覆盖 52／68 条，缺 summary 的 16 条不计入分母。', '不是艺术质量评分。'),
+          unrecorded('网络重试次数 / 发生率', '新版本才开始记录实际第 2 次及以后请求与完整网络链；只有汇总，不展示逐请求明细。'),
+          unrecorded('实际保底镜头数 / 比例', '新版本才开始记录实际保底镜头与同批成功保存 N5 总镜头；不从旧 summary 推导。'),
+          unrecorded('发生保底的生成比例', '新版本才开始记录有保底统计的完整成功生成；旧 call 不提供此分母。'),
+          normalMetrics(false)[10],
+          unrecorded('已记录作者内容保存', '新版本才开始记录成功且有内容变化的 save；旧版本没有此事件记录。'),
+          unrecorded('已记录处理 / 删除 / 审核确认', '新版本才开始分别记录 handle、delete、approve、reopen；旧版本没有此事件记录。'),
+          normalMetrics(false)[13]
+        ];
+      }
+      return normalMetrics(false);
+    }
+
+    const groupNames = ['生成调用与成本', '修复与网络重试', '保底与当前人工处理', '作者操作与当前审核'];
+    const groupRanges = [[0, 5], [5, 8], [8, 11], [11, 14]];
+    const metrics = getMetrics();
+    document.getElementById('metric-groups').innerHTML = groupNames.map((name, gi) => {
+      const cards = metrics.slice(...groupRanges[gi]).map(m => `<article class="metric-card state-${m.status}"><div class="metric-top"><h3>${m.title}</h3><span class="state-badge">${labels[m.status]}</span></div><div class="metric-value${String(m.value).length > 12 ? ' is-text' : ''}">${m.value}${m.unit ? `<small>${m.unit}</small>` : ''}</div><p class="metric-definition">${m.definition}</p><p class="metric-denominator"><strong>口径 / 分母：</strong>${m.denominator}</p>${m.reason ? `<p class="metric-reason">${m.reason}</p>` : ''}</article>`).join('');
+      return `<section class="metric-group"><h3>${name}</h3><div class="metric-grid">${cards}</div></section>`;
+    }).join('');
+
+    function barChart(title, subtitle, rows) {
+      return `<article class="chart-panel"><div class="chart-head"><h3>${title}</h3><p>${subtitle}</p></div><div class="chart-body"><ul class="bar-list">${rows.map(r => `<li><span>${r[0]}</span><span class="bar-track"><span class="bar-fill" style="--bar:${r[2]}%"></span></span><b>${r[1]}</b></li>`).join('')}</ul></div></article>`;
+    }
+    function chartState(title, subtitle, status, text) {
+      return `<article class="chart-panel"><div class="chart-head"><h3>${title}</h3><p>${subtitle}</p></div><div class="chart-state"><strong>${labels[status]}${status === 'empty' ? ' · 暂无数据' : ''}</strong><p>${text}</p></div></article>`;
+    }
+    const bars = {
+      normal: [['N1 章节理解', '12 次', 50], ['N2 剧情压缩', '12 次', 50], ['N3 剧本化', '20 次', 83], ['N5 分镜拆解', '24 次', 100]],
+      all: [['N1 章节理解', '36 次', 49], ['N2 剧情压缩', '36 次', 49], ['N3 剧本化', '60 次', 81], ['N5 分镜拆解', '74 次', 100]],
+      mixed: [['N1 章节理解', '8 次', 50], ['N2 剧情压缩', '8 次', 50], ['N3 剧本化', '14 次', 88], ['N5 分镜拆解', '16 次', 100]]
+    };
+    const costs = {
+      normal: [['DeepSeek（示意）', '¥1.86', 100], ['模型 B（示意）', '¥1.40', 75]],
+      all: [['DeepSeek（示意）', '¥5.58', 100], ['模型 B（示意）', '¥4.20', 75]],
+      mixed: [['DeepSeek（示意）', '¥1.22', 100], ['模型 B（示意）', '¥0.92', 75]]
+    };
+    const chartKey = state === 'project' ? 'normal' : state;
+    const barKey = state === 'upgrade' ? 'normal' : chartKey;
+    if (bars[barKey]) {
+      const responseSubtitle = state === 'mixed' ? '仅 46 次有完整步骤字段；旧记录 22 次不补分组' : state === 'upgrade' ? '旧 call 按 node 分组；68 条可读，日期未知不进入趋势' : '条形只比较同一面板内数量；真实数值写在条外';
+      const costSubtitle = state === 'mixed' ? '仅新格式 46 次有完整模型与计价字段；合计 ¥2.14' : state === 'upgrade' ? '旧 call 按 model 分组；旧记录估算，非实扣' : '金额是本地估算，不是供应商实扣；不使用面积图';
+      document.getElementById('bar-charts').innerHTML = barChart('响应按步骤', responseSubtitle, bars[barKey]) + barChart('估算费用按模型', costSubtitle, costs[barKey]);
+    } else {
+      const status = state === 'empty' ? 'empty' : state === 'upgrade' ? 'unrecorded' : state === 'corrupt' ? 'unknown' : 'unavailable';
+      const text = status === 'empty' ? '窗口没有模型响应；不绘制伪造的分组零条。' : status === 'unrecorded' ? '升级前没有步骤与模型记录；不按 0 次补齐。' : status === 'unknown' ? '步骤、模型或金额含义无法确认；不按 0 绘制。' : '作品正忙，分组构成暂不可读。';
+      document.getElementById('bar-charts').innerHTML = chartState('响应按步骤', '分组构成', status, text) + chartState('估算费用按模型', '分组构成', status, text);
+    }
+
+    function trendChart(title, subtitle, values, unit, digits = 0) {
+      const dates = ['11/22', '11/23', '11/24', '11/25', '11/26', '11/27', '11/28'];
+      const max = Math.max(...values) * 1.18;
+      const points = values.map((v, i) => ({ x: 36 + i * 73, y: 112 - (v / max) * 82, v }));
+      const path = points.map((p, i) => `${i ? 'L' : 'M'} ${p.x} ${p.y}`).join(' ');
+      return `<article class="chart-panel"><div class="chart-head"><h3>${title}</h3><p>${subtitle}</p></div><div class="chart-body"><svg viewBox="0 0 520 150" role="img" aria-label="${title}，数值见图表下方文本列表"><line class="grid-line" x1="30" y1="30" x2="490" y2="30"></line><line class="grid-line" x1="30" y1="71" x2="490" y2="71"></line><line class="grid-line" x1="30" y1="112" x2="490" y2="112"></line><path class="trend-line" d="${path}"></path>${points.map(p => `<circle class="trend-dot" cx="${p.x}" cy="${p.y}" r="3"></circle>`).join('')}${points.map((p, i) => `<text class="chart-label" x="${p.x}" y="134" text-anchor="middle">${dates[i]}</text>`).join('')}</svg><ul class="trend-values">${points.map((p, i) => `<li>${dates[i]} · ${unit === '¥' ? '¥' : ''}${p.v.toFixed(digits)}${unit === '次' ? ' 次' : ''}</li>`).join('')}</ul></div></article>`;
+    }
+    const trends = {
+      normal: [[6, 8, 9, 12, 10, 11, 12], [0.22, 0.31, 0.38, 0.62, 0.49, 0.58, 0.66]],
+      all: [[18, 24, 27, 36, 30, 33, 38], [0.66, 0.93, 1.14, 1.86, 1.47, 1.74, 1.98]],
+      mixed: [[4, 5, 6, 8, 7, 8, 8], [0.16, 0.22, 0.28, 0.38, 0.34, 0.36, 0.40]]
+    };
+    if (trends[chartKey]) {
+      const suffix = state === 'mixed' ? '仅 46 次有可靠日期；22 次日期未知另列' : '按可靠响应时间分桶；每个自然日均以北京时间计算';
+      document.getElementById('trend-charts').innerHTML = trendChart('按天模型响应', suffix, trends[chartKey][0], '次') + trendChart('按天估算费用', '独立趋势面板，不与响应次数共用双 Y 轴', trends[chartKey][1], '¥', 2);
+    } else {
+      const status = state === 'empty' ? 'empty' : state === 'upgrade' ? 'unrecorded' : state === 'corrupt' ? 'unknown' : 'unavailable';
+      const text = status === 'empty' ? '近 7 天没有样本；不画一条容易被误读为正常零值的线。' : status === 'unrecorded' ? '旧版本没有可靠响应时间；不向过去补零。' : status === 'unknown' ? '可靠响应时间无法确认；日期未知记录不混入今天。' : '作品正忙，趋势暂不可读。';
+      document.getElementById('trend-charts').innerHTML = chartState('按天模型响应', '北京时间自然日', status, text) + chartState('按天估算费用', '独立趋势面板', status, text);
+    }
+    document.getElementById('date-unknown').textContent = scene.date;
+
+    function go(next) {
+      const q = new URLSearchParams(location.search);
+      q.set('state', next);
+      q.set('theme', document.documentElement.dataset.theme);
+      location.search = q.toString();
+    }
+    document.getElementById('scenario-select').addEventListener('change', e => go(e.target.value));
+    document.getElementById('scope-project').addEventListener('click', () => go('project'));
+    document.getElementById('scope-all').addEventListener('click', () => go('all'));
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const q = new URLSearchParams(location.search);
+      q.set('theme', document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+      location.search = q.toString();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "settings": { "aspect_ratio": "9:16", "max_shot_duration_sec": 8 },
+  "characters": [
+    {
+      "character_id": "C01",
+      "name": "林晚",
+      "aliases": ["晚晚"],
+      "role": "protagonist",
+      "appearance": "二十五六岁，黑色长直发，鹅蛋脸，身形纤瘦，左眼角有一颗泪痣",
+      "default_outfit": "米白色针织开衫，浅色长裙",
+      "outfits": [
+        { "outfit_id": "C01-O01", "description": "黑色风衣，头发被雨打湿" }
+      ],
+      "personality": "外柔内刚，认定的事不轻易退让"
+    },
+    {
+      "character_id": "C02",
+      "name": "顾川",
+      "role": "protagonist",
+      "appearance": "三十岁上下，黑色短发，轮廓分明，身材高大",
+      "default_outfit": "深灰色衬衫，袖口挽起"
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "L01",
+      "name": "顾家老宅·书房",
+      "description": "老式木质书房，整面墙的书架，中央一张深色实木书桌，桌上有一盏绿罩台灯"
+    }
+  ]
+}

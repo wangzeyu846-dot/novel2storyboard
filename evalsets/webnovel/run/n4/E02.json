@@ -1,0 +1,365 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E02",
+  "scenes": [
+    {
+      "scene_id": "E02-S01",
+      "location_id": "L03",
+      "time_of_day": "night",
+      "weather_lighting": "楼道漆黑，家中暖黄灯光",
+      "summary": "沈砚深夜回家，对母亲谎称放假，独自回房。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚摸黑爬上五楼，在门口站了很久，把脸上的表情收拾干净才开门。",
+          "emotion": null,
+          "plot_point_id": "P02-01",
+          "line_id": "E02-L001"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C07",
+          "text": "砚儿回来啦？今天怎么这么早？",
+          "emotion": "惊喜",
+          "plot_point_id": "P02-01",
+          "line_id": "E02-L002"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "项目交了，院里放我几天假。",
+          "emotion": "平静",
+          "plot_point_id": "P02-01",
+          "line_id": "E02-L003"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C07",
+          "text": "那好啊，你多久没歇过了。锅里炖了排骨，我给你盛。",
+          "emotion": "关切",
+          "plot_point_id": "P02-01",
+          "line_id": "E02-L004"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚嗯了一声，进了自己的小房间。",
+          "emotion": null,
+          "plot_point_id": "P02-01",
+          "line_id": "E02-L005"
+        }
+      ]
+    },
+    {
+      "scene_id": "E02-S02",
+      "location_id": "L03",
+      "time_of_day": "night",
+      "weather_lighting": "房间内灯光昏暗",
+      "summary": "沈砚看着父亲旧照，回忆儿时工地教诲。",
+      "lines": [
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "放假。说出口的谎，比我想的还顺。",
+          "emotion": "苦笑",
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L006"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚望向墙上旧相框，照片里父亲抱着五六岁的他站在桥头。",
+          "emotion": null,
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L007"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "沈砚七岁那年夏天，父亲带他去过澜江二桥工地。",
+          "emotion": null,
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L008"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "父亲把沈砚架在肩上，指着脚下密密麻麻的钢筋。",
+          "emotion": null,
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L009"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C08",
+          "text": "砚儿，你看这些线。图纸上每一根线，到了这儿就是一根钢筋。",
+          "emotion": "认真",
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L010"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C08",
+          "text": "少一根，桥上就可能少一车人。",
+          "emotion": "严肃",
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L011"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "那爸爸你会画错吗？",
+          "emotion": "天真",
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L012"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C08",
+          "text": "爸爸不会。爸爸要是画错了，就自己站到桥底下去。",
+          "emotion": "笑着",
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L013"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "桥建成后第二年，父亲因一次事故离开单位，从此很少说话。",
+          "emotion": null,
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L014"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "那句话，我一直记着。",
+          "emotion": "坚定",
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L015"
+        }
+      ]
+    },
+    {
+      "scene_id": "E02-S03",
+      "location_id": "L03",
+      "time_of_day": "night",
+      "weather_lighting": "房间内灯光昏暗",
+      "summary": "唐小满来电告知邓卫国拿走硬盘并欲销毁晒图原件。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "手机震动，沈砚接起电话。",
+          "emotion": null,
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L016"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "砚哥！你还好吗？",
+          "emotion": "压低声音",
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L017"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "我在院里加班，有件事必须告诉你。",
+          "emotion": "急切",
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L018"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "你说。",
+          "emotion": "沉稳",
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L019"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "下午你走以后，邓所去了你工位，待了十几分钟。",
+          "emotion": "紧张",
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L020"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚闭了闭眼。",
+          "emotion": null,
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L021"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "硬盘去了哪儿，不用猜了。",
+          "emotion": "了然",
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L022"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "还有，邓所让我今晚把云锦广场的晒图原件全拿出来。",
+          "emotion": "焦急",
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L023"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "明早送去碎纸，他说是过期版本占地方。",
+          "emotion": "不安",
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L024"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚猛地坐直。",
+          "emotion": null,
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L025"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "晒图原件。纸上的笔迹，改不了。",
+          "emotion": "警觉",
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L026"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "邓卫国改图时，一定也在晒图上留了字。",
+          "emotion": "笃定",
+          "plot_point_id": "P02-03",
+          "line_id": "E02-L027"
+        }
+      ]
+    },
+    {
+      "scene_id": "E02-S04",
+      "location_id": "L03",
+      "time_of_day": "night",
+      "weather_lighting": "房间内灯光昏暗",
+      "summary": "沈砚决定返回设计院取回晒图原件。",
+      "lines": [
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "小满，档案室的钥匙在你那儿？",
+          "emotion": "冷静",
+          "plot_point_id": "P02-04",
+          "line_id": "E02-L028"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "在……在我这儿。砚哥你想干嘛？",
+          "emotion": "迟疑",
+          "plot_point_id": "P02-04",
+          "line_id": "E02-L029"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "你别动那些图。我现在过来。",
+          "emotion": "果断",
+          "plot_point_id": "P02-04",
+          "line_id": "E02-L030"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "可是你停职了，门禁卡……",
+          "emotion": "担心",
+          "plot_point_id": "P02-04",
+          "line_id": "E02-L031"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "我的卡周五才失效。",
+          "emotion": "沉稳",
+          "plot_point_id": "P02-04",
+          "line_id": "E02-L032"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚挂断电话，抓起外套往外走。",
+          "emotion": null,
+          "plot_point_id": "P02-04",
+          "line_id": "E02-L033"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C07",
+          "text": "砚儿，排骨还没吃呢！",
+          "emotion": "着急",
+          "plot_point_id": "P02-04",
+          "line_id": "E02-L034"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "妈，我回院里拿点东西，马上回来。",
+          "emotion": "匆忙",
+          "plot_point_id": "P02-04",
+          "line_id": "E02-L035"
+        }
+      ]
+    },
+    {
+      "scene_id": "E02-S05",
+      "location_id": "L03",
+      "time_of_day": "night",
+      "weather_lighting": "楼道漆黑",
+      "summary": "沈砚出门瞬间收到陌生号码警告短信。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "门关上的瞬间，手机又亮了一下。",
+          "emotion": null,
+          "plot_point_id": "P02-05",
+          "line_id": "E02-L036"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚低头看屏幕，陌生号码发来一条短信。",
+          "emotion": null,
+          "plot_point_id": "P02-05",
+          "line_id": "E02-L037"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "短信只有一句话：别查了。你爸当年，就是查得太多。",
+          "emotion": null,
+          "plot_point_id": "P02-05",
+          "line_id": "E02-L038"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚盯着手机，手指收紧，还是跨出了家门。",
+          "emotion": null,
+          "plot_point_id": "P02-05",
+          "line_id": "E02-L039"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

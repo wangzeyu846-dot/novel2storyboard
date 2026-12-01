@@ -1,0 +1,83 @@
+# novel2storyboard 流水线配置示例。复制为 n2s.toml 后按需修改。
+#
+# 价格查自 DeepSeek 官方定价页，查询日期 2026-11-16，单位：元 / 百万 tokens，按高峰时段计。
+# 价格会变，使用前请到 https://api-docs.deepseek.com/zh-cn/quick_start/pricing/ 核对。
+# 深度思考模式默认关闭：开启后输出量和费用会多出几倍，且温度参数失效。
+# 密钥不要写在这里：在项目根目录的 .env 文件里设置 DEEPSEEK_API_KEY。
+
+max_repair_retries = 2     # 内容不合格时，最多让模型重试几次
+max_network_retries = 3    # 网络故障时，最多重试几次
+max_feedback_issues = 20   # 一次最多反馈给模型多少条问题
+max_cost_per_run = 10.0    # 单次运行的费用上限（元），超过立即停下
+
+[models.flash]
+name = "deepseek-flash"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+input_price = 2
+output_price = 8
+thinking = "off"       # 深度思考：off 关闭 / on 开启 / omit 不发送（见 ADR-012）
+
+[models.pro]
+name = "deepseek-v4-pro"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+input_price = 9
+output_price = 27
+thinking = "off"       # 深度思考：off 关闭 / on 开启 / omit 不发送（见 ADR-012）
+
+[models.qwen]            # 交叉评委：和 DeepSeek 不同家，避免自评偏高
+name = "qwen4-max"
+base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+api_key_env = "DASHSCOPE_API_KEY"
+input_price = 10
+output_price = 30
+thinking = "off"       # qwen4-max 默认开启思考，必须显式关闭
+thinking_param = "enable_thinking"   # 千问用 enable_thinking 开关，DeepSeek 用 thinking
+
+# 节点级模型分层：理解和取舍用强模型，结构化、调用频繁的节点用便宜模型
+[nodes.n1]
+model = "pro"      # 章节理解
+
+[nodes.n2]
+model = "flash"    # 设定库合并
+
+[nodes.n3]
+model = "pro"      # 剧情压缩与分集
+
+[nodes.n4]
+model = "flash"    # 剧本化
+
+[nodes.n5]
+model = "flash"    # 分镜拆解
+max_output_tokens = 16000  # 原文较长的集，分镜会超过默认的 8000（ADR-016）
+
+# 评测专用节点：不属于流水线，只在 n2s eval 里用
+[nodes.judge]
+model = "pro"
+temperature = 0
+max_output_tokens = 4000
+
+[nodes.judge_cross]
+model = "qwen"
+temperature = 0
+max_output_tokens = 4000
+
+[nodes.baseline_plan]
+model = "pro"
+max_output_tokens = 16000
+
+[nodes.baseline_episode]
+model = "flash"
+max_output_tokens = 16000
+
+# 一集的目标参数（推算值，只用于提示）
+[targets]
+duration_sec = [60, 90]
+shots = [15, 25]
+dialogue_chars = [150, 250]
+source_chars = [500, 800]   # 一集对应的原文字数（ADR-017）
+max_line_chars = 30
+# 按原文估算成片秒数：对白（引号里）每字、叙述每字各多少秒，分集计划按它分集（ADR-025）
+seconds_per_quoted_char = 0.2
+seconds_per_other_char = 0.11

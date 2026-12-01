@@ -1,0 +1,78 @@
+{
+  "characters": [
+    {
+      "name": "林晚",
+      "aliases": [
+        "太太"
+      ],
+      "role": "protagonist",
+      "appearance": "二十五六岁，黑色长直发，鹅蛋脸，左眼角有一颗泪痣",
+      "appearance_basis": "from_text",
+      "default_outfit": "米白色针织开衫，浅色长裙",
+      "outfit_basis": "from_text",
+      "personality": "外柔内刚，认定的事不轻易退让"
+    },
+    {
+      "name": "顾川",
+      "aliases": [
+        "先生"
+      ],
+      "role": "protagonist",
+      "appearance": "三十岁上下，黑色短发，轮廓分明",
+      "appearance_basis": "from_text",
+      "default_outfit": "深灰色衬衫，袖口挽到小臂",
+      "outfit_basis": "from_text",
+      "personality": "沉默克制，习惯把事情压在心里"
+    },
+    {
+      "name": "陈伯",
+      "aliases": [
+        "管家"
+      ],
+      "role": "supporting",
+      "appearance": "六十岁上下，头发花白，身形清瘦",
+      "appearance_basis": "inferred",
+      "default_outfit": "深色中式对襟上衣",
+      "outfit_basis": "inferred",
+      "personality": "稳重寡言，对主人家忠心"
+    }
+  ],
+  "locations": [
+    {
+      "name": "顾家老宅玄关",
+      "aliases": [],
+      "description": "老宅入口处的玄关，屋檐下滴着雨水",
+      "description_basis": "from_text"
+    },
+    {
+      "name": "顾家老宅走廊",
+      "aliases": [],
+      "description": "通往书房的走廊，靠墙有一只边柜",
+      "description_basis": "from_text"
+    },
+    {
+      "name": "顾家老宅书房",
+      "aliases": [
+        "书房"
+      ],
+      "description": "只亮着一盏绿罩台灯的书房，中央是深色实木书桌",
+      "description_basis": "from_text"
+    },
+    {
+      "name": "顾家老宅卧室",
+      "aliases": [],
+      "description": "带窗的卧室，窗边可以坐人，陈设素净",
+      "description_basis": "inferred"
+    }
+  ],
+  "ignored_names": [],
+  "merged_names": [
+    {
+      "names": [
+        "林晚",
+        "太太"
+      ],
+      "reason": "陈伯称呼林晚为太太"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E01",
+    "title": "被隐瞒的信",
+    "source_chapters": [2],
+    "synopsis": "林晚发现顾川隐瞒了一封信，两人爆发争执。",
+    "scenes": [
+      {
+        "scene_id": "E01-S03",
+        "order": 3,
+        "location_id": "L01",
+        "time_of_day": "night",
+        "weather_lighting": "雨夜，书房只亮着一盏台灯",
+        "summary": "林晚拿着信当面质问顾川。",
+        "shots": [
+          {
+            "shot_id": "E01-S03-K05",
+            "order": 5,
+            "source_ref": { "chapter": 2, "paragraphs": [14, 16] },
+            "beat": "conflict",
+            "summary": "林晚质问顾川为何隐瞒信件",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              { "character_id": "C01", "expression": "压抑的愤怒", "pose_position": "站在门口，画面左侧，逆光" },
+              { "character_id": "C02", "expression": "看不到表情", "pose_position": "背对镜头坐在书桌前，画面右侧" }
+            ],
+            "keyframe": "林晚站在门口逆光处，手中信纸被攥皱，盯着顾川的背影",
+            "camera_movement": "push_in",
+            "action": "林晚把信纸拍在桌上 → 顾川缓缓转身",
+            "dialogues": [
+              { "type": "dialogue", "speaker_id": "C01", "text": "这封信，你打算瞒我到什么时候？", "emotion": "压抑怒气" }
+            ],
+            "duration_sec": 6,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

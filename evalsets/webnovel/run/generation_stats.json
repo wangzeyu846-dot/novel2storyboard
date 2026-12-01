@@ -1,0 +1,266 @@
+{
+  "n1/ch01": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.041589,
+      "exhausted": false,
+      "input_tokens": 2152,
+      "output_tokens": 823,
+      "prompt_version": 3,
+      "seconds": 11.935303457999908
+    },
+    "padded_shots": null
+  },
+  "n1/ch02": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.039816,
+      "exhausted": false,
+      "input_tokens": 2195,
+      "output_tokens": 743,
+      "prompt_version": 3,
+      "seconds": 13.39165422699989
+    },
+    "padded_shots": null
+  },
+  "n1/ch03": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.042633,
+      "exhausted": false,
+      "input_tokens": 2322,
+      "output_tokens": 805,
+      "prompt_version": 3,
+      "seconds": 11.79796122100015
+    },
+    "padded_shots": null
+  },
+  "n1/ch04": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.044352,
+      "exhausted": false,
+      "input_tokens": 2231,
+      "output_tokens": 899,
+      "prompt_version": 3,
+      "seconds": 14.862848886999927
+    },
+    "padded_shots": null
+  },
+  "n1/ch05": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.037998,
+      "exhausted": false,
+      "input_tokens": 2101,
+      "output_tokens": 707,
+      "prompt_version": 3,
+      "seconds": 11.0301359340001
+    },
+    "padded_shots": null
+  },
+  "n1/ch06": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.059463,
+      "exhausted": false,
+      "input_tokens": 2233,
+      "output_tokens": 1458,
+      "prompt_version": 3,
+      "seconds": 21.28809648100014
+    },
+    "padded_shots": null
+  },
+  "n2/bible_draft": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.024096,
+      "exhausted": false,
+      "input_tokens": 3172,
+      "output_tokens": 2219,
+      "prompt_version": 2,
+      "seconds": 12.396607898999719
+    },
+    "padded_shots": null
+  },
+  "n3/plan_draft": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.113688,
+      "exhausted": false,
+      "input_tokens": 4457,
+      "output_tokens": 2725,
+      "prompt_version": 5,
+      "seconds": 23.816855108000027
+    },
+    "padded_shots": null
+  },
+  "n4/E01": {
+    "calls": {
+      "attempts": 2,
+      "cost": 0.051692,
+      "exhausted": false,
+      "input_tokens": 8386,
+      "output_tokens": 4365,
+      "prompt_version": 4,
+      "seconds": 15.134761285000081
+    },
+    "padded_shots": null
+  },
+  "n4/E02": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.027112,
+      "exhausted": false,
+      "input_tokens": 3216,
+      "output_tokens": 2585,
+      "prompt_version": 4,
+      "seconds": 9.395886984000072
+    },
+    "padded_shots": null
+  },
+  "n4/E03": {
+    "calls": {
+      "attempts": 2,
+      "cost": 0.059658,
+      "exhausted": false,
+      "input_tokens": 9325,
+      "output_tokens": 5126,
+      "prompt_version": 4,
+      "seconds": 18.65886702499995
+    },
+    "padded_shots": null
+  },
+  "n4/E04": {
+    "calls": {
+      "attempts": 2,
+      "cost": 0.069914,
+      "exhausted": false,
+      "input_tokens": 9865,
+      "output_tokens": 6273,
+      "prompt_version": 4,
+      "seconds": 21.867564919000074
+    },
+    "padded_shots": null
+  },
+  "n4/E05": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.026438,
+      "exhausted": false,
+      "input_tokens": 3179,
+      "output_tokens": 2510,
+      "prompt_version": 4,
+      "seconds": 10.774891956000033
+    },
+    "padded_shots": null
+  },
+  "n4/E06": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.02388,
+      "exhausted": false,
+      "input_tokens": 3036,
+      "output_tokens": 2226,
+      "prompt_version": 4,
+      "seconds": 8.457916172000068
+    },
+    "padded_shots": null
+  },
+  "n4/E07": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.022378,
+      "exhausted": false,
+      "input_tokens": 2861,
+      "output_tokens": 2082,
+      "prompt_version": 4,
+      "seconds": 8.852756535000026
+    },
+    "padded_shots": null
+  },
+  "n5/E01": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.055444,
+      "exhausted": false,
+      "input_tokens": 3750,
+      "output_tokens": 5993,
+      "prompt_version": 1,
+      "seconds": 23.198531790999937
+    },
+    "padded_shots": 13
+  },
+  "n5/E02": {
+    "calls": {
+      "attempts": 3,
+      "cost": 0.145802,
+      "exhausted": true,
+      "input_tokens": 25253,
+      "output_tokens": 11912,
+      "prompt_version": 1,
+      "seconds": 43.46238444400001
+    },
+    "padded_shots": null
+  },
+  "n5/E03": {
+    "calls": {
+      "attempts": 2,
+      "cost": 0.125268,
+      "exhausted": false,
+      "input_tokens": 14294,
+      "output_tokens": 12085,
+      "prompt_version": 1,
+      "seconds": 43.427378129999965
+    },
+    "padded_shots": 9
+  },
+  "n5/E04": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.071438,
+      "exhausted": false,
+      "input_tokens": 4787,
+      "output_tokens": 7733,
+      "prompt_version": 1,
+      "seconds": 27.907887157000005
+    },
+    "padded_shots": 17
+  },
+  "n5/E05": {
+    "calls": {
+      "attempts": 2,
+      "cost": 0.07111,
+      "exhausted": false,
+      "input_tokens": 11271,
+      "output_tokens": 6071,
+      "prompt_version": 1,
+      "seconds": 28.162311209999984
+    },
+    "padded_shots": 3
+  },
+  "n5/E06": {
+    "calls": {
+      "attempts": 2,
+      "cost": 0.099676,
+      "exhausted": false,
+      "input_tokens": 12250,
+      "output_tokens": 9397,
+      "prompt_version": 1,
+      "seconds": 32.64966202000005
+    },
+    "padded_shots": 12
+  },
+  "n5/E07": {
+    "calls": {
+      "attempts": 1,
+      "cost": 0.049048,
+      "exhausted": false,
+      "input_tokens": 3684,
+      "output_tokens": 5210,
+      "prompt_version": 1,
+      "seconds": 20.629365649999954
+    },
+    "padded_shots": 6
+  }
+}

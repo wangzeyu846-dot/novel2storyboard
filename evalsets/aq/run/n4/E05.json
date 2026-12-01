@@ -1,0 +1,283 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E05",
+  "scenes": [
+    {
+      "scene_id": "E05-S01",
+      "location_id": "L01",
+      "time_of_day": "day",
+      "weather_lighting": "春日阳光照在墙根，暖融融的",
+      "summary": "阿Q醉醺醺地走到墙根，看见王胡赤膊捉虱子，便并排坐下也捉起来，却捉得少，心里不平衡。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q醉醺醺地走在未庄街上，脚步歪斜。",
+          "emotion": null,
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L001"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "墙根的日光下，王胡赤着膊，正翻检破夹袄捉虱子。",
+          "emotion": null,
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q忽然觉得身上痒起来，斜眼瞥了瞥王胡。",
+          "emotion": null,
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L003"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "这王胡，又癞又胡，别人叫他王癞胡，我偏删去一个癞字。",
+          "emotion": "轻蔑",
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L004"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "癞不足为奇，只有这一部络腮胡子，实在新奇得叫人看不上眼。",
+          "emotion": "不屑",
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L005"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q一屁股并排坐下，脱下破夹袄翻检起来。",
+          "emotion": null,
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L006"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他翻检许久，只捉到三四个虱子。",
+          "emotion": null,
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L007"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "王胡那边一个接一个，捉到便放进嘴里，毕毕剥剥地响。",
+          "emotion": null,
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L008"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "看不上眼的王胡尚且这么多，自己倒这样少，成何体统！",
+          "emotion": "不平",
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L009"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q好容易捉到一个中的，恨恨地塞进厚嘴唇，狠命一咬，劈的一声，却不及王胡响。",
+          "emotion": null,
+          "plot_point_id": "P03-02",
+          "line_id": "E05-L010"
+        }
+      ]
+    },
+    {
+      "scene_id": "E05-S02",
+      "location_id": "L01",
+      "time_of_day": "day",
+      "weather_lighting": "日光依旧，墙根下尘土微扬",
+      "summary": "阿Q因捉虱子不如王胡而发怒，骂王胡后先动手，反被王胡抓住辫子碰头，跌出六尺远。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q癞疮疤块块通红，将衣服摔在地上，吐一口唾沫。",
+          "emotion": null,
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L011"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "这毛虫！",
+          "emotion": "愤恨",
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L012"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "王胡轻蔑地抬起眼来。",
+          "emotion": null,
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L013"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "癞皮狗，你骂谁？",
+          "emotion": "轻蔑",
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L014"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q站起来，两手叉在腰间，昂着头。",
+          "emotion": null,
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L015"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "谁认便骂谁！",
+          "emotion": "武勇",
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L016"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "王胡也站起来，披上衣服。",
+          "emotion": null,
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L017"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "你的骨头痒了么？",
+          "emotion": "威胁",
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L018"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q以为他要逃，抢进去就是一拳。",
+          "emotion": null,
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L019"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "拳头还未到身上，已被王胡抓住，只一拉，阿Q踉踉跄跄跌进去。",
+          "emotion": null,
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L020"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "王胡扭住阿Q的辫子，往墙上照例碰头。",
+          "emotion": null,
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L021"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "君子动口不动手！",
+          "emotion": "歪着头，慌张",
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L022"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "王胡并不理会，一连给他碰了五下。",
+          "emotion": null,
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L023"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "王胡又用力一推，阿Q跌出六尺多远，王胡这才满足地去了。",
+          "emotion": null,
+          "plot_point_id": "P03-03",
+          "line_id": "E05-L024"
+        }
+      ]
+    },
+    {
+      "scene_id": "E05-S03",
+      "location_id": "L01",
+      "time_of_day": "day",
+      "weather_lighting": "日光偏斜，远处人影渐近",
+      "summary": "阿Q看见假洋鬼子走来，心里咒骂，因正气忿，不由低声骂出“秃儿”。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q从地上爬起来，揉着额头，忽然远远看见一个人走来。",
+          "emotion": null,
+          "plot_point_id": "P03-05",
+          "line_id": "E05-L025"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "来人是钱太爷的大儿子，腿直直的，头上戴着假辫子。",
+          "emotion": null,
+          "plot_point_id": "P03-05",
+          "line_id": "E05-L026"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "假洋鬼子！里通外国的人！",
+          "emotion": "厌恶",
+          "plot_point_id": "P03-05",
+          "line_id": "E05-L027"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "辫子而至于假，就是没有了做人的资格。",
+          "emotion": "痛绝",
+          "plot_point_id": "P03-05",
+          "line_id": "E05-L028"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "假洋鬼子渐渐走近。",
+          "emotion": null,
+          "plot_point_id": "P03-05",
+          "line_id": "E05-L029"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q因为正气忿，因为要报仇，嘴唇动了动。",
+          "emotion": null,
+          "plot_point_id": "P03-05",
+          "line_id": "E05-L030"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "秃儿。驴……",
+          "emotion": "低声，愤恨",
+          "plot_point_id": "P03-05",
+          "line_id": "E05-L031"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

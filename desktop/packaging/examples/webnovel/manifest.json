@@ -1,0 +1,83 @@
+{
+  "format_version": 1,
+  "name": "原创网文示例",
+  "updated_at": "2026-11-20T00:00:00+08:00",
+  "source_run": "webnovel_dur",
+  "source_sha256": "399a824e1127cabd404c0d1321ed4ca0ee286b38e4c227c13a0dab8551195f81",
+  "source_artifacts_sha256": "cc5799db1a3a66f33ac3d1da5cfbfd3cfdfbf3b4e761a659d9addb9d6fb94638",
+  "artifact_versions": {
+    "source": "0.1",
+    "pipeline": "0.1",
+    "story_bible_and_episode": "0.1"
+  },
+  "prompt_versions": {
+    "n1/ch01": "第 3 版，产物与冻结评测集逐字节相同",
+    "n1/ch02": "第 3 版，产物与冻结评测集逐字节相同",
+    "n1/ch03": "第 3 版，产物与冻结评测集逐字节相同",
+    "n1/ch04": "第 3 版，产物与冻结评测集逐字节相同",
+    "n1/ch05": "第 3 版，产物与冻结评测集逐字节相同",
+    "n1/ch06": "第 3 版，产物与冻结评测集逐字节相同",
+    "n2/bible_draft": "第 2 版，产物与冻结评测集逐字节相同",
+    "n3/plan_draft": "第 6 版，见开发日志 #63",
+    "n4/E01": "第 6 版的验证草稿，最终文字有调整，见开发日志 #64",
+    "n4/E03": "第 6 版的验证草稿，最终文字有调整，见开发日志 #64",
+    "n4/E02": "历史快照未附可核对的 Prompt 版本",
+    "n5/E01": "历史快照未附可核对的 Prompt 版本",
+    "n5/E02": "历史快照未附可核对的 Prompt 版本",
+    "n5/E03": "历史快照未附可核对的 Prompt 版本"
+  },
+  "included_episodes": [
+    "E01",
+    "E02",
+    "E03"
+  ],
+  "omitted_episodes": [
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12"
+  ],
+  "degraded_episodes": [
+    "E03"
+  ],
+  "limitations": [
+    "小说为项目原创评测素材，人物、机构、地点和情节均为虚构。",
+    "完整收录原文和分集计划，仅随包提供前几集的审核点 2 内容。其余剧集为示例未收录。",
+    "剧集保留来源中的审核状态。需要人工处理的降级镜头保持标记。",
+    "旧分镜未提供剧本行编号时，只能根据原文段落近似追溯。",
+    "诊断保留必要的公开提示，历史调用记录和费用未随示例提供。",
+    "随包配置来自公开样例，历史 Prompt 版本以可核对的记录为准。"
+  ],
+  "prepare_command": "uv run --no-sync python desktop/scripts/prepare-example.py --source webnovel_dur",
+  "files": {
+    "n1/ch01.json": "bf4d1beb66fdddc06535b723b1915c957ef31d52d9b0e692b397ff1949c94ded",
+    "n1/ch02.json": "45e499adab75e02a75a327260ac5c8c11e1051e8ee01652d2fad4b26c7e5ac60",
+    "n1/ch03.json": "4fb6765f1cd7e45d2a37ad6cc4bf21ac38ecd852d0e7946df35b35e81421b205",
+    "n1/ch04.json": "de3aa12439308d49f0f9842bd94038510be032e4c6988da1ffd43294f1f55c25",
+    "n1/ch05.json": "becbed1c0ce7f0330e64f31607ee306783d736930b9b7045b1a5da46f5c58e0d",
+    "n1/ch06.json": "e1ad88f1f93f82a12475d408f674d0537e6a325a292eb677840b82dfff3f58df",
+    "n2/bible_draft.json": "e44b46b14d91a2001b49bd71d387329fc0c640e60354e5331d1a62b1131f9816",
+    "n3/plan_draft.json": "bcd2e47b4fa1b20977892d6d7be458b00e8e3acda14079cc6db88ac849548cdc",
+    "n4/E01.json": "43fa347e094cf461c2bfa37fbc8cbb7c837fb08ff407e762841586bf398fb248",
+    "n4/E02.json": "7c2fa142859c3634dbe4a4b114b566c93852c731294d32c352ffb016955cfff8",
+    "n4/E03.json": "8b1a66862585e909b4fdcb5344207ef2bc5211d3d78293b058e4332ab9740647",
+    "n5/E01.json": "065212ea01b543505c377d96d20b6bd9bad4d535d26689f27e8562bc06dfc48f",
+    "n5/E01.pristine.json": "065212ea01b543505c377d96d20b6bd9bad4d535d26689f27e8562bc06dfc48f",
+    "n5/E02.json": "b23dae5daa51360a7462919199b3015019c051815d01ca681fd3d3fadcb7ea2a",
+    "n5/E02.pristine.json": "b23dae5daa51360a7462919199b3015019c051815d01ca681fd3d3fadcb7ea2a",
+    "n5/E03.json": "bc8612464c54bbaa4a08628aa47a1beeaaf85097de5c45362d2c14516c44ce8b",
+    "n5/E03.pristine.json": "bc8612464c54bbaa4a08628aa47a1beeaaf85097de5c45362d2c14516c44ce8b",
+    "public-config.toml": "cbf289099614f790c01d5cd49f040e3abbda51ded28f1bbc75e733a4771be39e",
+    "review1/bible.json": "6ef40744f45f42d0fffd60f923887d6fc1defd9fb55c9c098a2d60e68103f209",
+    "review1/plan.json": "bcd2e47b4fa1b20977892d6d7be458b00e8e3acda14079cc6db88ac849548cdc",
+    "review1/points.json": "1c7f749a1b4c977eef446563dc88840ed2000f3f825fef581129f494bfdefd55",
+    "settings.json": "dc6c5d60200748b997534a1f04b0cad61a6add92847f160b5fe5e8b9667f88ad",
+    "source.json": "399a824e1127cabd404c0d1321ed4ca0ee286b38e4c227c13a0dab8551195f81",
+    "state.json": "385a8b800ed97b18c532c04b9f452e2cc798a199e17d00b3ac6f1673931240d7"
+  }
+}

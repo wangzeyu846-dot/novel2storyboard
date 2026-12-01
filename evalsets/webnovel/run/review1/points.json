@@ -1,0 +1,636 @@
+{
+  "format_version": "0.1",
+  "plot_points": [
+    {
+      "summary": "邓卫国在会议室摔图纸，质问连廊设计图是谁签字。",
+      "paragraphs": [
+        1,
+        3
+      ],
+      "importance": "core",
+      "characters": [
+        "邓卫国",
+        "沈砚"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-01",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚承认签字，邓卫国当众宣布事故严重性。",
+      "paragraphs": [
+        5,
+        9
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "邓卫国"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-02",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚指出图纸被改，邓卫国反咬一口并暗示系统记录不利。",
+      "paragraphs": [
+        13,
+        21
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "邓卫国"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-03",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚回忆三个月前账号被收走，意识到落入陷阱。",
+      "paragraphs": [
+        22,
+        24
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P01-04",
+      "chapter": 1
+    },
+    {
+      "summary": "邓卫国宣布停职决定，逼沈砚签署个人失误说明。",
+      "paragraphs": [
+        25,
+        27
+      ],
+      "importance": "core",
+      "characters": [
+        "邓卫国",
+        "沈砚"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-05",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚拒绝签字，邓卫国用执业资格和母亲医药费威胁。",
+      "paragraphs": [
+        29,
+        32
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "邓卫国"
+      ],
+      "location": "华衡设计院三楼会议室",
+      "plot_point_id": "P01-06",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚离开会议室，回到工位发现存有原始计算书的硬盘丢失。",
+      "paragraphs": [
+        33,
+        40
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚"
+      ],
+      "location": "华衡设计院",
+      "plot_point_id": "P01-07",
+      "chapter": 1
+    },
+    {
+      "summary": "沈砚回到家中，面对母亲谎称放假休息。",
+      "paragraphs": [
+        1,
+        6
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "母亲"
+      ],
+      "location": "沈砚家",
+      "plot_point_id": "P02-01",
+      "chapter": 2
+    },
+    {
+      "summary": "沈砚在房间内回忆父亲带他去工地时的教诲。",
+      "paragraphs": [
+        7,
+        17
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P02-02",
+      "chapter": 2
+    },
+    {
+      "summary": "唐小满来电告知邓卫国可能拿走硬盘并欲销毁晒图原件。",
+      "paragraphs": [
+        18,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": null,
+      "plot_point_id": "P02-03",
+      "chapter": 2
+    },
+    {
+      "summary": "沈砚决定返回设计院取回晒图原件。",
+      "paragraphs": [
+        30,
+        37
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "母亲"
+      ],
+      "location": "沈砚家",
+      "plot_point_id": "P02-04",
+      "chapter": 2
+    },
+    {
+      "summary": "沈砚出门时收到陌生号码警告短信。",
+      "paragraphs": [
+        38,
+        40
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P02-05",
+      "chapter": 2
+    },
+    {
+      "summary": "沈砚和唐小满深夜进入设计院，小满紧张但坚持帮忙。",
+      "paragraphs": [
+        1,
+        7
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "华衡设计院大厅",
+      "plot_point_id": "P03-01",
+      "chapter": 3
+    },
+    {
+      "summary": "两人在地下档案室找到云锦广场图纸。",
+      "paragraphs": [
+        8,
+        10
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-02",
+      "chapter": 3
+    },
+    {
+      "summary": "沈砚发现主梁型号被改小，并有邓卫国签名和所长章。",
+      "paragraphs": [
+        11,
+        16
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-03",
+      "chapter": 3
+    },
+    {
+      "summary": "沈砚拍照并拿走图纸原件，小满担心交差。",
+      "paragraphs": [
+        17,
+        24
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-04",
+      "chapter": 3
+    },
+    {
+      "summary": "邓卫国突然出现，指责二人盗取资料并威胁报警。",
+      "paragraphs": [
+        25,
+        34
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满",
+        "邓卫国"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-05",
+      "chapter": 3
+    },
+    {
+      "summary": "沈砚赌邓卫国不敢声张，邓卫国最终放行但下令封板隐藏焊缝。",
+      "paragraphs": [
+        35,
+        43
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满",
+        "邓卫国"
+      ],
+      "location": "档案室",
+      "plot_point_id": "P03-06",
+      "chapter": 3
+    },
+    {
+      "summary": "沈砚赶到工地，阻止工人封闭连廊，被方建明拽下。",
+      "paragraphs": [
+        1,
+        6
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "方建明"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-01",
+      "chapter": 4
+    },
+    {
+      "summary": "方建明以指令为由拒绝停手，沈砚以开业安全施压，方建明犹豫。",
+      "paragraphs": [
+        7,
+        11
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "方建明"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-02",
+      "chapter": 4
+    },
+    {
+      "summary": "苏晴到场，指出设计院已发函归责沈砚，沈砚反驳。",
+      "paragraphs": [
+        12,
+        19
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "方建明",
+        "苏晴"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-03",
+      "chapter": 4
+    },
+    {
+      "summary": "沈砚出示证据，指认邓卫国改图导致梁不够用。",
+      "paragraphs": [
+        20,
+        22
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "苏晴"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-04",
+      "chapter": 4
+    },
+    {
+      "summary": "苏晴质疑证据，沈砚请求一天实测，苏晴暂停封板并给予24小时。",
+      "paragraphs": [
+        23,
+        36
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "苏晴",
+        "方建明"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-05",
+      "chapter": 4
+    },
+    {
+      "summary": "苏晴告知发函落款是院长韩振东，令沈砚意外。",
+      "paragraphs": [
+        37,
+        40
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "苏晴"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-06",
+      "chapter": 4
+    },
+    {
+      "summary": "沈砚和唐小满在连廊检测，发现下挠又增六毫米。",
+      "paragraphs": [
+        1,
+        7
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "连廊",
+      "plot_point_id": "P05-01",
+      "chapter": 5
+    },
+    {
+      "summary": "沈砚发现焊缝贯穿裂纹和钢板厚度不足，推断图纸被改、钢材被换。",
+      "paragraphs": [
+        8,
+        15
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "连廊",
+      "plot_point_id": "P05-02",
+      "chapter": 5
+    },
+    {
+      "summary": "方建明透露钢材是邓卫国介绍的供应商，并愿提供证据。",
+      "paragraphs": [
+        16,
+        23
+      ],
+      "importance": "core",
+      "characters": [
+        "方建明",
+        "沈砚"
+      ],
+      "location": "脚手架下",
+      "plot_point_id": "P05-03",
+      "chapter": 5
+    },
+    {
+      "summary": "沈砚整理出完整报告，决心揭露真相。",
+      "paragraphs": [
+        24,
+        27
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P05-04",
+      "chapter": 5
+    },
+    {
+      "summary": "苏晴约沈砚明早到院长办公室对质，并转告韩振东的警告。",
+      "paragraphs": [
+        28,
+        35
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "苏晴"
+      ],
+      "location": null,
+      "plot_point_id": "P05-05",
+      "chapter": 5
+    },
+    {
+      "summary": "韩振东、邓卫国、苏晴、方建明、唐小满与沈砚在院长办公室会面，准备对质。",
+      "paragraphs": [
+        1,
+        3
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "韩振东",
+        "邓卫国",
+        "苏晴",
+        "方建明",
+        "唐小满"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-01",
+      "chapter": 6
+    },
+    {
+      "summary": "韩振东让苏晴先发言，苏晴表示由沈砚陈述。",
+      "paragraphs": [
+        4,
+        5
+      ],
+      "importance": "supporting",
+      "characters": [
+        "韩振东",
+        "苏晴",
+        "沈砚"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-02",
+      "chapter": 6
+    },
+    {
+      "summary": "沈砚逐一出示设计计算书、晒图照片等证据，详细说明数据出处。",
+      "paragraphs": [
+        6,
+        7
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-03",
+      "chapter": 6
+    },
+    {
+      "summary": "邓卫国承认晒图字迹但辩称是优化设计，并甩锅施工方。",
+      "paragraphs": [
+        8,
+        8
+      ],
+      "importance": "core",
+      "characters": [
+        "邓卫国"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-04",
+      "chapter": 6
+    },
+    {
+      "summary": "方建明拿出邓卫国介绍供应商的证据，邓卫国脸色大变。",
+      "paragraphs": [
+        9,
+        10
+      ],
+      "importance": "core",
+      "characters": [
+        "方建明",
+        "邓卫国"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-05",
+      "chapter": 6
+    },
+    {
+      "summary": "韩振东拿出沈砚父亲旧案档案，称沈砚像其父，暗示证据会反噬。",
+      "paragraphs": [
+        11,
+        14
+      ],
+      "importance": "core",
+      "characters": [
+        "韩振东",
+        "沈砚"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-06",
+      "chapter": 6
+    },
+    {
+      "summary": "沈砚震惊于父亲旧案，但坚持连廊数据问题。",
+      "paragraphs": [
+        15,
+        18
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "韩振东"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-07",
+      "chapter": 6
+    },
+    {
+      "summary": "苏晴录音并宣布第三方检测、上报住建部门，连廊停用加固。",
+      "paragraphs": [
+        19,
+        21
+      ],
+      "importance": "core",
+      "characters": [
+        "苏晴",
+        "韩振东"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-08",
+      "chapter": 6
+    },
+    {
+      "summary": "邓卫国情急之下暴露韩振东知情，韩振东呵斥但为时已晚。",
+      "paragraphs": [
+        22,
+        26
+      ],
+      "importance": "core",
+      "characters": [
+        "邓卫国",
+        "韩振东"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-09",
+      "chapter": 6
+    },
+    {
+      "summary": "一周后，云锦广场推迟开业，邓卫国被立案调查，韩振东停职。",
+      "paragraphs": [
+        27,
+        27
+      ],
+      "importance": "supporting",
+      "characters": [
+        "邓卫国",
+        "韩振东"
+      ],
+      "location": null,
+      "plot_point_id": "P06-10",
+      "chapter": 6
+    },
+    {
+      "summary": "沈砚自立门户成立工作室，唐小满成为第一个员工。",
+      "paragraphs": [
+        28,
+        28
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "沈砚结构工作室",
+      "plot_point_id": "P06-11",
+      "chapter": 6
+    },
+    {
+      "summary": "苏晴带来新合同祝贺沈砚开张。",
+      "paragraphs": [
+        29,
+        31
+      ],
+      "importance": "supporting",
+      "characters": [
+        "苏晴",
+        "沈砚"
+      ],
+      "location": "沈砚结构工作室",
+      "plot_point_id": "P06-12",
+      "chapter": 6
+    },
+    {
+      "summary": "沈砚打开父亲旧案档案，发现调查组组长是韩振东，并看到父亲遗言。",
+      "paragraphs": [
+        32,
+        36
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P06-13",
+      "chapter": 6
+    }
+  ]
+}

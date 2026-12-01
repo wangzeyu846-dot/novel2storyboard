@@ -1,0 +1,81 @@
+{
+  "summary": "林晚拿着信走进书房质问顾川。顾川承认，但请求给他一个晚上，答应第二天早上说出一切。林晚转身离开。",
+  "plot_points": [
+    {
+      "summary": "顾川独自坐在只亮着台灯的书房里",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "importance": "supporting",
+      "characters": [
+        "顾川"
+      ],
+      "location": "顾家老宅书房"
+    },
+    {
+      "summary": "林晚把信拍在桌上质问顾川",
+      "paragraphs": [
+        3,
+        4
+      ],
+      "importance": "core",
+      "characters": [
+        "林晚",
+        "顾川"
+      ],
+      "location": "顾家老宅书房"
+    },
+    {
+      "summary": "顾川承认，林晚要他亲口说清楚",
+      "paragraphs": [
+        5,
+        7
+      ],
+      "importance": "core",
+      "characters": [
+        "林晚",
+        "顾川"
+      ],
+      "location": "顾家老宅书房"
+    },
+    {
+      "summary": "顾川请求一个晚上，林晚转身离开",
+      "paragraphs": [
+        8,
+        10
+      ],
+      "importance": "core",
+      "characters": [
+        "林晚",
+        "顾川"
+      ],
+      "location": "顾家老宅书房"
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "林晚",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": null
+    },
+    {
+      "name": "顾川",
+      "aliases": [],
+      "appearance_quotes": [
+        "他三十岁上下，黑色短发，轮廓分明，深灰色衬衫的袖口挽到了小臂。"
+      ],
+      "notes": "隐瞒了一封信"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "顾家老宅书房",
+      "description_quotes": [
+        "书房的门虚掩着，里面只亮着一盏绿罩台灯。",
+        "顾川背对着门坐在深色的实木书桌前。"
+      ]
+    }
+  ]
+}

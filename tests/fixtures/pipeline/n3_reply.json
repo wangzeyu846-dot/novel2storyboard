@@ -1,0 +1,100 @@
+{
+  "decisions": [
+    {
+      "plot_point_id": "P01-01",
+      "decision": "merge",
+      "merged_into": "P01-03",
+      "reason": "回家的过程并入发现信的场面，不单独成戏"
+    },
+    {
+      "plot_point_id": "P01-02",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "陈伯的通报对主线没有影响"
+    },
+    {
+      "plot_point_id": "P01-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-01",
+      "decision": "merge",
+      "merged_into": "P02-02",
+      "reason": "书房的环境并入质问的开场"
+    },
+    {
+      "plot_point_id": "P02-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-01",
+      "decision": "drop",
+      "merged_into": null,
+      "reason": "一夜未眠可以由下一场的画面带过"
+    },
+    {
+      "plot_point_id": "P03-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    }
+  ],
+  "episodes": [
+    {
+      "title": "被隐瞒的信",
+      "synopsis": "林晚雨夜回家发现一封信，拿着信到书房质问顾川，顾川请求给他一个晚上。",
+      "plot_point_ids": [
+        "P01-03",
+        "P01-04",
+        "P02-02",
+        "P02-03",
+        "P02-04"
+      ],
+      "hook": "顾川承诺明天早上说出一切，林晚转身离开。"
+    },
+    {
+      "title": "旧照片",
+      "synopsis": "天亮后顾川不告而别，只留下一只铁盒，里面是一张旧照片和一句道歉。林晚决定去找他。",
+      "plot_point_ids": [
+        "P03-02",
+        "P03-03",
+        "P03-04"
+      ],
+      "hook": "林晚吩咐备车，要去找顾川问个明白。"
+    }
+  ]
+}

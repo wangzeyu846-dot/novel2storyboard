@@ -1,0 +1,267 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E01",
+  "scenes": [
+    {
+      "scene_id": "E01-S01",
+      "location_id": "L02",
+      "time_of_day": "day",
+      "weather_lighting": "室内，空调冷光，白炽灯明亮",
+      "summary": "邓卫国当众摔图纸质问签字，沈砚承认后，邓卫国宣布事故严重性，会议室一片哗然。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "邓卫国把一沓图纸摔在会议桌上，纸页滑出去，停在沈砚面前。",
+          "emotion": null,
+          "plot_point_id": "P01-01",
+          "line_id": "E01-L001"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "这张图，是谁签的字？",
+          "emotion": "质问",
+          "plot_point_id": "P01-01",
+          "line_id": "E01-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚低头看了一眼图签栏，“设计”一格签着他的名字。",
+          "emotion": null,
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L003"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "我签的。",
+          "emotion": "平静",
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L004"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "好，敢认就好。",
+          "emotion": "冷笑",
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L005"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "邓卫国转向满屋子的人。",
+          "emotion": null,
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L006"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "大家都听见了。云锦广场空中连廊，施工方昨天报上来，",
+          "emotion": "严厉",
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L007"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "跨中下挠超了规范值，焊缝边上已经有裂纹了。",
+          "emotion": "严厉",
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L008"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "离商场开业还有五天！",
+          "emotion": "愤怒",
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L009"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "会议室里一片吸气声。",
+          "emotion": null,
+          "plot_point_id": "P01-02",
+          "line_id": "E01-L010"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S02",
+      "location_id": "L02",
+      "time_of_day": "day",
+      "weather_lighting": "室内，空调冷光，气氛凝固",
+      "summary": "沈砚指出图纸被改，邓卫国反咬并暗示系统记录不利，沈砚回忆起账号被收走，意识到落入陷阱。",
+      "lines": [
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "邓所，原设计的楼面活荷载我是按规范上限算的，主梁也是按这个选的。",
+          "emotion": "认真",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L011"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "后来图纸被改过。",
+          "emotion": "认真",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L012"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "改过？谁改的？",
+          "emotion": "逼问",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L013"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "您改的。",
+          "emotion": "直视",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L014"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "空气凝住。角落里的实习生唐小满手里的笔“啪”地掉在地上。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L015"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "邓卫国盯着沈砚看了三秒，忽然笑了。",
+          "emotion": null,
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L016"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "小沈啊小沈，你来院里五年，我老邓待你不薄吧？出了事往领导身上推，",
+          "emotion": "阴阳怪气",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L017"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "这就是你的职业操守？",
+          "emotion": "阴阳怪气",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L018"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "我有计算书。",
+          "emotion": "坚持",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L019"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "计算书？系统里的计算书，就是现在这版。最后修改人，沈砚。",
+          "emotion": "慢条斯理",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L020"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "你要不要现在打开电脑，给大家看看？",
+          "emotion": "慢条斯理",
+          "plot_point_id": "P01-03",
+          "line_id": "E01-L021"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "三个月前交接项目，邓卫国说要统一管理，",
+          "emotion": "恍然",
+          "plot_point_id": "P01-04",
+          "line_id": "E01-L022"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "让所里每个人都把系统账号密码报上去。",
+          "emotion": "恍然",
+          "plot_point_id": "P01-04",
+          "line_id": "E01-L023"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "原来坑从那时候就挖好了。",
+          "emotion": "沉重",
+          "plot_point_id": "P01-04",
+          "line_id": "E01-L024"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S03",
+      "location_id": "L02",
+      "time_of_day": "day",
+      "weather_lighting": "室内，冷光，压抑",
+      "summary": "邓卫国宣布停职决定，将失误说明推到沈砚面前逼他签字。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "邓卫国挥挥手，像赶一只苍蝇。",
+          "emotion": null,
+          "plot_point_id": "P01-05",
+          "line_id": "E01-L025"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "行了。院里研究过了，沈砚即日起停职，配合调查。你签个字，认个个人失误，",
+          "emotion": "公事公办",
+          "plot_point_id": "P01-05",
+          "line_id": "E01-L026"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "院里替你兜着，赔偿不用你出。",
+          "emotion": "公事公办",
+          "plot_point_id": "P01-05",
+          "line_id": "E01-L027"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他把一张纸推到沈砚面前。纸上标题：《关于云锦广场连廊设计失误的个人说明》。",
+          "emotion": null,
+          "plot_point_id": "P01-05",
+          "line_id": "E01-L028"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "签了，你还能保住执业资格。",
+          "emotion": "冷冷",
+          "plot_point_id": "P01-05",
+          "line_id": "E01-L029"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

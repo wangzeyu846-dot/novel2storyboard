@@ -1,0 +1,368 @@
+{
+  "n1/ch01": {
+    "status": "approved",
+    "input_fingerprint": "f123d4f3f459a58f44817c5f4ccc1fa1958bde764edd5abfb4a9937b1b4134a8",
+    "written_fingerprint": "8c5d53dd02c54427ed626d8b57704800c351b6ddf4233492a0db1652be929fbb",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "n1/ch02": {
+    "status": "approved",
+    "input_fingerprint": "1dda795dc01163f946d7c90ecfe78b6b16923ac965c15429c193a317948d0c3c",
+    "written_fingerprint": "dc0ad37d0e56f1ba61096e8b9c034c9e9f45240fbbc42566ca22df1ce63a9851",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "n1/ch03": {
+    "status": "approved",
+    "input_fingerprint": "1439e1b992830f71785f30bcf1bfb9e3292fcc0bd28efce59d175cfe1d33ab35",
+    "written_fingerprint": "2d36c1e0257daf88a83b990e806aed59c6ec09ae40efc9f6f7d93486d908e1f1",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "n1/ch04": {
+    "status": "approved",
+    "input_fingerprint": "0680c5d4e209fcac84ecf36e37386b093f3b6b5540d5c4b0484340c76772b627",
+    "written_fingerprint": "9faedb47008a0b57a2a1ea85ba5aaacadf400c423eb129ba4d6039b0588964a2",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "n1/ch05": {
+    "status": "approved",
+    "input_fingerprint": "52d490046693616c8f951a2d7a32bdd23308808fac72d5d0b5df54c7bf84ec77",
+    "written_fingerprint": "492a79e766821a9589cbc46e50fef6546fba27dc619c51b7384177fb50d2065e",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "n1/ch06": {
+    "status": "approved",
+    "input_fingerprint": "258e9e28f35b0dd56cd00acfc92d444d5575049ac21a5719923a14ec6555cc03",
+    "written_fingerprint": "2acca0db0e71849323b1312b31f06345396449d1eec37ececa0ee6bc474eff4b",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "n2/bible_draft": {
+    "status": "approved",
+    "input_fingerprint": "747e5a158bf182e8c4a802a74048b91d5fe8467112dda7691fa3b3e44fcc8077",
+    "written_fingerprint": "04e0c5375af67e8d0ede237245fcdbfbd1512f566214c290a151c3186b0d36f0",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "n3/plan_draft": {
+    "status": "approved",
+    "input_fingerprint": "0d0249bc84543eabe4bfa95445b4953924d8f049f30ea30d0de28ce412cbb12b",
+    "written_fingerprint": "34765a37d20f58ef3657310b982d4059a5d2e3283a7b617061a9f11c6d746b70",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "第 7 集的梗概有 125 字，超过建议的 100 字，审核时可以精简"
+    ],
+    "failure": null
+  },
+  "n4/E01": {
+    "status": "done",
+    "input_fingerprint": "6310e6511d4b4929f58665f47a68db0dc2c674c612559217fecefb6233ec8a2e",
+    "written_fingerprint": "99b1d68c8f2aee61751d40e44e3a2f694165176a7c5d3ffe09aaba07242919d9",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集的台词共约 308 字，偏离了目标范围 150～250 字"
+    ],
+    "failure": null
+  },
+  "n4/E02": {
+    "status": "done",
+    "input_fingerprint": "0473b7055c248b83f0c987aa215f9cf9599cd2c457215e223cd82652e9a53503",
+    "written_fingerprint": "6cac1332b0a572a9d3f8394791f19c06aa81148fca00d555c583d1f5a8610d7b",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集的台词共约 381 字，偏离了目标范围 150～250 字"
+    ],
+    "failure": null
+  },
+  "n4/E03": {
+    "status": "done",
+    "input_fingerprint": "d49783f00a457e84e6a801a723476d41ea7a70660ba0d3c880458b702b431e91",
+    "written_fingerprint": "d4e6f489025de739b6562d2c2031c61d8ffbdb75b1ebbc4cd54d1ee02c193df1",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集的台词共约 362 字，偏离了目标范围 150～250 字"
+    ],
+    "failure": null
+  },
+  "n4/E04": {
+    "status": "done",
+    "input_fingerprint": "da973f313124d36f6e907b9449bd5c2318815e8bc179d9111fb86fb402d2e6b4",
+    "written_fingerprint": "b76b3e44af03c6fd6bb77f08340d03169a4325bef9c09e0e5479d6d52e9ba0b9",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集的台词共约 446 字，偏离了目标范围 150～250 字"
+    ],
+    "failure": null
+  },
+  "n4/E05": {
+    "status": "done",
+    "input_fingerprint": "95fd8595f703de18ab9180bc1b3a275aac4c063b8acd245cf0f8ff18d865f694",
+    "written_fingerprint": "60e690b0838fe9f7266009c352f38d2d3b4aa651c80425a4294fad6ad89aea73",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集的台词共约 350 字，偏离了目标范围 150～250 字"
+    ],
+    "failure": null
+  },
+  "n4/E06": {
+    "status": "done",
+    "input_fingerprint": "4e1badcd20ee5cbd8acba0eb34442bdc89a1955c9d446cf38d75124208d1e11d",
+    "written_fingerprint": "755928edfbd0121d8378139eafee8d83a6606584fe6be1c599a107991e81481a",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集的台词共约 338 字，偏离了目标范围 150～250 字"
+    ],
+    "failure": null
+  },
+  "n4/E07": {
+    "status": "done",
+    "input_fingerprint": "efa41bc714fb9d579e8f621af002d3d6aade252d558c8ceaf9fd9317bb78cb59",
+    "written_fingerprint": "fbf9741a64d6cec44d03100ae71d4e9354359ff96c7cdd6ab2d3cb12dfdd4dbb",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "n5/E01": {
+    "status": "awaiting_review",
+    "input_fingerprint": "5c4f60f1f6f9c3423b839cc4b1991d0fd92bb9955bf25fa5b4968ef533cec51e",
+    "written_fingerprint": "01df9d02cbacb5c3f0fa1cac7a0abed23010bca08ecd61cfcb0fc6949fed044e",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 33 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 116 秒，偏离了目标范围 60～90 秒",
+      "有 13 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E01.pristine": {
+    "status": "done",
+    "input_fingerprint": "5c4f60f1f6f9c3423b839cc4b1991d0fd92bb9955bf25fa5b4968ef533cec51e",
+    "written_fingerprint": "01df9d02cbacb5c3f0fa1cac7a0abed23010bca08ecd61cfcb0fc6949fed044e",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 33 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 116 秒，偏离了目标范围 60～90 秒",
+      "有 13 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E02": {
+    "status": "awaiting_review",
+    "input_fingerprint": "bc340f3b22f2d543fa1071c204c07cbd43e1ed8b8e1ad6c4128966c2a6bccc7d",
+    "written_fingerprint": "aea008164ce3356a8fd54bc212d68b5bf581acbe37894bb646c9aab2e2eeaf74",
+    "stale_reason": null,
+    "degraded": true,
+    "warnings": [],
+    "failure": null
+  },
+  "n5/E02.pristine": {
+    "status": "done",
+    "input_fingerprint": "bc340f3b22f2d543fa1071c204c07cbd43e1ed8b8e1ad6c4128966c2a6bccc7d",
+    "written_fingerprint": "aea008164ce3356a8fd54bc212d68b5bf581acbe37894bb646c9aab2e2eeaf74",
+    "stale_reason": null,
+    "degraded": true,
+    "warnings": [],
+    "failure": null
+  },
+  "n5/E03": {
+    "status": "awaiting_review",
+    "input_fingerprint": "a44db846eb57d71ef47744e134277d5e793fd7feb3e4a1b261325f6bb2e7f9de",
+    "written_fingerprint": "bb4e77c44c8dd0d87205ecd8e7b237ca25aeed1e5c406f97ab2faabf7b412cc3",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 34 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 142.5 秒，偏离了目标范围 60～90 秒",
+      "有 9 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E03.pristine": {
+    "status": "done",
+    "input_fingerprint": "a44db846eb57d71ef47744e134277d5e793fd7feb3e4a1b261325f6bb2e7f9de",
+    "written_fingerprint": "bb4e77c44c8dd0d87205ecd8e7b237ca25aeed1e5c406f97ab2faabf7b412cc3",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 34 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 142.5 秒，偏离了目标范围 60～90 秒",
+      "有 9 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E04": {
+    "status": "awaiting_review",
+    "input_fingerprint": "755f5d8b52deb1dff72db363e76a42efa427f77cc419f92a14856af3c39fc5ed",
+    "written_fingerprint": "6d72b45f1ab23338a7eeae6e8fd87c6ad2c61e50434c01f1968508da6b8be20e",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 46 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 157.5 秒，偏离了目标范围 60～90 秒",
+      "有 17 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E04.pristine": {
+    "status": "done",
+    "input_fingerprint": "755f5d8b52deb1dff72db363e76a42efa427f77cc419f92a14856af3c39fc5ed",
+    "written_fingerprint": "6d72b45f1ab23338a7eeae6e8fd87c6ad2c61e50434c01f1968508da6b8be20e",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 46 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 157.5 秒，偏离了目标范围 60～90 秒",
+      "有 17 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E05": {
+    "status": "awaiting_review",
+    "input_fingerprint": "11e6f8a023c6502a63d292ff101fbaa4bc81e8c427dd9a6b32a806494a1d8a62",
+    "written_fingerprint": "2a52d1d1c2c239faa4656f9a68ed2c38951bc0e10365a27cacb61fb9a6d9f5e2",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集总时长约 125 秒，偏离了目标范围 60～90 秒",
+      "有 3 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E05.pristine": {
+    "status": "done",
+    "input_fingerprint": "11e6f8a023c6502a63d292ff101fbaa4bc81e8c427dd9a6b32a806494a1d8a62",
+    "written_fingerprint": "2a52d1d1c2c239faa4656f9a68ed2c38951bc0e10365a27cacb61fb9a6d9f5e2",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集总时长约 125 秒，偏离了目标范围 60～90 秒",
+      "有 3 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E06": {
+    "status": "awaiting_review",
+    "input_fingerprint": "a37e7dc3c7b9a4e3095fd69d19f6c2b172da829bccbf78b06ae34a1a918410e4",
+    "written_fingerprint": "e00c63bf2fc3d9a04bd9a3ca80b1366b66581e05ddce2f24e4253a1f06393fc8",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 28 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 119 秒，偏离了目标范围 60～90 秒",
+      "有 12 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E06.pristine": {
+    "status": "done",
+    "input_fingerprint": "a37e7dc3c7b9a4e3095fd69d19f6c2b172da829bccbf78b06ae34a1a918410e4",
+    "written_fingerprint": "e00c63bf2fc3d9a04bd9a3ca80b1366b66581e05ddce2f24e4253a1f06393fc8",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 28 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 119 秒，偏离了目标范围 60～90 秒",
+      "有 12 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E07": {
+    "status": "awaiting_review",
+    "input_fingerprint": "a025585fbe1bf9b76665d30603f93f02205bab3b6f32290996ddc56f0f8f12d5",
+    "written_fingerprint": "ad89a93241c4d15354cbde327967eebe953af592806b66f4a32c26786dc2724b",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 29 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 93.5 秒，偏离了目标范围 60～90 秒",
+      "有 6 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "n5/E07.pristine": {
+    "status": "done",
+    "input_fingerprint": "a025585fbe1bf9b76665d30603f93f02205bab3b6f32290996ddc56f0f8f12d5",
+    "written_fingerprint": "ad89a93241c4d15354cbde327967eebe953af592806b66f4a32c26786dc2724b",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [
+      "这一集共 29 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 93.5 秒，偏离了目标范围 60～90 秒",
+      "有 6 个镜头的时长不够念完台词，程序已补到所需秒数"
+    ],
+    "failure": null
+  },
+  "review1/bible": {
+    "status": "approved",
+    "input_fingerprint": "5ccbbf86cf46dc8c1ad9ae356bb68ca9dfc848730e6b6e40f6751c0605339da5",
+    "written_fingerprint": "28bb50b7b2bca84705ca9c951899a658e45c7fa4295b0cde0cc7fa6d25efa776",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "review1/plan": {
+    "status": "approved",
+    "input_fingerprint": "5ccbbf86cf46dc8c1ad9ae356bb68ca9dfc848730e6b6e40f6751c0605339da5",
+    "written_fingerprint": "34765a37d20f58ef3657310b982d4059a5d2e3283a7b617061a9f11c6d746b70",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "review1/points": {
+    "status": "approved",
+    "input_fingerprint": "5ccbbf86cf46dc8c1ad9ae356bb68ca9dfc848730e6b6e40f6751c0605339da5",
+    "written_fingerprint": "0906e58bb86c2a0b3e7f85eac286bce5a7f4e1dd64d8c2835d91c8c71eac514b",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "settings": {
+    "status": "done",
+    "input_fingerprint": "",
+    "written_fingerprint": "7ef1817a882a7067601f52e6306cadab1765b5b6f5fb8de4788437c8fa374150",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  },
+  "source": {
+    "status": "done",
+    "input_fingerprint": "",
+    "written_fingerprint": "86bb5b71c51b2428a2ffdfafcf661bc1dd30bba179dac3ab3450ef1c6811ac2e",
+    "stale_reason": null,
+    "degraded": false,
+    "warnings": [],
+    "failure": null
+  }
+}

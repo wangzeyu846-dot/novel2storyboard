@@ -1,0 +1,40 @@
+.overview-page { height: 100%; min-height: 0; overflow: auto; }
+.overview-head { display: flex; align-items: flex-end; padding: 4px 0 20px; }
+.overview-head h2 { font-family: var(--font-story); font-size: 29px; line-height: 1.3; font-weight: 600; }
+.overview-head p { margin-top: 7px; color: var(--ink-2); }
+.overview-page > .notice { margin-bottom: 12px; }
+.pipeline { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.pipe-node { position: relative; min-width: 0; min-height: 155px; display: flex; flex-direction: column; padding: 14px 12px 12px; border-right: 1px solid var(--line); background: var(--surface); }
+.pipe-node:last-child { border-right: 0; }
+.pipe-node.active { box-shadow: inset 0 2px 0 var(--accent); }
+.pipe-node.gate { box-shadow: inset 0 2px 0 var(--human); }
+.pipe-index { color: var(--ink-3); font-size: 11px; }
+.pipe-node h3 { margin-top: 11px; font-size: 13px; font-weight: 600; }
+.pipe-node .amount { min-height: 34px; margin-top: 6px; color: var(--ink-2); font-size: 11px; }
+.pipe-node > .status { margin-top: auto; font-size: 11px; }
+.pipe-flags { display: flex; flex-wrap: wrap; gap: 4px; min-height: 21px; margin-top: 8px; }
+.pipe-flags .badge { font-size: 9px; min-height: 19px; padding: 1px 4px; }
+.run-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; margin-top: 20px; align-items: start; }
+.run-title { display: flex; align-items: center; gap: 12px; }
+.run-title > strong { font-family: var(--font-story); font-size: 17px; }
+.run-sub { margin-top: 10px; color: var(--ink-2); font-size: 12px; line-height: 1.7; }
+.run-progress-label { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; color: var(--ink-2); font-size: 11px; }
+.run-log { margin-top: 10px; border-top: 1px solid var(--line); }
+.run-log li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 11px; }
+.run-log small { color: var(--ink-3); }
+.quote-panel .quote-values strong { font-size: 22px; }
+.quote-panel .quote-scroll { max-height: 330px; }
+.project-actions { display: flex; align-items: center; gap: 20px; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line-strong); }
+.project-actions > div { flex: 1; }
+.project-actions strong { font-size: 12px; }
+.project-actions p { margin-top: 4px; color: var(--ink-3); font-size: 11px; }
+.remove-project { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin-top: 10px; padding: 12px; background: var(--surface-2); border-left: 2px solid var(--line-strong); }
+.remove-project > span { margin-right: auto; color: var(--ink-2); }
+@media (max-width: 1300px) {
+  .overview-head { padding-bottom: 16px; }
+  .overview-head h2 { font-size: 27px; }
+  .pipe-node { min-height: 142px; padding: 12px 9px 10px; }
+  .pipe-node h3 { margin-top: 8px; }
+  .run-grid { margin-top: 16px; gap: 12px; }
+  .project-actions { margin-top: 16px; padding-top: 12px; }
+}

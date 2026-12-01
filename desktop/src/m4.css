@@ -1,0 +1,116 @@
+/* M4 导出：系统操作使用校样蓝，成功不使用绿底。 */
+.export-modal-layer { position: fixed; z-index: 30; inset: 0; display: grid; place-items: center; padding: 22px; background: rgba(12,10,18,.52); }
+.export-dialog { width: min(600px,100%); max-height: calc(100dvh - 44px); overflow-y: auto; border: 1px solid var(--line-strong); border-radius: var(--radius-panel); background: var(--surface-raised); color: var(--ink); box-shadow: var(--shadow-overlay); }
+.export-dialog-head { padding: 20px 24px 15px; border-bottom: 1px solid var(--line); }
+.export-kicker, .report-kicker { display: block; color: var(--accent-ink); font-size: 11px; font-weight: 600; }
+.export-dialog h2 { margin-top: 6px; font-family: var(--font-story); font-size: 25px; line-height: 1.35; }
+.export-dialog-head > p { margin-top: 7px; color: var(--ink-2); line-height: 1.65; }
+.export-dialog-body { padding: 16px 24px 0; }
+.export-dialog-actions { display: flex; justify-content: flex-end; align-items: center; gap: 9px; margin: 17px 24px 0; padding: 14px 0 17px; border-top: 1px solid var(--line); }
+.export-dialog-footnote { margin: -7px 24px 14px; color: var(--ink-2); font-size: 10px; line-height: 1.6; }
+.export-state { min-height: 180px; display: grid; place-items: center; }
+.export-section-label { display: flex; align-items: baseline; gap: 9px; margin-bottom: 9px; }
+.export-section-label h3 { font-size: 13px; }
+.export-section-label span { margin-left: auto; color: var(--ink-2); font-size: 11px; }
+.export-format-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+.export-format { position: relative; display: grid; grid-template-columns: 25px minmax(0,1fr); gap: 8px; min-height: 76px; padding: 12px 10px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
+.export-format:has(input:checked) { border: 2px solid var(--accent); padding: 11px 9px; background: var(--accent-soft); }
+.export-format input { position: absolute; top: 9px; right: 9px; width: 13px; height: 13px; margin: 0; accent-color: var(--accent); }
+.export-format-mark { width: 24px; height: 29px; display: grid; place-items: center; border: 1px solid var(--line-strong); color: var(--accent-ink); font-size: 10px; font-weight: 700; }
+.export-format strong, .export-format small { display: block; }
+.export-format strong { padding-right: 8px; font-size: 12px; }
+.export-format small { margin-top: 4px; color: var(--ink-2); font-size: 10px; line-height: 1.5; }
+.export-scope { margin-top: 15px; }
+.export-episodes { max-height: 190px; overflow-y: auto; border-top: 1px solid var(--ink); }
+.export-episode { display: grid; grid-template-columns: 20px minmax(0,1fr) auto; align-items: center; gap: 8px; min-height: 43px; padding: 7px 4px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.export-episode input, .export-switch input { width: 16px; height: 16px; margin: 0; accent-color: var(--accent); flex: none; }
+.export-episode strong { display: block; font-size: 12px; font-weight: 500; }
+.export-episode small { display: block; margin-top: 1px; color: var(--ink-2); font-size: 10px; }
+.export-episode.is-disabled { cursor: default; color: var(--ink-2); }
+.export-episode.is-disabled strong { font-weight: 400; }
+.export-episode-status { color: var(--ink-2); font-size: 11px; white-space: nowrap; }
+.export-episode .export-unavailable, .export-episode .export-episode-warning { color: var(--warning); }
+.export-switch { display: flex; align-items: flex-start; gap: 10px; margin-top: 12px; padding: 10px 12px; background: var(--surface-2); border-left: 2px solid var(--line-strong); }
+.export-switch input { margin-top: 2px; }
+.export-switch label { cursor: pointer; }
+.export-switch strong, .export-switch span { display: block; }
+.export-switch strong { font-size: 12px; }
+.export-switch span { margin-top: 3px; color: var(--ink-2); font-size: 10px; line-height: 1.55; }
+.export-notice { margin-top: 11px; padding: 9px 11px; border-left: 2px solid var(--warning); background: var(--warning-soft); color: var(--warning); font-size: 11px; line-height: 1.6; }
+.export-notice.info { border-left-color: var(--accent); background: var(--surface-2); color: var(--ink-2); }
+.export-notice strong, .export-notice span { display: block; }
+.export-notice p + p { margin-top: 4px; }
+.export-problems { margin-top: 12px; padding: 10px 11px; border-left: 2px solid var(--human); background: var(--human-soft); color: var(--human); line-height: 1.65; }
+.export-problems li + li { margin-top: 4px; }
+.export-empty { padding: 18px; margin-top: 15px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); text-align: center; }
+.export-empty > .icon { color: var(--accent-ink); }
+.export-empty h3 { margin-top: 8px; font-family: var(--font-story); font-size: 19px; }
+.export-empty p { max-width: 420px; margin: 7px auto 12px; color: var(--ink-2); font-size: 12px; line-height: 1.75; }
+.export-progress { padding-top: 27px; padding-bottom: 12px; text-align: center; }
+.export-indeterminate { height: 4px; overflow: hidden; background: var(--line); }
+.export-indeterminate span { display: block; width: 38%; height: 100%; background: var(--accent); animation: export-progress 1.8s ease-in-out infinite; }
+@keyframes export-progress { from { transform: translateX(-110%); } to { transform: translateX(375%); } }
+.export-progress p { margin-top: 20px; font-family: var(--font-story); font-size: 19px; }
+.export-progress small { display: block; margin-top: 7px; color: var(--ink-2); }
+.export-result-heading { display: flex; align-items: center; gap: 13px; }
+.export-result-heading h2 { margin-top: 3px; }
+.export-result-symbol { width: 45px; height: 45px; display: grid; place-items: center; flex: none; border: 1px solid var(--success); color: var(--success); }
+.export-result-symbol.failure { border-color: var(--human); color: var(--human); }
+.export-file-result { padding: 13px; border: 1px solid var(--line); background: var(--surface-2); }
+.export-file-result > strong { display: block; overflow-wrap: anywhere; font-size: 13px; }
+.export-file-result dl { margin: 12px 0 0; }
+.export-file-result dt { color: var(--ink-2); font-size: 10px; }
+.export-file-result dd { margin: 4px 0 0; overflow-wrap: anywhere; color: var(--ink-2); font-size: 12px; }
+.export-retained { color: var(--ink-2); line-height: 1.7; }
+.export-backend-error { margin-top: 16px; }
+
+/* M4 报告：目录与阅读区分别滚动，表格只在内部横向滚动。 */
+.report-layout { height: 100%; min-height: 0; display: grid; grid-template-columns: 166px minmax(0,740px); justify-content: center; gap: 26px; padding: 22px 28px 0; overflow: hidden; }
+.report-toc { min-height: 0; overflow-y: auto; padding: 3px 0 28px; }
+.report-toc > h2 { margin-bottom: 10px; color: var(--ink-2); font-size: 11px; letter-spacing: .08em; }
+.report-toc-item { display: block; width: 100%; padding: 6px 8px; border: 0; border-left: 2px solid transparent; background: transparent; color: var(--ink-2); text-align: left; font-size: 11px; line-height: 1.5; }
+.report-toc-item:hover, .report-toc-item:focus-visible { background: var(--hover); color: var(--ink); }
+.report-toc-item.level-3, .report-toc-item.level-4, .report-toc-item.level-5, .report-toc-item.level-6 { padding-left: 17px; font-size: 10px; }
+.report-toc-note { margin: 16px 8px 0; padding-top: 13px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 10px; line-height: 1.65; }
+.report-scroll { min-width: 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
+.report-article { padding: 5px 4px 80px; color: var(--ink); }
+.report-title { margin-top: 7px; font-family: var(--font-story); font-size: 34px; line-height: 1.35; font-weight: 600; letter-spacing: -.02em; }
+.report-notices { margin-top: 17px; padding: 13px 15px; border-left: 3px solid var(--accent); background: var(--surface-2); color: var(--ink-2); font-family: var(--font-story); font-size: 14px; line-height: 1.85; }
+.report-notices p + p { margin-top: 5px; }
+.report-body { margin-top: 20px; }
+.report-anchor { scroll-margin-top: 18px; }
+.report-heading-1 h1 { font-family: var(--font-story); font-size: 29px; line-height: 1.45; }
+.report-heading-2 h2 { padding-bottom: 9px; border-bottom: 1px solid var(--ink); font-family: var(--font-story); font-size: 25px; line-height: 1.45; }
+.report-heading-3 h3 { font-family: var(--font-story); font-size: 20px; }
+.report-heading-4 h4 { font-family: var(--font-story); font-size: 18px; }
+.report-heading-5 h5, .report-heading-6 h6 { margin: 0; font-family: var(--font-story); font-size: 16px; }
+.report-body > div { margin-top: 20px; }
+.report-body p, .report-body li { font-family: var(--font-story); font-size: 16px; line-height: 2; }
+.report-body p + p { margin-top: 10px; }
+.report-body ul, .report-body ol { padding-left: 26px; list-style: revert; }
+.report-body li { padding-left: 4px; }
+.report-body li > div + div { margin-top: 8px; }
+.report-body blockquote { margin: 0; padding: 15px 17px; border-left: 3px solid var(--accent); background: var(--surface-2); color: var(--ink-2); }
+.report-body blockquote > div { margin-top: 8px; }
+.report-body blockquote > div:first-child { margin-top: 0; }
+.report-body code { padding: 1px 4px; border-radius: 2px; background: var(--surface-2); color: var(--ink); font-family: ui-monospace, "SFMono-Regular", monospace; font-size: .86em; overflow-wrap: anywhere; }
+.report-code { max-width: 100%; margin: 0; padding: 14px 16px; overflow-x: auto; border: 1px solid var(--line); background: var(--surface-2); white-space: pre; }
+.report-code code { padding: 0; background: transparent; font-size: 12px; line-height: 1.75; }
+.report-body hr { margin: 28px 0; border: 0; border-top: 1px solid var(--line-strong); }
+.report-table-scroll { max-width: 100%; overflow-x: auto; border-top: 1px solid var(--ink); scrollbar-gutter: stable; }
+.report-table-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.report-table { width: 100%; min-width: 560px; border-collapse: collapse; font-family: var(--font-story); font-size: 14px; line-height: 1.75; }
+.report-table th { padding: 10px 11px; background: var(--accent-soft); color: var(--accent-ink); text-align: left; font-family: var(--font-ui); font-size: 11px; font-weight: 600; }
+.report-table td { padding: 12px 11px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.report-state { min-height: 100%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; max-width: 620px; margin: 0 auto; }
+.report-state > .icon { width: 28px; height: 28px; color: var(--accent-ink); }
+.report-state h2 { margin-top: 16px; font-family: var(--font-story); font-size: 28px; }
+.report-state p { margin-top: 10px; color: var(--ink-2); line-height: 1.75; }
+.report-state .btn { margin-top: 18px; }
+@media (max-width: 1100px) {
+  .report-layout { grid-template-columns: 145px minmax(0,1fr); gap: 18px; padding-inline: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .export-indeterminate span { width: 100%; animation: none; }
+  .report-scroll { scroll-behavior: auto; }
+}

@@ -1,0 +1,1060 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E07",
+    "title": "尘埃落定与新谜团",
+    "source_chapters": [
+      6
+    ],
+    "synopsis": "苏晴录音并宣布第三方检测、上报住建部门，连廊停用加固。邓卫国情急之下暴露韩振东知情。一周后，邓卫国被立案调查，韩振东停职。沈砚自立门户成立工作室，唐小满成为第一个员工，苏晴带来新合同祝贺。沈砚打开父亲旧案档案，发现调查组组长是韩振东，并看到父亲遗言。",
+    "scenes": [
+      {
+        "scene_id": "E07-S01",
+        "order": 1,
+        "location_id": "L09",
+        "time_of_day": "day",
+        "weather_lighting": "室内日光灯，气氛紧绷",
+        "summary": "苏晴亮出录音，宣布第三方检测和上报住建部门，连廊停用加固。邓卫国情急之下喊出韩振东知情，韩振东拍桌呵斥但为时已晚。",
+        "shots": [
+          {
+            "shot_id": "E07-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                19,
+                21
+              ]
+            },
+            "beat": "setup",
+            "summary": "苏晴起身把手机放到桌上，屏幕亮着录音界面",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "冷静而坚定",
+                "pose_position": "站在画面左侧，身体前倾，手按在桌上手机旁"
+              },
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "阴沉",
+                "pose_position": "坐在画面右侧办公桌后，双手交叠"
+              }
+            ],
+            "keyframe": "苏晴站在办公桌前，一手将手机放在桌面，手机屏幕亮着录音界面，韩振东坐在桌后阴沉着脸。",
+            "camera_movement": "push_in",
+            "action": "苏晴从座位站起 → 手机落在桌面上，屏幕亮起",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                19,
+                21
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴直视韩振东，告知已录音",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "冷静、锐利",
+                "pose_position": "画面中央，正面半身"
+              }
+            ],
+            "keyframe": "苏晴面部近景，眼神冷静锐利，嘴唇微启正在说话，背景是模糊的办公室。",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "韩院长，您刚才的话，我都录下来了。",
+                "emotion": "冷静"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                19,
+                21
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴质问韩振东拿过世的人压他儿子",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "质问、愤慨",
+                "pose_position": "画面中景，站在桌前，手指向前"
+              },
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "阴沉不语",
+                "pose_position": "前景右肩，背对镜头"
+              }
+            ],
+            "keyframe": "从韩振东肩后看苏晴，她站在桌前，手指向桌面，表情质问。",
+            "camera_movement": "push_in",
+            "action": "苏晴抬手向前指 → 手指停在半空",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "拿一个过世的人去压他儿子，这就是贵院处理质量问题的方式？",
+                "emotion": "质问"
+              }
+            ],
+            "duration_sec": 6.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                19,
+                21
+              ]
+            },
+            "beat": "buildup",
+            "summary": "韩振东脸色阴沉没有接话",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "阴沉、隐忍",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "韩振东面部特写，嘴角紧绷，眼神阴鸷，一言不发。",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                19,
+                21
+              ]
+            },
+            "beat": "buildup",
+            "summary": "苏晴宣布下午委托第三方检测",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "果断、坚决",
+                "pose_position": "画面中央，双手撑桌"
+              }
+            ],
+            "keyframe": "苏晴站在办公桌前，双手撑桌，目光坚定地看向韩振东。",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "今天下午，业主方会委托第三方检测。",
+                "emotion": "果断"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                19,
+                21
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴宣布上报住建部门、连廊停用加固",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "坚决、不容置疑",
+                "pose_position": "画面中央，仰拍半身"
+              }
+            ],
+            "keyframe": "苏晴近景仰拍，神情坚决，身后日光灯形成压迫感。",
+            "camera_movement": "push_in",
+            "action": "无明显动作",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "同时把这份报告报给住建部门。连廊停用加固，开业推迟。",
+                "emotion": "坚决"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                22,
+                26
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国猛地站起，椅子划出刺耳声",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "慌乱、急切",
+                "pose_position": "画面右侧，刚从椅子站起"
+              }
+            ],
+            "keyframe": "邓卫国从椅子上弹起，椅子向后滑出，他身体前倾，表情慌乱。",
+            "camera_movement": "pan",
+            "action": "邓卫国坐着 → 猛地站起，椅子后滑",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                22,
+                26
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国慌乱中喊出韩振东知情",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "慌乱、失控",
+                "pose_position": "画面中央偏右，手指向左"
+              }
+            ],
+            "keyframe": "邓卫国近景，额头冒汗，张嘴大喊，手指向韩振东方向。",
+            "camera_movement": "static",
+            "action": "邓卫国手指向韩振东 → 手臂僵在半空",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "韩院！当初是你说钢材的事你来摆平——",
+                "emotion": "慌乱"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                22,
+                26
+              ]
+            },
+            "beat": "twist",
+            "summary": "韩振东拍桌，茶杯跳起",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "暴怒",
+                "pose_position": "画面下方，手掌拍桌"
+              }
+            ],
+            "keyframe": "俯拍桌面，韩振东手掌拍在桌上，茶杯弹起，茶水溅出。",
+            "camera_movement": "static",
+            "action": "韩振东手掌落下 → 茶杯弹起，茶水飞溅",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                22,
+                26
+              ]
+            },
+            "beat": "conflict",
+            "summary": "韩振东怒斥邓卫国",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "怒不可遏",
+                "pose_position": "画面中央，仰拍半身，手指前指"
+              }
+            ],
+            "keyframe": "韩振东仰拍近景，眉头紧皱，张嘴怒斥，手指向前方。",
+            "camera_movement": "push_in",
+            "action": "韩振东手指向前 → 定格",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C06",
+                "text": "邓卫国！",
+                "emotion": "怒斥"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S01-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                22,
+                26
+              ]
+            },
+            "beat": "twist",
+            "summary": "众人听见，沈砚缓缓抬眼看韩振东",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "冷静、了然",
+                "pose_position": "画面左侧，坐着抬眼"
+              },
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "僵怒",
+                "pose_position": "画面右侧后方，站立"
+              }
+            ],
+            "keyframe": "沈砚坐在角落，缓缓抬眼，目光锁定韩振东，屋内其他人表情各异。",
+            "camera_movement": "pan",
+            "action": "沈砚低头 → 缓缓抬眼看向韩振东",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E07-S02",
+        "order": 2,
+        "location_id": "L06",
+        "time_of_day": "day",
+        "weather_lighting": "阴天，工地冷清",
+        "summary": "一周后，云锦广场推迟开业，连廊全面加固。邓卫国被立案调查，韩振东停职。",
+        "shots": [
+          {
+            "shot_id": "E07-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                27,
+                27
+              ]
+            },
+            "beat": "transition",
+            "summary": "一周后工地围挡贴着推迟公告，连廊搭脚手架",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [],
+            "keyframe": "阴天下的工地全景，围挡上贴着推迟开业公告，连廊外搭着脚手架，空无一人。",
+            "camera_movement": "crane",
+            "action": "镜头从围挡公告升起 → 俯瞰整个冷清工地",
+            "dialogues": [
+              {
+                "type": "narration",
+                "speaker_id": null,
+                "text": "一周后，云锦广场宣布推迟开业，连廊全面加固。",
+                "emotion": null
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                27,
+                27
+              ]
+            },
+            "beat": "transition",
+            "summary": "邓卫国被立案调查，韩振东停职",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [],
+            "keyframe": "一张办公桌上放着两份文件，一份盖着立案调查红章，一份写着停职通知，背景虚化。",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [
+              {
+                "type": "narration",
+                "speaker_id": null,
+                "text": "邓卫国被立案调查，韩振东停职。",
+                "emotion": null
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E07-S03",
+        "order": 3,
+        "location_id": "L10",
+        "time_of_day": "day",
+        "weather_lighting": "阳光从窗户照进来，明亮",
+        "summary": "沈砚在城东租下小办公室，挂上工作室牌子，唐小满成为第一个员工。苏晴带着新合同来祝贺开张。",
+        "shots": [
+          {
+            "shot_id": "E07-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                28,
+                28
+              ]
+            },
+            "beat": "setup",
+            "summary": "沈砚在门口挂上工作室牌子",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平静、专注",
+                "pose_position": "画面中央，站在门边，双手扶牌"
+              }
+            ],
+            "keyframe": "沈砚站在门口，双手举着刚挂好的木牌，牌上写着“沈砚结构工作室”，阳光从侧面照来。",
+            "camera_movement": "push_in",
+            "action": "沈砚将牌子挂上墙 → 退后半步端详",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                28,
+                28
+              ]
+            },
+            "beat": "buildup",
+            "summary": "唐小满抱着一箱文件满头大汗走出来",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "吃力但兴奋",
+                "pose_position": "画面中央，抱着纸箱站立"
+              }
+            ],
+            "keyframe": "唐小满抱着一只装满文件的纸箱从室内走出，额头有汗，表情吃力又兴奋。",
+            "camera_movement": "follow",
+            "action": "唐小满从室内走出 → 停在门口，抱紧纸箱",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                28,
+                28
+              ]
+            },
+            "beat": "emotion",
+            "summary": "唐小满兴奋报到，自称第一个员工",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "兴奋、自豪",
+                "pose_position": "画面中央，正面半身"
+              }
+            ],
+            "keyframe": "唐小满近景，抱着纸箱，笑容灿烂，眼睛发亮。",
+            "camera_movement": "static",
+            "action": "唐小满挺直腰板 → 露出灿烂笑容",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "沈工，第一个员工，唐小满报到！",
+                "emotion": "兴奋"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                29,
+                31
+              ]
+            },
+            "beat": "buildup",
+            "summary": "苏晴推门进来，手里拿着合同",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "微笑、从容",
+                "pose_position": "画面右侧，站在门口"
+              }
+            ],
+            "keyframe": "苏晴推开门走进来，手里拿着一份合同，面带微笑，阳光在她身后。",
+            "camera_movement": "pan",
+            "action": "苏晴推门 → 走进室内，停在门口",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                29,
+                31
+              ]
+            },
+            "beat": "emotion",
+            "summary": "苏晴微笑祝贺沈总",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "微笑、祝贺",
+                "pose_position": "画面中央偏右，半身"
+              }
+            ],
+            "keyframe": "苏晴近景，嘴角含笑，目光看向沈砚，手里举着合同。",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "恭喜，沈总。",
+                "emotion": "微笑"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S03-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                29,
+                31
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚淡然纠正称呼，叫沈工就行",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "淡然、谦和",
+                "pose_position": "画面中央偏左，半身"
+              }
+            ],
+            "keyframe": "沈砚近景，神色淡然，嘴角微扬，目光平和。",
+            "camera_movement": "static",
+            "action": "无明显动作",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "别，叫沈工就行。",
+                "emotion": "淡然"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S03-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                29,
+                31
+              ]
+            },
+            "beat": "emotion",
+            "summary": "苏晴递合同，沈砚接过",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "微笑",
+                "pose_position": "前景左肩，背对镜头，手持合同"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平和",
+                "pose_position": "画面中央，伸手接合同"
+              }
+            ],
+            "keyframe": "从苏晴肩后看沈砚接过合同，两人手部交接，合同封面清晰。",
+            "camera_movement": "static",
+            "action": "苏晴递出合同 → 沈砚伸手接过",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E07-S04",
+        "order": 4,
+        "location_id": "L03",
+        "time_of_day": "night",
+        "weather_lighting": "台灯昏黄，屋内安静",
+        "summary": "沈砚打开父亲旧案档案，发现调查组组长是韩振东，并看到父亲留在草图背面的遗言。",
+        "shots": [
+          {
+            "shot_id": "E07-S04-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                32,
+                36
+              ]
+            },
+            "beat": "setup",
+            "summary": "沈砚在书桌前打开发黄档案袋",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "专注、凝重",
+                "pose_position": "画面中央，坐在书桌前"
+              }
+            ],
+            "keyframe": "沈砚坐在书桌前，台灯昏黄，双手打开一个发黄的档案袋，桌上散着几页纸。",
+            "camera_movement": "push_in",
+            "action": "沈砚解开档案袋绕线 → 抽出文件",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S04-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                32,
+                36
+              ]
+            },
+            "beat": "buildup",
+            "summary": "档案封面写着澜江二桥事故调查报告，他逐页翻看",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "专注",
+                "pose_position": "画面下方，手部入镜"
+              }
+            ],
+            "keyframe": "档案封面特写，标题“澜江二桥事故调查报告”清晰可见，一只手正翻开第一页。",
+            "camera_movement": "static",
+            "action": "手指翻开封面 → 露出内页",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S04-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                32,
+                36
+              ]
+            },
+            "beat": "buildup",
+            "summary": "手指停在最后一页签名栏",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "凝住",
+                "pose_position": "画面下方，手指入镜"
+              }
+            ],
+            "keyframe": "文件最后一页特写，签名栏处手指停住，指腹压着纸面。",
+            "camera_movement": "static",
+            "action": "手指滑动 → 停在签名栏",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S04-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                32,
+                36
+              ]
+            },
+            "beat": "twist",
+            "summary": "沈砚内心震惊：调查组组长是韩振东",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "震惊、难以置信",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "沈砚面部特写，瞳孔微缩，眼神震惊，台灯光映在脸上。",
+            "camera_movement": "push_in",
+            "action": "沈砚目光凝住 → 瞳孔微缩",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "调查组组长：韩振东。",
+                "emotion": "震惊"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S04-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                32,
+                36
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚从附件抽出父亲手绘草图并翻到背面",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "凝重",
+                "pose_position": "画面下方，双手入镜"
+              }
+            ],
+            "keyframe": "一张泛黄的手绘桥梁草图被翻到背面，纸面有褪色字迹，手指捏着纸角。",
+            "camera_movement": "static",
+            "action": "沈砚抽出草图 → 翻到背面",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S04-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                32,
+                36
+              ]
+            },
+            "beat": "emotion",
+            "summary": "草图背面是一行褪色小字",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [],
+            "keyframe": "草图背面特写，一行褪色的小字隐约可见，台灯光斜照。",
+            "camera_movement": "push_in",
+            "action": "镜头缓缓推近字迹 → 字迹占满画面",
+            "dialogues": [
+              {
+                "type": "narration",
+                "speaker_id": null,
+                "text": "背面是一行褪了色的小字。",
+                "emotion": null
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S04-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                32,
+                36
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚内心读出父亲遗言：他们要我签字认错，我没签",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉重、悲恸",
+                "pose_position": "画面中央，低头半身"
+              }
+            ],
+            "keyframe": "沈砚近景，低头看着草图，眼眶微红，嘴唇紧抿。",
+            "camera_movement": "static",
+            "action": "沈砚目光落在字迹上 → 眼眶泛红",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "他们要我签字认错，我没签。",
+                "emotion": "沉重"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S04-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                32,
+                36
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚内心读出：桥底下埋着的不只是钢筋",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "凝重、决心",
+                "pose_position": "画面中央，面部特写"
+              }
+            ],
+            "keyframe": "沈砚面部特写，眼神从悲恸转为凝重，台灯光在眼中映出一点亮。",
+            "camera_movement": "push_in",
+            "action": "沈砚抬眼 → 目光变得凝重",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "砚儿，这座桥底下，埋着的不只是钢筋。",
+                "emotion": "凝重"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E07-S04-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 6,
+              "paragraphs": [
+                32,
+                36
+              ]
+            },
+            "beat": "twist",
+            "summary": "手机突然响起，屏幕显示陌生号码",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "警觉、凝重",
+                "pose_position": "画面左侧，转头看向右侧桌面"
+              }
+            ],
+            "keyframe": "沈砚转头看向桌上震动的手机，屏幕亮着陌生号码，档案上韩振东的名字在旁。",
+            "camera_movement": "pan",
+            "action": "手机屏幕亮起震动 → 沈砚转头看向手机",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

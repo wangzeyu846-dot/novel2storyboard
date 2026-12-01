@@ -1,0 +1,1759 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E04",
+    "title": "24小时",
+    "source_chapters": [
+      4
+    ],
+    "synopsis": "沈砚赶到工地阻止封闭连廊，方建明拒绝停手。苏晴到场指出设计院发函归责沈砚，沈砚出示证据指认邓卫国改图，并请求一天实测。苏晴暂停封板，给予24小时，并告知发函落款是院长韩振东。",
+    "scenes": [
+      {
+        "scene_id": "E04-S01",
+        "order": 1,
+        "location_id": "L06",
+        "time_of_day": "dawn",
+        "weather_lighting": "清晨微亮，工地灯光未熄",
+        "summary": "沈砚赶到云锦广场工地，发现工人正在封闭连廊，他大声阻止并试图爬上脚手架，被方建明拽下。",
+        "shots": [
+          {
+            "shot_id": "E04-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                1,
+                6
+              ]
+            },
+            "beat": "setup",
+            "summary": "清晨工地，工人吊铝板封连廊",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [],
+            "keyframe": "脚手架下，几个工人正往上吊铝板，工地灯光未熄，晨光微亮",
+            "camera_movement": "pan",
+            "action": "工人拉动绳索 → 铝板缓缓上升",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                1,
+                6
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚冲进画面大喊阻止",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "急切",
+                "pose_position": "画面中央偏右，身体前倾，手指向脚手架"
+              }
+            ],
+            "keyframe": "沈砚从画面右侧冲入，张嘴大喊，手指向脚手架",
+            "camera_movement": "follow",
+            "action": "沈砚从右侧跑入 → 停在脚手架前大喊",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "停一下！先别封！",
+                "emotion": "急切"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                1,
+                6
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚爬架被方建明拽下",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "急切",
+                "pose_position": "画面左侧，半身攀在脚手架上"
+              },
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "警惕",
+                "pose_position": "画面右侧，伸手拽住沈砚"
+              }
+            ],
+            "keyframe": "沈砚刚爬上脚手架，方建明伸手抓住他的手臂往下拽",
+            "camera_movement": "static",
+            "action": "沈砚向上爬 → 被方建明一把拽回地面",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                1,
+                6
+              ]
+            },
+            "beat": "conflict",
+            "summary": "方建明警惕质问沈砚",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "警惕",
+                "pose_position": "画面中央近景，脸微侧向沈砚"
+              }
+            ],
+            "keyframe": "方建明皱眉盯着沈砚，一手还抓着他的手臂",
+            "camera_movement": "push_in",
+            "action": "方建明皱眉 → 开口质问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "干什么的？谁让你进来的？",
+                "emotion": "警惕"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                1,
+                6
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚表明身份",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "急促",
+                "pose_position": "画面中央特写，手指向自己"
+              }
+            ],
+            "keyframe": "沈砚急促地看向方建明，手指自己胸口",
+            "camera_movement": "static",
+            "action": "沈砚指向自己 → 开口解释",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "方经理，是我，华衡的沈砚。",
+                "emotion": "急促"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E04-S02",
+        "order": 2,
+        "location_id": "L08",
+        "time_of_day": "dawn",
+        "weather_lighting": "晨光渐亮，脚手架投下长影",
+        "summary": "方建明以指令为由拒绝停手，沈砚以开业安全施压，方建明犹豫不决。",
+        "shots": [
+          {
+            "shot_id": "E04-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                7,
+                11
+              ]
+            },
+            "beat": "buildup",
+            "summary": "方建明脸色骤变",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "错愕",
+                "pose_position": "画面中央近景，面朝沈砚方向"
+              }
+            ],
+            "keyframe": "方建明愣住，脸色难看，嘴唇微张",
+            "camera_movement": "push_in",
+            "action": "方建明愣住 → 脸色沉下来",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                7,
+                11
+              ]
+            },
+            "beat": "buildup",
+            "summary": "方建明错愕沈砚已停职",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "错愕",
+                "pose_position": "画面中央，面朝镜头方向"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "严肃",
+                "pose_position": "画面左侧前景，背对镜头"
+              }
+            ],
+            "keyframe": "越过沈砚肩膀，方建明疑惑地看着他",
+            "camera_movement": "static",
+            "action": "方建明打量沈砚 → 开口询问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "沈工？你不是……停职了吗？",
+                "emotion": "错愕"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                7,
+                11
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚严肃说明连廊问题",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "严肃",
+                "pose_position": "画面中央特写，面朝方建明"
+              }
+            ],
+            "keyframe": "沈砚表情严肃，直视方建明",
+            "camera_movement": "static",
+            "action": "沈砚直视对方 → 一字一句说明",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "连廊的焊缝不能封。下挠还在发展，裂纹要先探伤，梁要加固。",
+                "emotion": "严肃"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                7,
+                11
+              ]
+            },
+            "beat": "conflict",
+            "summary": "方建明为难推脱",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "为难",
+                "pose_position": "画面中央近景，双手摊开"
+              }
+            ],
+            "keyframe": "方建明皱眉摊手，一脸为难",
+            "camera_movement": "push_in",
+            "action": "方建明摊手 → 无奈开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "我接到的指令是封板。沈工，我就是个干活的，你别为难我。",
+                "emotion": "为难"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                7,
+                11
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚施压开业人流安全",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉重",
+                "pose_position": "画面中央特写，身体前倾"
+              }
+            ],
+            "keyframe": "沈砚沉重地盯着方建明，眼神压人",
+            "camera_movement": "push_in",
+            "action": "沈砚逼近一步 → 沉声开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "方经理，开业那天上面要站多少人，你比我清楚。",
+                "emotion": "沉重"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                7,
+                11
+              ]
+            },
+            "beat": "emotion",
+            "summary": "方建明沉默捏紧对讲机",
+            "shot_size": "close",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "犹豫",
+                "pose_position": "画面中央近景，低头看手"
+              }
+            ],
+            "keyframe": "方建明低头不语，手里的对讲机被捏得变形",
+            "camera_movement": "static",
+            "action": "方建明沉默 → 手指收紧对讲机",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E04-S03",
+        "order": 3,
+        "location_id": "L08",
+        "time_of_day": "dawn",
+        "weather_lighting": "晨光清冷，工地扬尘微起",
+        "summary": "苏晴到场，指出设计院已发函归责沈砚，沈砚反驳。",
+        "shots": [
+          {
+            "shot_id": "E04-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                12,
+                19
+              ]
+            },
+            "beat": "twist",
+            "summary": "苏晴到场喝止",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "威严",
+                "pose_position": "画面中央，正面站立"
+              }
+            ],
+            "keyframe": "苏晴站在工地入口，短发齐耳，黑色长风衣，白色安全帽端正",
+            "camera_movement": "static",
+            "action": "苏晴走入画面 → 站定开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "吵什么？",
+                "emotion": "威严"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                12,
+                19
+              ]
+            },
+            "beat": "setup",
+            "summary": "苏晴身后跟两个拿文件夹的人",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "威严",
+                "pose_position": "画面左侧前景，半侧身"
+              }
+            ],
+            "keyframe": "苏晴身后两个年轻人各拿文件夹，站姿拘谨",
+            "camera_movement": "pan",
+            "action": "镜头从苏晴摇到身后两人 → 停住",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                12,
+                19
+              ]
+            },
+            "beat": "buildup",
+            "summary": "方建明赔笑迎上",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "赔笑",
+                "pose_position": "画面右侧，身体微躬"
+              }
+            ],
+            "keyframe": "方建明堆起笑容，微微弯腰迎向苏晴",
+            "camera_movement": "static",
+            "action": "方建明转身 → 赔笑上前",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "苏总监，您怎么这么早就来了？",
+                "emotion": "赔笑"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                12,
+                19
+              ]
+            },
+            "beat": "buildup",
+            "summary": "苏晴打量沈砚",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "审视",
+                "pose_position": "画面中央近景，侧脸看向画面右侧"
+              }
+            ],
+            "keyframe": "苏晴目光转向沈砚，眼神审视",
+            "camera_movement": "static",
+            "action": "苏晴转头 → 目光落在沈砚身上",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                12,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴确认沈砚身份",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "审视",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "苏晴盯着沈砚，语气冷淡",
+            "camera_movement": "push_in",
+            "action": "苏晴直视 → 开口确认",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "你就是设计院的沈砚？",
+                "emotion": "审视"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S03-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                12,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴指出设计院来函归责",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "审视",
+                "pose_position": "画面中央，面朝镜头方向"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "坚定",
+                "pose_position": "画面左侧前景，背对镜头"
+              }
+            ],
+            "keyframe": "越过沈砚肩膀，苏晴抬手比划函件内容",
+            "camera_movement": "static",
+            "action": "苏晴抬手示意 → 冷声陈述",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "你们院昨天给我发了函，说连廊的问题是你个人失误，已经处理了。",
+                "emotion": "审视"
+              }
+            ],
+            "duration_sec": 7.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S03-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                12,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚坚定否认函件内容",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "坚定",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "沈砚直视苏晴，表情坚定",
+            "camera_movement": "static",
+            "action": "沈砚摇头 → 沉声否认",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "函上说的不是事实。",
+                "emotion": "坚定"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S03-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                12,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴质问事实真相",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "质问",
+                "pose_position": "画面中央近景，正面"
+              }
+            ],
+            "keyframe": "苏晴微微眯眼，逼视沈砚",
+            "camera_movement": "push_in",
+            "action": "苏晴眯眼 → 冷声反问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "那事实是什么？",
+                "emotion": "质问"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E04-S04",
+        "order": 4,
+        "location_id": "L08",
+        "time_of_day": "dawn",
+        "weather_lighting": "晨光渐强，铝板反光刺眼",
+        "summary": "沈砚出示晒图照片，指认邓卫国改图导致梁不够用，苏晴沉默审视。",
+        "shots": [
+          {
+            "shot_id": "E04-S04-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                20,
+                22
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚递手机出示晒图照片",
+            "shot_size": "close",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "笃定",
+                "pose_position": "画面右侧，手臂前伸"
+              }
+            ],
+            "keyframe": "沈砚的手将手机递向苏晴，屏幕上是晒图照片",
+            "camera_movement": "static",
+            "action": "沈砚伸手 → 手机递到苏晴面前",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S04-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                20,
+                22
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚指出原设计主梁更大",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "笃定",
+                "pose_position": "画面中央特写，手指向画面下方"
+              }
+            ],
+            "keyframe": "沈砚目光笃定，手指点在手机屏幕上",
+            "camera_movement": "static",
+            "action": "沈砚点屏幕 → 开口说明",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "原设计的主梁比现在大一号。",
+                "emotion": "笃定"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S04-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                20,
+                22
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚指认邓卫国改图签名",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "笃定",
+                "pose_position": "画面中央，手机举在胸前"
+              }
+            ],
+            "keyframe": "沈砚举着手机，屏幕朝向苏晴，表情笃定",
+            "camera_movement": "push_in",
+            "action": "沈砚翻转手机 → 展示签名和章",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "这一版是设计所所长邓卫国改的，签名和章都在。",
+                "emotion": "笃定"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S04-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                20,
+                22
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚沉重断言梁扛不住",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉重",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "沈砚眼神沉重，嘴唇紧抿",
+            "camera_movement": "push_in",
+            "action": "沈砚放下手机 → 沉声断言",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "现在的梁，扛不住开业那天的人流。",
+                "emotion": "沉重"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S04-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                20,
+                22
+              ]
+            },
+            "beat": "emotion",
+            "summary": "苏晴盯着照片沉默审视",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "沉默审视",
+                "pose_position": "画面中央近景，低头看手机"
+              }
+            ],
+            "keyframe": "苏晴低头盯着手机屏幕，面无表情",
+            "camera_movement": "static",
+            "action": "苏晴接过手机 → 久久凝视",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E04-S05",
+        "order": 5,
+        "location_id": "L08",
+        "time_of_day": "dawn",
+        "weather_lighting": "晨光洒在脚手架上，工人停手观望",
+        "summary": "苏晴质疑证据，沈砚请求一天实测，苏晴暂停封板并给予24小时。",
+        "shots": [
+          {
+            "shot_id": "E04-S05-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚内心忐忑盘算利害",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "忐忑",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "沈砚眼神忐忑，喉结微动",
+            "camera_movement": "static",
+            "action": "沈砚吞咽 → 目光游移",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "她是业主，推迟开业一天损失几百万。最省事的做法就是封板剪彩。",
+                "emotion": "忐忑"
+              }
+            ],
+            "duration_sec": 7.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴冷峻质问连廊会塌",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "冷峻",
+                "pose_position": "画面中央近景，正面"
+              }
+            ],
+            "keyframe": "苏晴目光冷峻，直视沈砚",
+            "camera_movement": "push_in",
+            "action": "苏晴向前半步 → 冷声质问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "沈工，你知道你在说什么吗？你在告诉我，我的连廊会塌。",
+                "emotion": "冷峻"
+              }
+            ],
+            "duration_sec": 5.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚坚定承认",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "坚定",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "沈砚毫不回避地迎上苏晴目光",
+            "camera_movement": "static",
+            "action": "沈砚点头 → 吐出一个字",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "是。",
+                "emotion": "坚定"
+              }
+            ],
+            "duration_sec": 1.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴逼问证据不足",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "逼问",
+                "pose_position": "画面中央，面朝镜头方向"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "坚定",
+                "pose_position": "画面左侧前景，背对镜头"
+              }
+            ],
+            "keyframe": "越过沈砚肩膀，苏晴举起手机晃了晃",
+            "camera_movement": "static",
+            "action": "苏晴举起手机 → 逼问沈砚",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "证据呢？一张照片，只能证明有人改过图，证明不了现在的梁不够用。",
+                "emotion": "逼问"
+              }
+            ],
+            "duration_sec": 7.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚深吸一口气",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "决然",
+                "pose_position": "画面中央近景，正面"
+              }
+            ],
+            "keyframe": "沈砚胸口起伏，深吸一口气",
+            "camera_movement": "static",
+            "action": "沈砚吸气 → 肩膀抬起",
+            "dialogues": [],
+            "duration_sec": 1.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚恳切请求一天实测",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "恳切",
+                "pose_position": "画面中央特写，身体前倾"
+              }
+            ],
+            "keyframe": "沈砚恳切地看着苏晴，双手微微抬起",
+            "camera_movement": "push_in",
+            "action": "沈砚上前一步 → 恳切请求",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "给我一天。我做现场实测，把下挠数据和焊缝探伤结果拿给你。",
+                "emotion": "恳切"
+              }
+            ],
+            "duration_sec": 6.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚决然表示认错",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "决然",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "沈砚眼神决然，下巴微抬",
+            "camera_movement": "static",
+            "action": "沈砚直视 → 一字一顿",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "如果我错了，我认。",
+                "emotion": "决然"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴犀利反问认得起吗",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "犀利",
+                "pose_position": "画面中央近景，正面"
+              }
+            ],
+            "keyframe": "苏晴嘴角微挑，眼神犀利",
+            "camera_movement": "push_in",
+            "action": "苏晴冷笑 → 反问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "认？你认得起吗？",
+                "emotion": "犀利"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚倔强回应认不起也认",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "倔强",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "沈砚咬紧牙关，眼神倔强",
+            "camera_movement": "static",
+            "action": "沈砚咬牙 → 沉声回应",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "认不起，我也认。",
+                "emotion": "倔强"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "twist",
+            "summary": "苏晴转身面向方建明",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "严厉",
+                "pose_position": "画面中央，侧身"
+              }
+            ],
+            "keyframe": "苏晴侧身转过去，目光落在方建明身上",
+            "camera_movement": "pan",
+            "action": "苏晴转头 → 身体转向方建明",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "twist",
+            "summary": "苏晴命令暂停封板",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "命令",
+                "pose_position": "画面中央，抬手指向画面右侧"
+              }
+            ],
+            "keyframe": "苏晴抬手一指脚手架，语气不容置疑",
+            "camera_movement": "static",
+            "action": "苏晴抬手指向脚手架 → 下令",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "方经理，封板暂停。今天这条连廊，除了沈工，谁也不许上去。",
+                "emotion": "命令"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K12",
+            "order": 12,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "conflict",
+            "summary": "方建明为难提及邓所",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "为难",
+                "pose_position": "画面中央近景，身体微躬"
+              }
+            ],
+            "keyframe": "方建明搓着手，一脸为难地看向苏晴",
+            "camera_movement": "push_in",
+            "action": "方建明搓手 → 欲言又止",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "苏总，这……邓所那边……",
+                "emotion": "为难"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K13",
+            "order": 13,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴强势反问谁是业主",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "强势",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "苏晴目光凌厉，下巴微扬",
+            "camera_movement": "push_in",
+            "action": "苏晴打断 → 冷声反问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "邓所是业主，还是我是业主？",
+                "emotion": "强势"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K14",
+            "order": 14,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "transition",
+            "summary": "方建明噤声苏晴转回",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "噤声",
+                "pose_position": "画面右侧，低头"
+              },
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "严厉",
+                "pose_position": "画面左侧，抬手推安全帽"
+              }
+            ],
+            "keyframe": "方建明低头不敢吭声，苏晴转回身把安全帽往上推",
+            "camera_movement": "static",
+            "action": "方建明低头 → 苏晴转身推帽",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K15",
+            "order": 15,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "twist",
+            "summary": "苏晴给予二十四小时",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "严厉",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "苏晴盯着沈砚，竖起两根手指",
+            "camera_movement": "push_in",
+            "action": "苏晴竖指 → 开口限期",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "沈砚，我给你二十四小时。",
+                "emotion": "严厉"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K16",
+            "order": 16,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴警告起诉诽谤耽误工期",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "严厉",
+                "pose_position": "画面中央近景，正面"
+              }
+            ],
+            "keyframe": "苏晴面无表情，语气冰冷",
+            "camera_movement": "static",
+            "action": "苏晴直视 → 一字一句警告",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "拿不出东西，我会以业主的名义起诉你个人，诽谤，外加耽误工期。",
+                "emotion": "严厉"
+              }
+            ],
+            "duration_sec": 6.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S05-K17",
+            "order": 17,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                23,
+                36
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚干脆答应成交",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "干脆",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "沈砚嘴角微扬，眼神干脆",
+            "camera_movement": "static",
+            "action": "沈砚点头 → 吐出两个字",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "成交。",
+                "emotion": "干脆"
+              }
+            ],
+            "duration_sec": 1.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E04-S06",
+        "order": 6,
+        "location_id": "L08",
+        "time_of_day": "dawn",
+        "weather_lighting": "晨光铺满工地，苏晴背影拉长",
+        "summary": "苏晴离开前告知沈砚，设计院发函的落款是院长韩振东，沈砚愣在原地。",
+        "shots": [
+          {
+            "shot_id": "E04-S06-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                37,
+                40
+              ]
+            },
+            "beat": "transition",
+            "summary": "苏晴走两步停下不回头",
+            "shot_size": "long",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "平淡",
+                "pose_position": "画面中央，背对镜头"
+              }
+            ],
+            "keyframe": "苏晴背影走出几步，忽然停下，没有回头",
+            "camera_movement": "follow",
+            "action": "苏晴前行 → 停住脚步",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S06-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                37,
+                40
+              ]
+            },
+            "beat": "twist",
+            "summary": "苏晴告知函非邓卫国签",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "平淡",
+                "pose_position": "画面中央，背对镜头侧脸"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "错愕",
+                "pose_position": "画面左侧前景，面向苏晴"
+              }
+            ],
+            "keyframe": "越过沈砚肩膀，苏晴背对镜头侧头说话",
+            "camera_movement": "static",
+            "action": "苏晴侧头 → 平淡开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "还有一件事。你们院发来的那份函，不是邓卫国签的。",
+                "emotion": "平淡"
+              }
+            ],
+            "duration_sec": 5.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S06-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                37,
+                40
+              ]
+            },
+            "beat": "twist",
+            "summary": "沈砚错愕追问是谁",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "错愕",
+                "pose_position": "画面中央特写，正面"
+              }
+            ],
+            "keyframe": "沈砚瞪大眼睛，满脸错愕",
+            "camera_movement": "push_in",
+            "action": "沈砚愣住 → 脱口追问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "那是谁？",
+                "emotion": "错愕"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S06-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                37,
+                40
+              ]
+            },
+            "beat": "twist",
+            "summary": "苏晴点明落款是韩振东",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "意味深长",
+                "pose_position": "画面中央近景，侧脸"
+              }
+            ],
+            "keyframe": "苏晴侧过脸，眼神意味深长",
+            "camera_movement": "static",
+            "action": "苏晴微微侧头 → 说出名字",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "落款是你们院长，韩振东。",
+                "emotion": "意味深长"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E04-S06-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 4,
+              "paragraphs": [
+                37,
+                40
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚愣在原地铝板晃动",
+            "shot_size": "long",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "震惊失神",
+                "pose_position": "画面中央，站立不动"
+              }
+            ],
+            "keyframe": "沈砚独自站在脚手架下，头顶铝板在晨光中微微晃动",
+            "camera_movement": "pull_out",
+            "action": "镜头拉远 → 沈砚僵立不动",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

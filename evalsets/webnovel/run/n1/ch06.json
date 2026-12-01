@@ -1,0 +1,276 @@
+{
+  "format_version": "0.1",
+  "chapter": 6,
+  "summary": "沈砚在院长办公室当面对质，用详实证据揭露连廊设计问题。邓卫国试图推卸责任，韩振东却拿出沈砚父亲的旧案档案施压。苏晴以录音为证，宣布第三方检测并上报，韩、邓失言暴露勾结。最终邓卫国被查，韩振东停职，沈砚自立门户，并发现父亲旧案调查组长正是韩振东。",
+  "plot_points": [
+    {
+      "summary": "韩振东、邓卫国、苏晴、方建明、唐小满与沈砚在院长办公室会面，准备对质。",
+      "paragraphs": [
+        1,
+        3
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "韩振东",
+        "邓卫国",
+        "苏晴",
+        "方建明",
+        "唐小满"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-01",
+      "chapter": 6
+    },
+    {
+      "summary": "韩振东让苏晴先发言，苏晴表示由沈砚陈述。",
+      "paragraphs": [
+        4,
+        5
+      ],
+      "importance": "supporting",
+      "characters": [
+        "韩振东",
+        "苏晴",
+        "沈砚"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-02",
+      "chapter": 6
+    },
+    {
+      "summary": "沈砚逐一出示设计计算书、晒图照片等证据，详细说明数据出处。",
+      "paragraphs": [
+        6,
+        7
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-03",
+      "chapter": 6
+    },
+    {
+      "summary": "邓卫国承认晒图字迹但辩称是优化设计，并甩锅施工方。",
+      "paragraphs": [
+        8,
+        8
+      ],
+      "importance": "core",
+      "characters": [
+        "邓卫国"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-04",
+      "chapter": 6
+    },
+    {
+      "summary": "方建明拿出邓卫国介绍供应商的证据，邓卫国脸色大变。",
+      "paragraphs": [
+        9,
+        10
+      ],
+      "importance": "core",
+      "characters": [
+        "方建明",
+        "邓卫国"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-05",
+      "chapter": 6
+    },
+    {
+      "summary": "韩振东拿出沈砚父亲旧案档案，称沈砚像其父，暗示证据会反噬。",
+      "paragraphs": [
+        11,
+        14
+      ],
+      "importance": "core",
+      "characters": [
+        "韩振东",
+        "沈砚"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-06",
+      "chapter": 6
+    },
+    {
+      "summary": "沈砚震惊于父亲旧案，但坚持连廊数据问题。",
+      "paragraphs": [
+        15,
+        18
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "韩振东"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-07",
+      "chapter": 6
+    },
+    {
+      "summary": "苏晴录音并宣布第三方检测、上报住建部门，连廊停用加固。",
+      "paragraphs": [
+        19,
+        21
+      ],
+      "importance": "core",
+      "characters": [
+        "苏晴",
+        "韩振东"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-08",
+      "chapter": 6
+    },
+    {
+      "summary": "邓卫国情急之下暴露韩振东知情，韩振东呵斥但为时已晚。",
+      "paragraphs": [
+        22,
+        26
+      ],
+      "importance": "core",
+      "characters": [
+        "邓卫国",
+        "韩振东"
+      ],
+      "location": "院长办公室",
+      "plot_point_id": "P06-09",
+      "chapter": 6
+    },
+    {
+      "summary": "一周后，云锦广场推迟开业，邓卫国被立案调查，韩振东停职。",
+      "paragraphs": [
+        27,
+        27
+      ],
+      "importance": "supporting",
+      "characters": [
+        "邓卫国",
+        "韩振东"
+      ],
+      "location": null,
+      "plot_point_id": "P06-10",
+      "chapter": 6
+    },
+    {
+      "summary": "沈砚自立门户成立工作室，唐小满成为第一个员工。",
+      "paragraphs": [
+        28,
+        28
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "唐小满"
+      ],
+      "location": "沈砚结构工作室",
+      "plot_point_id": "P06-11",
+      "chapter": 6
+    },
+    {
+      "summary": "苏晴带来新合同祝贺沈砚开张。",
+      "paragraphs": [
+        29,
+        31
+      ],
+      "importance": "supporting",
+      "characters": [
+        "苏晴",
+        "沈砚"
+      ],
+      "location": "沈砚结构工作室",
+      "plot_point_id": "P06-12",
+      "chapter": 6
+    },
+    {
+      "summary": "沈砚打开父亲旧案档案，发现调查组组长是韩振东，并看到父亲遗言。",
+      "paragraphs": [
+        32,
+        36
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚"
+      ],
+      "location": null,
+      "plot_point_id": "P06-13",
+      "chapter": 6
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "沈砚",
+      "aliases": [
+        "沈工",
+        "小沈",
+        "砚儿"
+      ],
+      "appearance_quotes": [],
+      "notes": "结构工程师，坚持揭露连廊质量问题，后自立门户。"
+    },
+    {
+      "name": "韩振东",
+      "aliases": [
+        "韩院长"
+      ],
+      "appearance_quotes": [],
+      "notes": "设计院院长，与邓卫国勾结，曾陷害沈砚父亲。"
+    },
+    {
+      "name": "邓卫国",
+      "aliases": [
+        "邓所长",
+        "邓所"
+      ],
+      "appearance_quotes": [
+        "邓卫国坐在他左手边，换了一身新西装，看见沈砚进来，连眼皮都没抬。"
+      ],
+      "notes": "设计所所长，负责连廊设计，涉嫌介绍供应商并收受回扣。"
+    },
+    {
+      "name": "苏晴",
+      "aliases": [
+        "苏总监",
+        "苏总"
+      ],
+      "appearance_quotes": [],
+      "notes": "业主方代表，果断录音并推动问题处理。"
+    },
+    {
+      "name": "方建明",
+      "aliases": [
+        "方经理"
+      ],
+      "appearance_quotes": [],
+      "notes": "施工方经理，提供邓卫国介绍供应商的证据。"
+    },
+    {
+      "name": "唐小满",
+      "aliases": [
+        "小满"
+      ],
+      "appearance_quotes": [],
+      "notes": "沈砚的助手，后跟随沈砚创业。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "院长办公室",
+      "description_quotes": [
+        "韩振东坐在宽大的红木办公桌后面，慢条斯理地泡着茶。"
+      ]
+    },
+    {
+      "name": "沈砚结构工作室",
+      "description_quotes": [
+        "他在城东租了间小办公室，门口挂了块牌子：沈砚结构工作室。"
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

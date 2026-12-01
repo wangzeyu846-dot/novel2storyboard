@@ -1,0 +1,217 @@
+{
+  "format_version": "0.1",
+  "chapter": 8,
+  "summary": "革命党进城后未庄表面平静，但人们纷纷盘辫以示改革。阿Q盘辫后仍感冷落，得知赵秀才通过假洋鬼子弄到银桃子（柿油党徽章）而身份大增，便去钱府找假洋鬼子想投革命党，却被赶出。阿Q绝望，当晚赵家遭抢，他只能旁观，归途中痛恨假洋鬼子，决意告发。",
+  "plot_points": [
+    {
+      "summary": "未庄人听说革命党进城后变化不大，但有人剪辫子，阿Q不敢进城。",
+      "paragraphs": [
+        1,
+        1
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-01",
+      "chapter": 8
+    },
+    {
+      "summary": "未庄兴起盘辫风潮，阿Q也学样盘辫。",
+      "paragraphs": [
+        2,
+        5
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "赵司晨",
+        "赵白眼",
+        "茂才公"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-02",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q盘辫后仍觉失意，见小D也盘辫而愤怒，但只吐唾沫。",
+      "paragraphs": [
+        6,
+        7
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "小D"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-03",
+      "chapter": 8
+    },
+    {
+      "summary": "赵秀才托假洋鬼子买来银桃子，身份大增，阿Q悟出要结识革命党。",
+      "paragraphs": [
+        8,
+        9
+      ],
+      "importance": "core",
+      "characters": [
+        "假洋鬼子",
+        "赵秀才",
+        "阿Q",
+        "赵太爷"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-04",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q去钱府找假洋鬼子，见他向赵白眼等人吹嘘革命。",
+      "paragraphs": [
+        10,
+        13
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "假洋鬼子",
+        "赵白眼",
+        "闲人"
+      ],
+      "location": "钱府",
+      "plot_point_id": "P08-05",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q鼓起勇气开口，却被假洋鬼子赶出钱府。",
+      "paragraphs": [
+        14,
+        22
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "假洋鬼子",
+        "赵白眼",
+        "闲人"
+      ],
+      "location": "钱府",
+      "plot_point_id": "P08-06",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q绝望，深夜回土谷祠途中遇见小D，得知赵家遭抢。",
+      "paragraphs": [
+        23,
+        28
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小D"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-07",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q目睹赵家被抢，因未参与而痛恨假洋鬼子，决意告发。",
+      "paragraphs": [
+        29,
+        31
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-08",
+      "chapter": 8
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "阿Q",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的流浪雇农，渴望革命却处处碰壁。"
+    },
+    {
+      "name": "赵太爷",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的权势人物，因儿子得银桃子而更显赫。"
+    },
+    {
+      "name": "王胡",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的闲人，曾与阿Q打架。"
+    },
+    {
+      "name": "假洋鬼子",
+      "aliases": [
+        "洋先生"
+      ],
+      "appearance_quotes": [
+        "一身乌黑的大约是洋衣，身上也挂着一块银桃子，手里是阿Q曾经领教过的棍子，已经留到一尺多长的辫子都拆开了披在肩背上，蓬头散发的像一个刘海仙。"
+      ],
+      "notes": "钱太爷的大儿子，留过洋，自命革命党。"
+    },
+    {
+      "name": "小D",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的穷小子，曾被阿Q欺负。"
+    },
+    {
+      "name": "赵司晨",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄人，盘辫以示革命。"
+    },
+    {
+      "name": "赵白眼",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄人，在钱府听假洋鬼子讲话。"
+    },
+    {
+      "name": "赵秀才",
+      "aliases": [
+        "秀才"
+      ],
+      "appearance_quotes": [],
+      "notes": "赵太爷的儿子，通过假洋鬼子弄到银桃子。"
+    },
+    {
+      "name": "闲人",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "在钱府听假洋鬼子讲话的三个闲人。"
+    },
+    {
+      "name": "茂才公",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄最早盘辫的人之一。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "未庄",
+      "description_quotes": [
+        "这一夜没有月，未庄在黑暗里很寂静，寂静到像羲皇时候一般太平。"
+      ]
+    },
+    {
+      "name": "钱府",
+      "description_quotes": [
+        "钱府的大门正开着，阿Q便怯怯的躄进去。他一到里面，很吃了惊，只见假洋鬼子正站在院子的中央。"
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

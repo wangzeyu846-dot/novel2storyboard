@@ -1,0 +1,154 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E02",
+  "scenes": [
+    {
+      "scene_id": "E02-S01",
+      "location_id": "L01",
+      "time_of_day": "day",
+      "weather_lighting": "日头高照，土墙下晒着太阳",
+      "summary": "阿Q在未庄做短工，有人夸他“真能做”，他得意起来。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q光着膀子，瘦骨伶仃地站在土墙边，手里攥着一条汗巾。",
+          "emotion": null,
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L001"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C16",
+          "text": "阿Q真能做！",
+          "emotion": "称赞",
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "旁边几个人交换眼色，有人偷笑。阿Q却咧开嘴，把汗巾往肩上一搭。",
+          "emotion": null,
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L003"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "真能做！他说我真能做！",
+          "emotion": "欢喜",
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L004"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q挺了挺胸，又懒洋洋地靠回墙根，眯着眼晒太阳。",
+          "emotion": null,
+          "plot_point_id": "P02-02",
+          "line_id": "E02-L005"
+        }
+      ]
+    },
+    {
+      "scene_id": "E02-S02",
+      "location_id": "L08",
+      "time_of_day": "day",
+      "weather_lighting": "日光白晃晃，照得土路发亮",
+      "summary": "闲人故意拿阿Q的癞疮疤开玩笑，阿Q怒目而视，闲人不怕，反而动手打他。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q走在街上，几个闲人迎面过来，一见他便假装吃惊。",
+          "emotion": null,
+          "plot_point_id": "P02-05",
+          "line_id": "E02-L006"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "哙，亮起来了。",
+          "emotion": "戏弄",
+          "plot_point_id": "P02-05",
+          "line_id": "E02-L007"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q猛地站住，全疤通红，瞪圆了眼睛。",
+          "emotion": null,
+          "plot_point_id": "P02-05",
+          "line_id": "E02-L008"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C03",
+          "text": "原来有保险灯在这里！",
+          "emotion": "嘲笑",
+          "plot_point_id": "P02-05",
+          "line_id": "E02-L009"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "闲人们围上来，毫无惧色。阿Q嘴唇动了动，憋出一句。",
+          "emotion": null,
+          "plot_point_id": "P02-06",
+          "line_id": "E02-L010"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "你还不配……",
+          "emotion": "嘴硬",
+          "plot_point_id": "P02-06",
+          "line_id": "E02-L011"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "话没说完，王胡一把揪住阿Q的黄辫子，往墙上碰了四五个响头。",
+          "emotion": null,
+          "plot_point_id": "P02-06",
+          "line_id": "E02-L012"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "闲人们心满意足地走了。阿Q靠着墙站了一刻，揉揉额头。",
+          "emotion": null,
+          "plot_point_id": "P02-06",
+          "line_id": "E02-L013"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "我总算被儿子打了。",
+          "emotion": "自我安慰",
+          "plot_point_id": "P02-06",
+          "line_id": "E02-L014"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "现在的世界真不像样……",
+          "emotion": "感慨",
+          "plot_point_id": "P02-06",
+          "line_id": "E02-L015"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q拍拍身上的土，也心满意足地得胜走了。",
+          "emotion": null,
+          "plot_point_id": "P02-06",
+          "line_id": "E02-L016"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

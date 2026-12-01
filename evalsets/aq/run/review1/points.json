@@ -1,0 +1,1235 @@
+{
+  "format_version": "0.1",
+  "plot_points": [
+    {
+      "summary": "作者说明为阿Q作传的愿望及内心矛盾。",
+      "paragraphs": [
+        1,
+        1
+      ],
+      "importance": "supporting",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-01",
+      "chapter": 1
+    },
+    {
+      "summary": "作者讨论传记名目，最终选定“正传”。",
+      "paragraphs": [
+        2,
+        2
+      ],
+      "importance": "supporting",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-02",
+      "chapter": 1
+    },
+    {
+      "summary": "作者回忆阿Q因自称姓赵而被赵太爷打骂，从此不知其姓。",
+      "paragraphs": [
+        3,
+        9
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷",
+        "地保",
+        "旁听人"
+      ],
+      "location": "赵太爷家",
+      "plot_point_id": "P01-03",
+      "chapter": 1
+    },
+    {
+      "summary": "作者探讨阿Q名字的写法，最终决定用“阿Q”。",
+      "paragraphs": [
+        10,
+        10
+      ],
+      "importance": "supporting",
+      "characters": [
+        "茂才先生"
+      ],
+      "location": null,
+      "plot_point_id": "P01-04",
+      "chapter": 1
+    },
+    {
+      "summary": "作者讨论阿Q的籍贯，无法确定。",
+      "paragraphs": [
+        11,
+        11
+      ],
+      "importance": "supporting",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-05",
+      "chapter": 1
+    },
+    {
+      "summary": "作者自我安慰“阿”字正确，并希望后人考证。",
+      "paragraphs": [
+        12,
+        12
+      ],
+      "importance": "color",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-06",
+      "chapter": 1
+    },
+    {
+      "summary": "作者以“以上可以算是序”结束本章。",
+      "paragraphs": [
+        13,
+        13
+      ],
+      "importance": "color",
+      "characters": [],
+      "location": null,
+      "plot_point_id": "P01-07",
+      "chapter": 1
+    },
+    {
+      "summary": "阿Q吹嘘自己先前阔，未庄人并不关心他的行状。",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-01",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q无固定职业，做短工为生，因“真能做”的赞扬而高兴。",
+      "paragraphs": [
+        3,
+        3
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-02",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q自尊自负，看不起未庄人和城里人，认为他们可笑。",
+      "paragraphs": [
+        4,
+        4
+      ],
+      "importance": "color",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-03",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q因头上癞疮疤忌讳“癞”“光”“亮”等字，犯讳时怒目而视。",
+      "paragraphs": [
+        5,
+        5
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-04",
+      "chapter": 2
+    },
+    {
+      "summary": "闲人故意犯讳，阿Q怒目而视，闲人却不怕，继续嘲笑。",
+      "paragraphs": [
+        6,
+        9
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "闲人"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-05",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q被打后以“儿子打老子”自我安慰，心满意足。",
+      "paragraphs": [
+        10,
+        12
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "闲人"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-06",
+      "chapter": 2
+    },
+    {
+      "summary": "闲人逼阿Q自认“人打畜生”，阿Q改口“打虫豸”，被打后以“第一个自轻自贱”自慰。",
+      "paragraphs": [
+        13,
+        17
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "闲人"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-07",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q以精神胜利法克服怨敌后，去酒店喝酒或押牌宝，输钱后仍回土谷祠。",
+      "paragraphs": [
+        18,
+        22
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "酒店",
+      "plot_point_id": "P02-08",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q在赛会赌摊赢钱却遭抢劫，感到失败的苦痛。",
+      "paragraphs": [
+        23,
+        27
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-09",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q打自己耳光，当作打了别人，转败为胜，心满意足睡去。",
+      "paragraphs": [
+        28,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P02-10",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q因被赵太爷打而出了名，大家仿佛格外尊敬他。",
+      "paragraphs": [
+        1,
+        4
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P03-01",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q在墙根与王胡并坐捉虱子，因自己捉得少而心生不平。",
+      "paragraphs": [
+        5,
+        7
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "王胡"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-02",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q骂王胡，王胡回骂，阿Q先动手，反被王胡抓住碰头，跌出六尺远。",
+      "paragraphs": [
+        8,
+        16
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "王胡"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-03",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q感到生平第一件屈辱，并怀疑因皇帝停考赵家威风减弱。",
+      "paragraphs": [
+        17,
+        18
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-04",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q看到假洋鬼子走来，心里咒骂，并低声骂出“秃儿”。",
+      "paragraphs": [
+        19,
+        22
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "假洋鬼子"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-05",
+      "chapter": 3
+    },
+    {
+      "summary": "假洋鬼子用哭丧棒打阿Q，阿Q分辩说骂的是孩子，仍被打，感到第二件屈辱。",
+      "paragraphs": [
+        23,
+        26
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "假洋鬼子"
+      ],
+      "location": "未庄街头",
+      "plot_point_id": "P03-06",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q遇见小尼姑，为泄愤而调戏她，酒店里的人大笑，阿Q得意忘形。",
+      "paragraphs": [
+        27,
+        40
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小尼姑",
+        "酒店里的人"
+      ],
+      "location": "酒店",
+      "plot_point_id": "P03-07",
+      "chapter": 3
+    },
+    {
+      "summary": "阿Q因小尼姑之事感到异样，难以入睡，开始幻想女人。",
+      "paragraphs": [
+        1,
+        8
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P04-01",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q受传统思想影响，认为应有女人，但观念矛盾。",
+      "paragraphs": [
+        9,
+        14
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P04-02",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q在赵府舂米后与吴妈闲聊，突然跪下求欢。",
+      "paragraphs": [
+        15,
+        23
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈"
+      ],
+      "location": "赵府厨房",
+      "plot_point_id": "P04-03",
+      "chapter": 4
+    },
+    {
+      "summary": "吴妈惊叫逃走，秀才赶来用竹杠打阿Q。",
+      "paragraphs": [
+        24,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈",
+        "秀才"
+      ],
+      "location": "赵府厨房",
+      "plot_point_id": "P04-04",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q逃到舂米场，被打后反而安心，继续舂米。",
+      "paragraphs": [
+        30,
+        30
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "赵府舂米场",
+      "plot_point_id": "P04-05",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q被内院热闹吸引，发现吴妈哭闹，赵太爷持竹杠追打。",
+      "paragraphs": [
+        31,
+        36
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷",
+        "吴妈",
+        "少奶奶",
+        "邹七嫂",
+        "赵白眼",
+        "赵司晨",
+        "太太"
+      ],
+      "location": "赵府内院",
+      "plot_point_id": "P04-06",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q逃回土谷祠，地保前来教训并索要酒钱。",
+      "paragraphs": [
+        37,
+        39
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "地保"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P04-07",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q被迫接受五项条件，赔罪赔钱，生活陷入困顿。",
+      "paragraphs": [
+        40,
+        45
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P04-08",
+      "chapter": 4
+    },
+    {
+      "summary": "阿Q回到土谷祠，穿破夹袄睡到次日，感到世道古怪。",
+      "paragraphs": [
+        1,
+        1
+      ],
+      "importance": "color",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P05-01",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q发现未庄女人见他都躲，连邹七嫂也回避。",
+      "paragraphs": [
+        2,
+        2
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "邹七嫂"
+      ],
+      "location": "未庄街上",
+      "plot_point_id": "P05-02",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q发现酒店不赊账、老头子催他走、无人叫他做工。",
+      "paragraphs": [
+        3,
+        3
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P05-03",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q去老主顾家探问，被男人像乞丐一样赶出。",
+      "paragraphs": [
+        4,
+        5
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P05-04",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q得知是小D抢了饭碗，气愤地唱戏泄愤。",
+      "paragraphs": [
+        6,
+        7
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小D"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P05-05",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q在钱府照壁前与小D相遇，互相怒骂。",
+      "paragraphs": [
+        8,
+        10
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小D"
+      ],
+      "location": "钱府照壁前",
+      "plot_point_id": "P05-06",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q与小D扭打，势均力敌，持续约半点钟。",
+      "paragraphs": [
+        11,
+        14
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小D",
+        "看的人们"
+      ],
+      "location": "钱府照壁前",
+      "plot_point_id": "P05-07",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q和小D互相威胁后散去，看客无议论。",
+      "paragraphs": [
+        15,
+        17
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "小D",
+        "看的人们"
+      ],
+      "location": "钱府照壁前",
+      "plot_point_id": "P05-08",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q饥饿难耐，变卖衣物后决定出门求食。",
+      "paragraphs": [
+        18,
+        19
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P05-09",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q走到静修庵外，爬墙进入菜园。",
+      "paragraphs": [
+        20,
+        21
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P05-10",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q拔萝卜时被小尼姑发现，老尼姑出来指责。",
+      "paragraphs": [
+        22,
+        26
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小尼姑",
+        "老尼姑"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P05-11",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q逃跑，被黑狗追赶，丢萝卜脱身。",
+      "paragraphs": [
+        27,
+        27
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "老尼姑",
+        "黑狗"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P05-12",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q拾萝卜离开，吃完后决定进城。",
+      "paragraphs": [
+        28,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "静修庵外",
+      "plot_point_id": "P05-13",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q中秋后回到未庄，在酒店用现钱买酒，穿着新衣，众人对他刮目相看。",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "酒店里的人"
+      ],
+      "location": "酒店",
+      "plot_point_id": "P06-01",
+      "chapter": 6
+    },
+    {
+      "summary": "掌柜与阿Q对话，确认他上城去了。",
+      "paragraphs": [
+        3,
+        6
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "酒店里的人"
+      ],
+      "location": "酒店",
+      "plot_point_id": "P06-02",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q的中兴史传遍全未庄，人们探听出他在举人老爷家帮忙，但因不满而离开。",
+      "paragraphs": [
+        7,
+        8
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-03",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q讲述城里见闻，包括长凳称条凳、煎鱼用葱丝等，并贬低未庄人不会打麻将。",
+      "paragraphs": [
+        9,
+        9
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-04",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q讲述杀革命党的场景，并突然用手劈向王胡后颈，吓坏众人。",
+      "paragraphs": [
+        10,
+        12
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "王胡",
+        "赵司晨",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-05",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q带回的旧衣物在未庄女人中引起轰动，她们争相购买并追问他还有没有货。",
+      "paragraphs": [
+        13,
+        15
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "邹七嫂",
+        "赵白眼",
+        "赵司晨",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-06",
+      "chapter": 6
+    },
+    {
+      "summary": "赵太爷一家得知阿Q有便宜货，托邹七嫂去寻他，并特准点油灯等待。",
+      "paragraphs": [
+        16,
+        17
+      ],
+      "importance": "core",
+      "characters": [
+        "赵太爷",
+        "太太",
+        "秀才",
+        "少奶奶",
+        "邹七嫂"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P06-07",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q来赵府，赵太爷问旧物，阿Q说只剩门幕。",
+      "paragraphs": [
+        18,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷",
+        "太太",
+        "秀才",
+        "少奶奶",
+        "邹七嫂"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P06-08",
+      "chapter": 6
+    },
+    {
+      "summary": "赵太爷对阿Q失望，与秀才商议提防他，但决定不驱逐，并叮嘱邹七嫂保密。",
+      "paragraphs": [
+        30,
+        30
+      ],
+      "importance": "core",
+      "characters": [
+        "赵太爷",
+        "秀才",
+        "邹七嫂"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P06-09",
+      "chapter": 6
+    },
+    {
+      "summary": "地保上门索取门幕和孝敬钱，村人对阿Q转为敬而远之。",
+      "paragraphs": [
+        31,
+        31
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "地保",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-10",
+      "chapter": 6
+    },
+    {
+      "summary": "闲人们探出阿Q其实是个不敢再偷的小贼，他的地位从此一落千丈。",
+      "paragraphs": [
+        32,
+        32
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-11",
+      "chapter": 6
+    },
+    {
+      "summary": "举人老爷的乌篷船夜泊赵府河埠头，引起未庄人猜测与恐慌。",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "importance": "supporting",
+      "characters": [
+        "赵太爷",
+        "邹七嫂"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P07-01",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q见革命党使举人老爷害怕，心生快意，决定投降革命党。",
+      "paragraphs": [
+        4,
+        5
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P07-02",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q醉酒后高喊造反，未庄人惊惧，赵太爷等人改称“老Q”探口风。",
+      "paragraphs": [
+        6,
+        22
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷",
+        "秀才",
+        "赵白眼"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P07-03",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q回土谷祠，幻想革命后复仇、敛财和挑选女人。",
+      "paragraphs": [
+        23,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "管祠的老头子"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P07-04",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q到静修庵，得知赵秀才和假洋鬼子已来革过命，砸龙牌、抢宣德炉。",
+      "paragraphs": [
+        30,
+        41
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "老尼姑",
+        "赵秀才",
+        "假洋鬼子"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P07-05",
+      "chapter": 7
+    },
+    {
+      "summary": "阿Q懊悔自己睡着错过革命，又怪他们不招呼自己。",
+      "paragraphs": [
+        42,
+        43
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P07-06",
+      "chapter": 7
+    },
+    {
+      "summary": "未庄人听说革命党进城后变化不大，但有人剪辫子，阿Q不敢进城。",
+      "paragraphs": [
+        1,
+        1
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-01",
+      "chapter": 8
+    },
+    {
+      "summary": "未庄兴起盘辫风潮，阿Q也学样盘辫。",
+      "paragraphs": [
+        2,
+        5
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "赵司晨",
+        "赵白眼",
+        "茂才公"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-02",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q盘辫后仍觉失意，见小D也盘辫而愤怒，但只吐唾沫。",
+      "paragraphs": [
+        6,
+        7
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "小D"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-03",
+      "chapter": 8
+    },
+    {
+      "summary": "赵秀才托假洋鬼子买来银桃子，身份大增，阿Q悟出要结识革命党。",
+      "paragraphs": [
+        8,
+        9
+      ],
+      "importance": "core",
+      "characters": [
+        "假洋鬼子",
+        "赵秀才",
+        "阿Q",
+        "赵太爷"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-04",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q去钱府找假洋鬼子，见他向赵白眼等人吹嘘革命。",
+      "paragraphs": [
+        10,
+        13
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "假洋鬼子",
+        "赵白眼",
+        "闲人"
+      ],
+      "location": "钱府",
+      "plot_point_id": "P08-05",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q鼓起勇气开口，却被假洋鬼子赶出钱府。",
+      "paragraphs": [
+        14,
+        22
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "假洋鬼子",
+        "赵白眼",
+        "闲人"
+      ],
+      "location": "钱府",
+      "plot_point_id": "P08-06",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q绝望，深夜回土谷祠途中遇见小D，得知赵家遭抢。",
+      "paragraphs": [
+        23,
+        28
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小D"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-07",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q目睹赵家被抢，因未参与而痛恨假洋鬼子，决意告发。",
+      "paragraphs": [
+        29,
+        31
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P08-08",
+      "chapter": 8
+    },
+    {
+      "summary": "阿Q在半夜被一队兵、团丁、警察和侦探包围土谷祠抓走。",
+      "paragraphs": [
+        1,
+        1
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P09-01",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q被关进县城破衙门的小屋，与两个乡下人交谈，承认自己因想造反被抓。",
+      "paragraphs": [
+        2,
+        3
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "两个乡下人"
+      ],
+      "location": "破衙门",
+      "plot_point_id": "P09-02",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q被带上大堂，见到光头老头子和长衫人物，不由自主地跪下。",
+      "paragraphs": [
+        4,
+        7
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "光头老头子",
+        "长衫人物"
+      ],
+      "location": "大堂",
+      "plot_point_id": "P09-03",
+      "chapter": 9
+    },
+    {
+      "summary": "老头子审问阿Q，阿Q提到假洋鬼子不准他投革命党，并说抢劫的人没有叫他。",
+      "paragraphs": [
+        8,
+        19
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "光头老头子",
+        "长衫人物"
+      ],
+      "location": "大堂",
+      "plot_point_id": "P09-04",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q第二次受审，被要求画花押，他因不识字而画了一个不圆的圆圈。",
+      "paragraphs": [
+        20,
+        28
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "光头老头子",
+        "长衫人物"
+      ],
+      "location": "大堂",
+      "plot_point_id": "P09-05",
+      "chapter": 9
+    },
+    {
+      "summary": "举人老爷和把总为追赃还是示众争吵，把总坚持示众。",
+      "paragraphs": [
+        29,
+        29
+      ],
+      "importance": "supporting",
+      "characters": [
+        "举人老爷",
+        "把总"
+      ],
+      "location": "衙门",
+      "plot_point_id": "P09-06",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q第三次受审后被穿上白背心，反缚双手，押出衙门。",
+      "paragraphs": [
+        30,
+        33
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "光头老头子",
+        "长衫人物",
+        "短衫人物"
+      ],
+      "location": "大堂",
+      "plot_point_id": "P09-07",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q被抬上无篷车游街示众，意识到自己将被杀头。",
+      "paragraphs": [
+        34,
+        35
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "短衣人物",
+        "兵们",
+        "团丁",
+        "看客"
+      ],
+      "location": "街上",
+      "plot_point_id": "P09-08",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q在人群中看到吴妈，想唱戏却因手被捆而作罢，只喊出半句“过了二十年又是一个”。",
+      "paragraphs": [
+        36,
+        38
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈",
+        "看客"
+      ],
+      "location": "街上",
+      "plot_point_id": "P09-09",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q回想起饿狼的眼睛，感到围观者的眼睛更可怕，最终在恐惧中被枪毙。",
+      "paragraphs": [
+        39,
+        44
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈",
+        "看客"
+      ],
+      "location": "法场",
+      "plot_point_id": "P09-10",
+      "chapter": 9
+    },
+    {
+      "summary": "举人老爷和赵府因阿Q案遭受损失而号咷，未庄和城里的舆论反应不一。",
+      "paragraphs": [
+        45,
+        46
+      ],
+      "importance": "supporting",
+      "characters": [
+        "举人老爷",
+        "秀才",
+        "赵太爷",
+        "未庄人",
+        "城里人"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P09-11",
+      "chapter": 9
+    }
+  ]
+}

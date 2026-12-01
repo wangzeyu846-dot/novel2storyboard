@@ -1,0 +1,430 @@
+[
+  {
+    "identity": {
+      "dataset_name": "webnovel",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n1",
+      "rubric_version": 1,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_webnovel",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "6c23f2cbe609b730d826a5e04795813dedafb906d8b48bb851a6f5defebec177",
+    "private_source_size_bytes": 91012,
+    "variant": "frozen",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n1/ch01",
+        "status": "ok",
+        "scores": {
+          "accuracy": 4,
+          "completeness": 5
+        }
+      },
+      {
+        "sample_id": "n1/ch02",
+        "status": "ok",
+        "scores": {
+          "accuracy": 4,
+          "completeness": 4
+        }
+      },
+      {
+        "sample_id": "n1/ch03",
+        "status": "ok",
+        "scores": {
+          "accuracy": 5,
+          "completeness": 5
+        }
+      },
+      {
+        "sample_id": "n1/ch04",
+        "status": "ok",
+        "scores": {
+          "accuracy": 4,
+          "completeness": 5
+        }
+      },
+      {
+        "sample_id": "n1/ch05",
+        "status": "ok",
+        "scores": {
+          "accuracy": 5,
+          "completeness": 5
+        }
+      },
+      {
+        "sample_id": "n1/ch06",
+        "status": "ok",
+        "scores": {
+          "accuracy": 4,
+          "completeness": 4
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_webnovel-frozen-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "webnovel",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n2",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_webnovel",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "6c23f2cbe609b730d826a5e04795813dedafb906d8b48bb851a6f5defebec177",
+    "private_source_size_bytes": 91012,
+    "variant": "frozen",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n2/bible_draft",
+        "status": "ok",
+        "scores": {
+          "basis_honesty": 3
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_webnovel-frozen-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "webnovel",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n3",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_webnovel",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "6c23f2cbe609b730d826a5e04795813dedafb906d8b48bb851a6f5defebec177",
+    "private_source_size_bytes": 91012,
+    "variant": "frozen",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n3/plan_draft",
+        "status": "ok",
+        "scores": {
+          "hook_boundary": 5,
+          "hook_concrete": 5,
+          "selection": 5,
+          "synopsis_facts": 5
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_webnovel-frozen-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "webnovel",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n4",
+      "rubric_version": 1,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_webnovel",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "6c23f2cbe609b730d826a5e04795813dedafb906d8b48bb851a6f5defebec177",
+    "private_source_size_bytes": 91012,
+    "variant": "frozen",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n4/E01",
+        "status": "ok",
+        "scores": {
+          "faithful": 4,
+          "narration": 5,
+          "playable": 4
+        },
+        "program": {
+          "dialogue_chars_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n4/E02",
+        "status": "ok",
+        "scores": {
+          "faithful": 5,
+          "narration": 5,
+          "playable": 5
+        },
+        "program": {
+          "dialogue_chars_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n4/E03",
+        "status": "ok",
+        "scores": {
+          "faithful": 4,
+          "narration": 5,
+          "playable": 4
+        },
+        "program": {
+          "dialogue_chars_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n4/E04",
+        "status": "ok",
+        "scores": {
+          "faithful": 5,
+          "narration": 5,
+          "playable": 5
+        },
+        "program": {
+          "dialogue_chars_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n4/E05",
+        "status": "ok",
+        "scores": {
+          "faithful": 5,
+          "narration": 5,
+          "playable": 5
+        },
+        "program": {
+          "dialogue_chars_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n4/E06",
+        "status": "ok",
+        "scores": {
+          "faithful": 5,
+          "narration": 5,
+          "playable": 5
+        },
+        "program": {
+          "dialogue_chars_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n4/E07",
+        "status": "ok",
+        "scores": {
+          "faithful": 4,
+          "narration": 4,
+          "playable": 5
+        },
+        "program": {
+          "dialogue_chars_in_target": {
+            "numerator": 1,
+            "denominator": 1
+          }
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_webnovel-frozen-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "webnovel",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n5",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "nodes_webnovel",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "6c23f2cbe609b730d826a5e04795813dedafb906d8b48bb851a6f5defebec177",
+    "private_source_size_bytes": 91012,
+    "variant": "frozen",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n5/E01",
+        "status": "ok",
+        "scores": {
+          "drawable": 3,
+          "faithful": 4,
+          "one_beat": 3
+        },
+        "program": {
+          "duration_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "shots_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n5/E02",
+        "status": "degraded",
+        "scores": {
+          "drawable": 2,
+          "faithful": 2,
+          "one_beat": 2
+        },
+        "program": {
+          "duration_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "shots_in_target": {
+            "numerator": 1,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n5/E03",
+        "status": "ok",
+        "scores": {
+          "drawable": 4,
+          "faithful": 5,
+          "one_beat": 4
+        },
+        "program": {
+          "duration_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "shots_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n5/E04",
+        "status": "ok",
+        "scores": {
+          "drawable": 4,
+          "faithful": 4,
+          "one_beat": 4
+        },
+        "program": {
+          "duration_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "shots_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n5/E05",
+        "status": "ok",
+        "scores": {
+          "drawable": 4,
+          "faithful": 4,
+          "one_beat": 4
+        },
+        "program": {
+          "duration_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "shots_in_target": {
+            "numerator": 1,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n5/E06",
+        "status": "ok",
+        "scores": {
+          "drawable": 4,
+          "faithful": 5,
+          "one_beat": 4
+        },
+        "program": {
+          "duration_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "shots_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      },
+      {
+        "sample_id": "n5/E07",
+        "status": "ok",
+        "scores": {
+          "drawable": 5,
+          "faithful": 4,
+          "one_beat": 4
+        },
+        "program": {
+          "duration_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "shots_in_target": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        }
+      }
+    ],
+    "source_ids": [
+      "nodes_webnovel-frozen-judge"
+    ]
+  }
+]

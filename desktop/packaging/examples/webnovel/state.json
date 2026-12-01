@@ -1,0 +1,228 @@
+{
+  "n1/ch01": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "f123d4f3f459a58f44817c5f4ccc1fa1958bde764edd5abfb4a9937b1b4134a8",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "8c5d53dd02c54427ed626d8b57704800c351b6ddf4233492a0db1652be929fbb"
+  },
+  "n1/ch02": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "1dda795dc01163f946d7c90ecfe78b6b16923ac965c15429c193a317948d0c3c",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "dc0ad37d0e56f1ba61096e8b9c034c9e9f45240fbbc42566ca22df1ce63a9851"
+  },
+  "n1/ch03": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "1439e1b992830f71785f30bcf1bfb9e3292fcc0bd28efce59d175cfe1d33ab35",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "2d36c1e0257daf88a83b990e806aed59c6ec09ae40efc9f6f7d93486d908e1f1"
+  },
+  "n1/ch04": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "0680c5d4e209fcac84ecf36e37386b093f3b6b5540d5c4b0484340c76772b627",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "9faedb47008a0b57a2a1ea85ba5aaacadf400c423eb129ba4d6039b0588964a2"
+  },
+  "n1/ch05": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "52d490046693616c8f951a2d7a32bdd23308808fac72d5d0b5df54c7bf84ec77",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "492a79e766821a9589cbc46e50fef6546fba27dc619c51b7384177fb50d2065e"
+  },
+  "n1/ch06": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "258e9e28f35b0dd56cd00acfc92d444d5575049ac21a5719923a14ec6555cc03",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "2acca0db0e71849323b1312b31f06345396449d1eec37ececa0ee6bc474eff4b"
+  },
+  "n2/bible_draft": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "747e5a158bf182e8c4a802a74048b91d5fe8467112dda7691fa3b3e44fcc8077",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "04e0c5375af67e8d0ede237245fcdbfbd1512f566214c290a151c3186b0d36f0"
+  },
+  "n3/plan_draft": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "cec71d9fb29e6f658bbefd09244ec3407a0c1fdea42c9d47b06b9270f5595af6",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [
+      "历史诊断另有 5 条，具体内容未随示例提供。"
+    ],
+    "written_fingerprint": "1cf0bd83df716844f2e1e8fa81920c476bb9b58b3732f28386fec0e2ab4aa668"
+  },
+  "n4/E01": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "0c9cf83d6ee89b0e680983801662aabd2e630aa09f5f0d1965fbfb00fea29b0d",
+    "stale_reason": null,
+    "status": "done",
+    "warnings": [
+      "这一集的台词共约 287 字，偏离了目标范围 150～250 字",
+      "历史诊断另有 2 条，具体内容未随示例提供。"
+    ],
+    "written_fingerprint": "0e507a08c805c7bf39d1559effbda36f69c77683e7b5ac490a56c4f0d4613c8a"
+  },
+  "n4/E02": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "a2f7474b2ea972ed7141d61b3c6ebb9a1f6152fb5b81130ec4084e29b8120c70",
+    "stale_reason": null,
+    "status": "done",
+    "warnings": [
+      "这一集的台词共约 92 字，偏离了目标范围 150～250 字"
+    ],
+    "written_fingerprint": "5f99692bce0a7eec478f70fb6a5c51bf07d8e3087cfb76fbd509c1acb40dcbdc"
+  },
+  "n4/E03": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "0886eae74f8f9fd5e7a7572f72ca64a07b245afebfe1aeeb0e998ce137b347c2",
+    "stale_reason": null,
+    "status": "done",
+    "warnings": [
+      "这一集的台词共约 281 字，偏离了目标范围 150～250 字",
+      "历史诊断另有 7 条，具体内容未随示例提供。"
+    ],
+    "written_fingerprint": "9bb9d8f9074f24ba12a44dfb63967fe4fa8148942a81d94787d69a021914051c"
+  },
+  "n5/E01": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "2998d469cc99ea37e0a7602413ba4d24576aca756443a387d0faa4cfeb17327c",
+    "stale_reason": null,
+    "status": "awaiting_review",
+    "warnings": [
+      "这一集共 29 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 103.5 秒，偏离了目标范围 60～90 秒",
+      "有 8 个镜头的时长不够念完台词，程序已补到所需秒数",
+      "历史诊断另有 2 条，具体内容未随示例提供。"
+    ],
+    "written_fingerprint": "6975e58a2282c4645e9d1ed05cc6422374102655e2d015ecf9d0f1083c06a572"
+  },
+  "n5/E01.pristine": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "2998d469cc99ea37e0a7602413ba4d24576aca756443a387d0faa4cfeb17327c",
+    "stale_reason": null,
+    "status": "done",
+    "warnings": [
+      "这一集共 29 个镜头，偏离了目标范围 15～25 个",
+      "这一集总时长约 103.5 秒，偏离了目标范围 60～90 秒",
+      "有 8 个镜头的时长不够念完台词，程序已补到所需秒数",
+      "历史诊断另有 2 条，具体内容未随示例提供。"
+    ],
+    "written_fingerprint": "6975e58a2282c4645e9d1ed05cc6422374102655e2d015ecf9d0f1083c06a572"
+  },
+  "n5/E02": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "c40f710f1ad5b8d9afc266b30c88ef033b34a010a271358f349164fe832572a3",
+    "stale_reason": null,
+    "status": "awaiting_review",
+    "warnings": [
+      "这一集总时长约 57.5 秒，偏离了目标范围 60～90 秒",
+      "有 2 个镜头的时长不够念完台词，程序已补到所需秒数",
+      "历史诊断另有 1 条，具体内容未随示例提供。"
+    ],
+    "written_fingerprint": "3d9f3416d55d87c28cebd78dd5a2393dd39e73a3e0d02e4c6e6a054d4de2f650"
+  },
+  "n5/E02.pristine": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "c40f710f1ad5b8d9afc266b30c88ef033b34a010a271358f349164fe832572a3",
+    "stale_reason": null,
+    "status": "done",
+    "warnings": [
+      "这一集总时长约 57.5 秒，偏离了目标范围 60～90 秒",
+      "有 2 个镜头的时长不够念完台词，程序已补到所需秒数",
+      "历史诊断另有 1 条，具体内容未随示例提供。"
+    ],
+    "written_fingerprint": "3d9f3416d55d87c28cebd78dd5a2393dd39e73a3e0d02e4c6e6a054d4de2f650"
+  },
+  "n5/E03": {
+    "degraded": true,
+    "failure": null,
+    "input_fingerprint": "2d0fd97c64ea8aa26434188b9d9e2eee0cc5ce2586e34ee96cbf105e1bf38702",
+    "stale_reason": null,
+    "status": "awaiting_review",
+    "warnings": [],
+    "written_fingerprint": "b5d58fa6f535254e239e35a6a10bfe807490150ad39771da7f687817fb3f5aa8"
+  },
+  "n5/E03.pristine": {
+    "degraded": true,
+    "failure": null,
+    "input_fingerprint": "2d0fd97c64ea8aa26434188b9d9e2eee0cc5ce2586e34ee96cbf105e1bf38702",
+    "stale_reason": null,
+    "status": "done",
+    "warnings": [],
+    "written_fingerprint": "b5d58fa6f535254e239e35a6a10bfe807490150ad39771da7f687817fb3f5aa8"
+  },
+  "review1/bible": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "c579848090e372e27ef4f9289bf2a23798ed94483a4042e25d7c25ca1df97826",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "de6c55ce701cfa0240c8db5306c413ceb38fdf158e3d054515417aa127a315ad"
+  },
+  "review1/plan": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "c579848090e372e27ef4f9289bf2a23798ed94483a4042e25d7c25ca1df97826",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "1cf0bd83df716844f2e1e8fa81920c476bb9b58b3732f28386fec0e2ab4aa668"
+  },
+  "review1/points": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "c579848090e372e27ef4f9289bf2a23798ed94483a4042e25d7c25ca1df97826",
+    "stale_reason": null,
+    "status": "approved",
+    "warnings": [],
+    "written_fingerprint": "0906e58bb86c2a0b3e7f85eac286bce5a7f4e1dd64d8c2835d91c8c71eac514b"
+  },
+  "settings": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "",
+    "stale_reason": null,
+    "status": "done",
+    "warnings": [],
+    "written_fingerprint": "7ef1817a882a7067601f52e6306cadab1765b5b6f5fb8de4788437c8fa374150"
+  },
+  "source": {
+    "degraded": false,
+    "failure": null,
+    "input_fingerprint": "",
+    "stale_reason": null,
+    "status": "done",
+    "warnings": [],
+    "written_fingerprint": "86bb5b71c51b2428a2ffdfafcf661bc1dd30bba179dac3ab3450ef1c6811ac2e"
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "schema_version": "0.1",
+  "settings": {
+    "aspect_ratio": "9:16",
+    "max_shot_duration_sec": 8.0
+  },
+  "characters": [
+    {
+      "character_id": "C01",
+      "name": "阿Q",
+      "aliases": [
+        "老Q",
+        "Q哥"
+      ],
+      "role": "protagonist",
+      "appearance": "30岁左右男性，瘦伶仃的体型，赤膊时可见肋骨；头戴破毡帽，头皮上有癞疮疤，头发稀疏；黄瘦脸，颧骨略高；留着一根细黄辫子，常用手捏辫根。",
+      "default_outfit": "破旧短衫（或赤膊），腰间系一条蓝布腰带，下穿破裤，赤脚或穿草鞋；进城后穿新夹袄，腰间挂一个大搭连，沉甸甸地将裤带坠成弧线。",
+      "outfits": [],
+      "personality": "自尊自大又自卑，用精神胜利法自我安慰，欺软怕硬，麻木愚昧。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C02",
+      "name": "赵太爷",
+      "aliases": [],
+      "role": "supporting",
+      "appearance": "60岁左右男性，瘦高个，长脸，蓄稀疏花白山羊胡，戴黑缎瓜皮帽，穿长衫马褂，神态威严。",
+      "default_outfit": "深蓝色绸长衫，外罩黑缎马褂，脚穿黑布鞋，手持长烟杆。",
+      "outfits": [],
+      "personality": "专横跋扈，维护礼教，欺压穷人。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C03",
+      "name": "王胡",
+      "aliases": [
+        "王癞胡"
+      ],
+      "role": "supporting",
+      "appearance": "40岁左右男性，络腮胡子，头皮有癞疮疤，头发稀疏；体型粗壮，穿破旧短衫，赤脚。",
+      "default_outfit": "破旧灰色短衫，裤腿卷起，赤脚。",
+      "outfits": [],
+      "personality": "粗鲁蛮横，爱占小便宜。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C04",
+      "name": "假洋鬼子",
+      "aliases": [
+        "钱太爷的大儿子",
+        "里通外国的人",
+        "钱洋鬼子",
+        "洋先生"
+      ],
+      "role": "supporting",
+      "appearance": "30岁左右男性，中等身材，圆脸，短发（曾剪辫，后留至一尺多长披散肩背），穿洋装；腿直（穿西裤皮鞋）。",
+      "default_outfit": "一身乌黑洋衣（西装），脚穿皮鞋，挂银桃子，手持棍子。",
+      "outfits": [],
+      "personality": "自命不凡，投机革命，装腔作势。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C05",
+      "name": "小尼姑",
+      "aliases": [
+        "伊"
+      ],
+      "role": "supporting",
+      "appearance": "16-18岁女性，光头（尼姑），圆脸，皮肤白皙，穿灰色僧袍。",
+      "default_outfit": "灰色僧袍，白色布袜，黑色布鞋。",
+      "outfits": [],
+      "personality": "胆小怕事，逆来顺受。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C06",
+      "name": "吴妈",
+      "aliases": [
+        "小孤孀"
+      ],
+      "role": "supporting",
+      "appearance": "25岁左右女性，瓜子脸，头发梳成低髻，穿素色衣裤，系围裙。",
+      "default_outfit": "灰蓝色斜襟上衣，黑色长裤，系白色围裙，布鞋。",
+      "outfits": [],
+      "personality": "勤劳本分，守寡后谨小慎微。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C07",
+      "name": "秀才",
+      "aliases": [
+        "赵秀才",
+        "秀才大爷",
+        "茂才先生",
+        "茂才公"
+      ],
+      "role": "supporting",
+      "appearance": "30岁左右男性，瘦长脸，蓄短须，戴眼镜，穿长衫。",
+      "default_outfit": "藏青色长衫，黑布马褂，戴瓜皮帽，脚穿黑布鞋。",
+      "outfits": [],
+      "personality": "迂腐，投机，胆小。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C08",
+      "name": "邹七嫂",
+      "aliases": [],
+      "role": "supporting",
+      "appearance": "50岁左右女性，圆脸，头发花白梳髻，穿深色衣裤。",
+      "default_outfit": "深灰色斜襟上衣，黑色长裤，布鞋。",
+      "outfits": [],
+      "personality": "爱传闲话，热心但世故。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C09",
+      "name": "小D",
+      "aliases": [],
+      "role": "supporting",
+      "appearance": "20岁左右男性，又瘦又乏，穿破旧短衫，赤脚。",
+      "default_outfit": "破旧短衫，裤腿卷起，赤脚。",
+      "outfits": [],
+      "personality": "穷困潦倒，倔强。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C10",
+      "name": "赵司晨",
+      "aliases": [],
+      "role": "supporting",
+      "appearance": "40岁左右男性，瘦长脸，穿长衫，戴瓜皮帽。",
+      "default_outfit": "灰色长衫，黑布马褂，布鞋。",
+      "outfits": [],
+      "personality": "胆小怕事，随大流。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C11",
+      "name": "赵白眼",
+      "aliases": [],
+      "role": "supporting",
+      "appearance": "40岁左右男性，瘦脸，眼睛大而白，穿长衫。",
+      "default_outfit": "灰色长衫，黑布马褂，布鞋。",
+      "outfits": [],
+      "personality": "势利，胆小。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C12",
+      "name": "老尼姑",
+      "aliases": [],
+      "role": "supporting",
+      "appearance": "60岁左右女性，光头（尼姑），眼眶红，穿灰色僧袍。",
+      "default_outfit": "灰色僧袍，白布袜，黑布鞋。",
+      "outfits": [],
+      "personality": "固执，护庵。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C13",
+      "name": "地保",
+      "aliases": [],
+      "role": "minor",
+      "appearance": "40岁左右男性，中等身材，穿黑色差役服，戴红缨帽。",
+      "default_outfit": "黑色差役服，红缨帽，布鞋。",
+      "outfits": [],
+      "personality": "贪财，欺软怕硬。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C14",
+      "name": "少奶奶",
+      "aliases": [
+        "秀才娘子"
+      ],
+      "role": "minor",
+      "appearance": "25岁左右女性，圆脸，头发梳髻，穿绸缎衣裤，戴银簪。",
+      "default_outfit": "红色绸缎上衣，绿色长裤，绣花鞋。",
+      "outfits": [],
+      "personality": "娇气，好奇。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C15",
+      "name": "太太",
+      "aliases": [
+        "赵太太"
+      ],
+      "role": "minor",
+      "appearance": "50岁左右女性，圆脸，头发梳髻，穿深色绸缎衣裤。",
+      "default_outfit": "深紫色绸缎上衣，黑色长裤，绣花鞋。",
+      "outfits": [],
+      "personality": "善妒，泼辣。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C16",
+      "name": "光头老头子",
+      "aliases": [
+        "老头子"
+      ],
+      "role": "minor",
+      "appearance": "60岁左右男性，满面剃得精光，圆脸，穿官服。",
+      "default_outfit": "深色官服，黑色靴子。",
+      "outfits": [],
+      "personality": "严厉，武断。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C17",
+      "name": "举人老爷",
+      "aliases": [],
+      "role": "minor",
+      "appearance": "50岁左右男性，瘦长脸，蓄须，穿绸缎长衫。",
+      "default_outfit": "深蓝色绸缎长衫，黑马褂，布鞋。",
+      "outfits": [],
+      "personality": "贪婪，吝啬。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C18",
+      "name": "把总",
+      "aliases": [],
+      "role": "minor",
+      "appearance": "40岁左右男性，粗壮，圆脸，穿武官服。",
+      "default_outfit": "武官服，佩刀，靴子。",
+      "outfits": [],
+      "personality": "强硬，好面子。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C19",
+      "name": "管祠的老头子",
+      "aliases": [],
+      "role": "minor",
+      "appearance": "70岁左右男性，白发，驼背，穿旧长衫。",
+      "default_outfit": "灰色旧长衫，布鞋。",
+      "outfits": [],
+      "personality": "老实，沉默。",
+      "reference_images": []
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "L01",
+      "name": "未庄",
+      "description": "江南水乡村庄，村中有土谷祠、酒店、赵府、钱府等建筑，村外是水田，粉墙黛瓦，石板路。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L02",
+      "name": "土谷祠",
+      "description": "未庄的祠庙，阿Q的住处，有正殿和偏房，殿内供着土谷神像，角落堆着稻草。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L03",
+      "name": "酒店",
+      "description": "未庄的酒店，曲尺形柜台，几张方桌长凳，柜台上有酒坛和碗。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L04",
+      "name": "赵府",
+      "description": "未庄乡绅赵太爷的宅第，有大门、内院、厨房、舂米场等，青砖灰瓦，门楣高大。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L05",
+      "name": "静修庵",
+      "description": "尼姑庵，周围是水田，粉墙突出在新绿里，后面低土墙里是菜园，园内有竹丛、笋、油菜、芥菜、小白菜等。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L06",
+      "name": "钱府",
+      "description": "未庄钱太爷的宅第，有大门、院子、照壁（粉墙），院内可站人。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L07",
+      "name": "破衙门",
+      "description": "城里的旧衙门，有栅栏门、大堂、小屋等，建筑破旧。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L08",
+      "name": "街上",
+      "description": "城里街道，有石板路和两旁店铺。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L09",
+      "name": "法场",
+      "description": "城外空旷场地，有荒草和土坡。",
+      "reference_images": []
+    }
+  ]
+}

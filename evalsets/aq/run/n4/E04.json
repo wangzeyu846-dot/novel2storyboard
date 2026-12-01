@@ -1,0 +1,186 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E04",
+  "scenes": [
+    {
+      "scene_id": "E04-S01",
+      "location_id": "L02",
+      "time_of_day": "night",
+      "weather_lighting": "昏暗的油灯下，土谷祠内一片寂静",
+      "summary": "阿Q在土谷祠里打了自己两个嘴巴，想象成打了别人，转败为胜，心满意足地躺下睡着。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q躺在土谷祠的草铺上，翻来覆去，脸上还火辣辣地疼。",
+          "emotion": null,
+          "plot_point_id": "P02-10",
+          "line_id": "E04-L001"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "这口气不能就这么咽下去。",
+          "emotion": "不甘",
+          "plot_point_id": "P02-10",
+          "line_id": "E04-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他猛地坐起来，举起右手，用力在自己的脸上连打了两个嘴巴。",
+          "emotion": null,
+          "plot_point_id": "P02-10",
+          "line_id": "E04-L003"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "啪啪两声脆响，脸上热刺刺地疼。",
+          "emotion": null,
+          "plot_point_id": "P02-10",
+          "line_id": "E04-L004"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "打的是自己，被打的是别一个自己。",
+          "emotion": "自我安慰",
+          "plot_point_id": "P02-10",
+          "line_id": "E04-L005"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "不对，是我打了别个！",
+          "emotion": "得意",
+          "plot_point_id": "P02-10",
+          "line_id": "E04-L006"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q摸了摸发烫的脸，心平气和起来，嘴角露出笑意。",
+          "emotion": null,
+          "plot_point_id": "P02-10",
+          "line_id": "E04-L007"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他心满意足地躺下，不久便发出鼾声。",
+          "emotion": null,
+          "plot_point_id": "P02-10",
+          "line_id": "E04-L008"
+        }
+      ]
+    },
+    {
+      "scene_id": "E04-S02",
+      "location_id": "L08",
+      "time_of_day": "day",
+      "weather_lighting": "晴朗的白天，未庄街上人来人往",
+      "summary": "阿Q因被赵太爷打而出了名，大家仿佛格外尊敬他，阿Q自己也得意起来。",
+      "lines": [
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "然而阿Q虽然常优胜，却直待蒙赵太爷打他嘴巴之后，这才出了名。",
+          "emotion": null,
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L009"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q走在未庄街上，挺着胸，脚步比往日轻快。",
+          "emotion": null,
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L010"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "现在的世界太不成话，儿子打老子……",
+          "emotion": "愤愤",
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L011"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "赵太爷如今是我的儿子了！",
+          "emotion": "得意",
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L012"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "他越想越得意，哼着小孤孀上坟的调子，朝酒店走去。",
+          "emotion": null,
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L013"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "路旁的闲人见了阿Q，纷纷点头，让到一边。",
+          "emotion": null,
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L014"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C10",
+          "text": "Q哥，您早啊。",
+          "emotion": "恭敬",
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L015"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C11",
+          "text": "阿Q，您先请。",
+          "emotion": "讨好",
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L016"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q微微点头，越发觉得自己高人一等。",
+          "emotion": null,
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L017"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "未庄通例，必须与一位名人如赵太爷者相关，这才载上他们的口碑。",
+          "emotion": null,
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L018"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "一上口碑，则打的既有名，被打的也就托庇有了名。",
+          "emotion": null,
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L019"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q此后倒得意了许多年。",
+          "emotion": null,
+          "plot_point_id": "P03-01",
+          "line_id": "E04-L020"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

@@ -1,0 +1,156 @@
+{
+  "format_version": "0.1",
+  "chapter": 4,
+  "summary": "沈砚在工地阻止工人封闭连廊，与施工方经理方建明发生冲突。业主项目总监苏晴到场，沈砚出示被改图纸的证据，苏晴决定暂停封板，给沈砚24小时实测。最后苏晴透露设计院发函落款是院长韩振东。",
+  "plot_points": [
+    {
+      "summary": "沈砚赶到工地，阻止工人封闭连廊，被方建明拽下。",
+      "paragraphs": [
+        1,
+        6
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "方建明"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-01",
+      "chapter": 4
+    },
+    {
+      "summary": "方建明以指令为由拒绝停手，沈砚以开业安全施压，方建明犹豫。",
+      "paragraphs": [
+        7,
+        11
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "方建明"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-02",
+      "chapter": 4
+    },
+    {
+      "summary": "苏晴到场，指出设计院已发函归责沈砚，沈砚反驳。",
+      "paragraphs": [
+        12,
+        19
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "方建明",
+        "苏晴"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-03",
+      "chapter": 4
+    },
+    {
+      "summary": "沈砚出示证据，指认邓卫国改图导致梁不够用。",
+      "paragraphs": [
+        20,
+        22
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "苏晴"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-04",
+      "chapter": 4
+    },
+    {
+      "summary": "苏晴质疑证据，沈砚请求一天实测，苏晴暂停封板并给予24小时。",
+      "paragraphs": [
+        23,
+        36
+      ],
+      "importance": "core",
+      "characters": [
+        "沈砚",
+        "苏晴",
+        "方建明"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-05",
+      "chapter": 4
+    },
+    {
+      "summary": "苏晴告知发函落款是院长韩振东，令沈砚意外。",
+      "paragraphs": [
+        37,
+        40
+      ],
+      "importance": "supporting",
+      "characters": [
+        "沈砚",
+        "苏晴"
+      ],
+      "location": "云锦广场工地",
+      "plot_point_id": "P04-06",
+      "chapter": 4
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "沈砚",
+      "aliases": [
+        "沈工"
+      ],
+      "appearance_quotes": [],
+      "notes": "华衡设计院设计师，因连廊问题被停职，坚持揭露真相。"
+    },
+    {
+      "name": "方建明",
+      "aliases": [
+        "方经理"
+      ],
+      "appearance_quotes": [
+        "戴红色安全帽的中年男人"
+      ],
+      "notes": "施工方项目经理，执行封板指令，畏于压力。"
+    },
+    {
+      "name": "苏晴",
+      "aliases": [
+        "苏总监",
+        "苏总"
+      ],
+      "appearance_quotes": [
+        "来人三十出头，短发齐耳，一件黑色长风衣，脚上是一双沾了泥的平底靴，头上那顶白色安全帽戴得端端正正。"
+      ],
+      "notes": "云锦广场业主方项目总监，严谨难缠，但愿意给沈砚机会。"
+    },
+    {
+      "name": "邓卫国",
+      "aliases": [
+        "邓所",
+        "邓所长"
+      ],
+      "appearance_quotes": [],
+      "notes": "设计所所长，涉嫌私自改图，是连廊问题的关键人物。"
+    },
+    {
+      "name": "韩振东",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "设计院院长，发函落款人，与停职事件有关。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "云锦广场工地",
+      "description_quotes": [
+        "早上六点，云锦广场工地。",
+        "连廊下面已经搭起了脚手架，几个工人正往上吊铝板。"
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

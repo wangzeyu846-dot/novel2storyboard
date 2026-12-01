@@ -1,0 +1,344 @@
+{
+  "format_version": "0.1",
+  "chapter": 9,
+  "summary": "阿Q因被误认为抢劫赵家的同党而被捕，在衙门里接受审讯，最终被判处死刑。他稀里糊涂地画了押，随后被游街示众，在人群中看到了吴妈，最终被枪毙。未庄人认为他罪有应得，而城里人则嫌他死前没有唱戏，不够好看。",
+  "plot_points": [
+    {
+      "summary": "阿Q在半夜被一队兵、团丁、警察和侦探包围土谷祠抓走。",
+      "paragraphs": [
+        1,
+        1
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P09-01",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q被关进县城破衙门的小屋，与两个乡下人交谈，承认自己因想造反被抓。",
+      "paragraphs": [
+        2,
+        3
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "两个乡下人"
+      ],
+      "location": "破衙门",
+      "plot_point_id": "P09-02",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q被带上大堂，见到光头老头子和长衫人物，不由自主地跪下。",
+      "paragraphs": [
+        4,
+        7
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "光头老头子",
+        "长衫人物"
+      ],
+      "location": "大堂",
+      "plot_point_id": "P09-03",
+      "chapter": 9
+    },
+    {
+      "summary": "老头子审问阿Q，阿Q提到假洋鬼子不准他投革命党，并说抢劫的人没有叫他。",
+      "paragraphs": [
+        8,
+        19
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "光头老头子",
+        "长衫人物"
+      ],
+      "location": "大堂",
+      "plot_point_id": "P09-04",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q第二次受审，被要求画花押，他因不识字而画了一个不圆的圆圈。",
+      "paragraphs": [
+        20,
+        28
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "光头老头子",
+        "长衫人物"
+      ],
+      "location": "大堂",
+      "plot_point_id": "P09-05",
+      "chapter": 9
+    },
+    {
+      "summary": "举人老爷和把总为追赃还是示众争吵，把总坚持示众。",
+      "paragraphs": [
+        29,
+        29
+      ],
+      "importance": "supporting",
+      "characters": [
+        "举人老爷",
+        "把总"
+      ],
+      "location": "衙门",
+      "plot_point_id": "P09-06",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q第三次受审后被穿上白背心，反缚双手，押出衙门。",
+      "paragraphs": [
+        30,
+        33
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "光头老头子",
+        "长衫人物",
+        "短衫人物"
+      ],
+      "location": "大堂",
+      "plot_point_id": "P09-07",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q被抬上无篷车游街示众，意识到自己将被杀头。",
+      "paragraphs": [
+        34,
+        35
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "短衣人物",
+        "兵们",
+        "团丁",
+        "看客"
+      ],
+      "location": "街上",
+      "plot_point_id": "P09-08",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q在人群中看到吴妈，想唱戏却因手被捆而作罢，只喊出半句“过了二十年又是一个”。",
+      "paragraphs": [
+        36,
+        38
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈",
+        "看客"
+      ],
+      "location": "街上",
+      "plot_point_id": "P09-09",
+      "chapter": 9
+    },
+    {
+      "summary": "阿Q回想起饿狼的眼睛，感到围观者的眼睛更可怕，最终在恐惧中被枪毙。",
+      "paragraphs": [
+        39,
+        44
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "吴妈",
+        "看客"
+      ],
+      "location": "法场",
+      "plot_point_id": "P09-10",
+      "chapter": 9
+    },
+    {
+      "summary": "举人老爷和赵府因阿Q案遭受损失而号咷，未庄和城里的舆论反应不一。",
+      "paragraphs": [
+        45,
+        46
+      ],
+      "importance": "supporting",
+      "characters": [
+        "举人老爷",
+        "秀才",
+        "赵太爷",
+        "未庄人",
+        "城里人"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P09-11",
+      "chapter": 9
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "阿Q",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "被抓、受审、画押、游街、枪毙的主角。"
+    },
+    {
+      "name": "两个乡下人",
+      "aliases": [
+        "乡下人"
+      ],
+      "appearance_quotes": [],
+      "notes": "与阿Q同牢房的囚犯。"
+    },
+    {
+      "name": "光头老头子",
+      "aliases": [
+        "老头子"
+      ],
+      "appearance_quotes": [
+        "满面剃得精光的老头子"
+      ],
+      "notes": "审讯阿Q的官员。"
+    },
+    {
+      "name": "长衫人物",
+      "aliases": [
+        "长衫人物"
+      ],
+      "appearance_quotes": [
+        "也有满头剃得精光像这老头子的，也有将一尺来长的头发披在背后像那假洋鬼子的，都是一脸横肉，怒目而视的看他"
+      ],
+      "notes": "衙门里的官吏或差役。"
+    },
+    {
+      "name": "短衫人物",
+      "aliases": [
+        "短衣人物"
+      ],
+      "appearance_quotes": [],
+      "notes": "给阿Q穿白背心、押送他的人。"
+    },
+    {
+      "name": "举人老爷",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "主张追赃，与把总争吵。"
+    },
+    {
+      "name": "把总",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "主张示众，态度强硬。"
+    },
+    {
+      "name": "吴妈",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "在城里做工，出现在阿Q游街时。"
+    },
+    {
+      "name": "兵们",
+      "aliases": [
+        "兵",
+        "兵们"
+      ],
+      "appearance_quotes": [],
+      "notes": "押送阿Q的士兵。"
+    },
+    {
+      "name": "团丁",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "押送阿Q的团丁。"
+    },
+    {
+      "name": "看客",
+      "aliases": [
+        "看的人们",
+        "人丛里"
+      ],
+      "appearance_quotes": [],
+      "notes": "围观阿Q游街的群众。"
+    },
+    {
+      "name": "秀才",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵府的秀才，因报官被剪辫子。"
+    },
+    {
+      "name": "赵太爷",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "赵府主人，因破费赏钱而号咷。"
+    },
+    {
+      "name": "未庄人",
+      "aliases": [
+        "未庄的舆论"
+      ],
+      "appearance_quotes": [],
+      "notes": "认为阿Q坏，被枪毙是证据。"
+    },
+    {
+      "name": "城里人",
+      "aliases": [
+        "城里的舆论"
+      ],
+      "appearance_quotes": [],
+      "notes": "嫌枪毙不如杀头好看，阿Q没唱戏。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "土谷祠",
+      "description_quotes": [
+        "一队兵，一队团丁，一队警察，五个侦探，悄悄地到了未庄，乘昏暗围住土谷祠，正对门架好机关枪。"
+      ]
+    },
+    {
+      "name": "破衙门",
+      "description_quotes": [
+        "到进城，已经是正午，阿Q见自己被搀进一所破衙门，转了五六个弯，便推在一间小屋里。"
+      ]
+    },
+    {
+      "name": "大堂",
+      "description_quotes": [
+        "他下半天便又被抓出栅栏门去了，到得大堂，上面坐着一个满面剃得精光的老头子。"
+      ]
+    },
+    {
+      "name": "衙门",
+      "description_quotes": [
+        "然而这一夜，举人老爷反而不能睡：他和把总呕了气了。"
+      ]
+    },
+    {
+      "name": "街上",
+      "description_quotes": [
+        "阿Q被抬上了一辆没有篷的车，几个短衣人物也和他同坐在一处。这车立刻走动了，前面是一班背着洋炮的兵们和团丁，两旁是许多张着嘴的看客。"
+      ]
+    },
+    {
+      "name": "法场",
+      "description_quotes": [
+        "他省悟了，这是绕到法场去的路，这一定是『嚓』的去杀头。"
+      ]
+    },
+    {
+      "name": "未庄",
+      "description_quotes": [
+        "至于舆论，在未庄是无异议，自然都说阿Q坏，被枪毙便是他的坏的证据。"
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

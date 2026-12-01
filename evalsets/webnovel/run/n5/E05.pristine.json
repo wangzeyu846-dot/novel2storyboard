@@ -1,0 +1,959 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E05",
+    "title": "关键证据",
+    "source_chapters": [
+      5
+    ],
+    "synopsis": "沈砚和唐小满在连廊检测，发现下挠又增六毫米，并发现焊缝贯穿裂纹和钢板厚度不足。方建明透露钢材是邓卫国介绍的供应商，愿意提供证据。苏晴约沈砚明早对质，并转告韩振东的警告。",
+    "scenes": [
+      {
+        "scene_id": "E05-S01",
+        "order": 1,
+        "location_id": "L07",
+        "time_of_day": "day",
+        "weather_lighting": "晴天，风很大，连廊高处阳光刺眼",
+        "summary": "沈砚和唐小满在连廊上检测，发现跨中下挠比上周又多了六毫米，沈砚意识到危险迫近。",
+        "shots": [
+          {
+            "shot_id": "E05-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "setup",
+            "summary": "沈砚在钢梁上架百分表，唐小满在下方守仪器",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "专注",
+                "pose_position": "画面上方钢梁上伏身，占上三分之一"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "冻得皱眉",
+                "pose_position": "画面下方地面，仰头扶仪器"
+              }
+            ],
+            "keyframe": "二十米高的钢梁横在画面上方，沈砚伏在梁上伸手架表，下方唐小满缩着脖子守着全站仪，风把衣角吹起",
+            "camera_movement": "static",
+            "action": "沈砚伏身架表 → 唐小满在下方扶仪器吸鼻子",
+            "dialogues": [],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "conflict",
+            "summary": "唐小满喊出跨中读数又增六毫米",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "焦急",
+                "pose_position": "画面中央偏下，仰头"
+              }
+            ],
+            "keyframe": "唐小满仰脸朝上喊，鼻尖发红，手里攥着记录板，背景是刺眼的天空",
+            "camera_movement": "push_in",
+            "action": "唐小满抬头喊话 → 表情由紧张转为焦急",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "砚哥，跨中读数出来了！比上周又多了六毫米！",
+                "emotion": "焦急"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚眉头紧锁，心中算出危险迫近",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉重凝重",
+                "pose_position": "画面右侧近景，脸朝左"
+              }
+            ],
+            "keyframe": "沈砚半张脸被阳光照亮，眉头紧锁，目光落在远处，风把头发吹乱",
+            "camera_movement": "static",
+            "action": "沈砚眉头收紧 → 眼神沉下去",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "六毫米……照这个速度，根本等不到开业。",
+                "emotion": "沉重"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                1,
+                7
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚吩咐记录，唐小满认真应下",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "冷静",
+                "pose_position": "画面上方钢梁，侧身朝下"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "认真",
+                "pose_position": "画面下方，举记录板仰头"
+              }
+            ],
+            "keyframe": "沈砚在钢梁上低头朝下说话，下方唐小满举着记录板点头",
+            "camera_movement": "static",
+            "action": "沈砚低头吩咐 → 唐小满举板应声",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "记下来，时间、温度都记上。",
+                "emotion": "冷静"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "记着呢！",
+                "emotion": "认真"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E05-S02",
+        "order": 2,
+        "location_id": "L07",
+        "time_of_day": "day",
+        "weather_lighting": "下午光线偏斜，连廊上风依旧很大",
+        "summary": "探伤结果出来，两条焊缝有贯穿性裂纹，钢板厚度普遍薄了近两毫米。沈砚推断图纸被改、钢材被换。",
+        "shots": [
+          {
+            "shot_id": "E05-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                8,
+                15
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚看探伤报告，报出两条贯穿裂纹",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "低沉阴沉",
+                "pose_position": "画面中央，手持报告"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "关切",
+                "pose_position": "画面前景肩背，朝向沈砚"
+              }
+            ],
+            "keyframe": "越过唐小满肩头，沈砚手持探伤报告，脸色阴沉，报告纸被风掀起一角",
+            "camera_movement": "push_in",
+            "action": "沈砚低头看报告 → 抬头沉声开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "三条焊缝，两条有贯穿性裂纹。",
+                "emotion": "低沉"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                8,
+                15
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚用测厚仪连测十二点，察觉厚度不对",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "疑惑",
+                "pose_position": "画面中央偏右，侧身贴仪器"
+              }
+            ],
+            "keyframe": "沈砚手持测厚仪贴在主梁腹板上，仪器屏幕亮着数字，他侧头看读数",
+            "camera_movement": "pan",
+            "action": "测厚仪沿腹板移动 → 沈砚停手皱眉",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "不对。就算改小了一号，也不该是这个厚度。",
+                "emotion": "疑惑"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                8,
+                15
+              ]
+            },
+            "beat": "twist",
+            "summary": "沈砚点破图纸被改、钢材被换两次",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉重冷峻",
+                "pose_position": "画面中央正脸"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "不解",
+                "pose_position": "画面边缘虚化侧脸"
+              }
+            ],
+            "keyframe": "沈砚正脸特写，眼神锐利，嘴唇微启，背景虚化的钢梁",
+            "camera_movement": "static",
+            "action": "沈砚抬眼直视 → 一字一句说完",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "什么意思？",
+                "emotion": "不解"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "意思是，图纸被改了一次，钢材又被换了一次。",
+                "emotion": "沉重"
+              }
+            ],
+            "duration_sec": 5.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                8,
+                15
+              ]
+            },
+            "beat": "emotion",
+            "summary": "唐小满震惊，沈砚望向远处想起封板电话",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "震惊",
+                "pose_position": "画面左侧，身体前倾"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "凝重出神",
+                "pose_position": "画面右侧，侧身远望"
+              }
+            ],
+            "keyframe": "唐小满瞪大眼睛，沈砚已转身望向远处天际，风衣被风吹起",
+            "camera_movement": "pull_out",
+            "action": "唐小满惊问 → 沈砚转身远望不答",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "两次偷工减料？",
+                "emotion": "震惊"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E05-S03",
+        "order": 3,
+        "location_id": "L08",
+        "time_of_day": "night",
+        "weather_lighting": "夜色笼罩工地，脚手架下只有零星灯光",
+        "summary": "方建明主动找沈砚，坦白钢材是邓卫国介绍的供应商，并愿意交出送货单等证据。",
+        "shots": [
+          {
+            "shot_id": "E05-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                16,
+                23
+              ]
+            },
+            "beat": "setup",
+            "summary": "方建明在脚手架下蹲到沈砚旁边掏烟",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "犹豫不安",
+                "pose_position": "画面中央偏下蹲姿"
+              }
+            ],
+            "keyframe": "夜色脚手架下，零星灯光照着蹲在地上的方建明，他摘下安全帽搁在脚边，手里捏着一根烟",
+            "camera_movement": "static",
+            "action": "方建明踱步 → 蹲下掏烟不点",
+            "dialogues": [],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                16,
+                23
+              ]
+            },
+            "beat": "conflict",
+            "summary": "方建明说出钢材是邓卫国介绍的，沈砚转头盯他",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "犹豫",
+                "pose_position": "画面中央，低头捏烟"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "锐利",
+                "pose_position": "画面前景肩背，侧脸"
+              }
+            ],
+            "keyframe": "越过沈砚肩头，方建明低头捏着烟说话，沈砚侧脸转过来盯他",
+            "camera_movement": "push_in",
+            "action": "方建明低声开口 → 沈砚转头直视",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "沈工，那批钢，是邓所介绍的供应商。",
+                "emotion": "犹豫"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                16,
+                23
+              ]
+            },
+            "beat": "emotion",
+            "summary": "方建明懊悔诉说当时觉得价格不对劲",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "懊悔苦笑",
+                "pose_position": "画面中央近景"
+              }
+            ],
+            "keyframe": "方建明苦笑的脸被侧光打亮，烟夹在指间，眼神躲闪",
+            "camera_movement": "static",
+            "action": "方建明苦笑 → 低下头",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "我当时就觉得价格低得不对劲。可邓所说，是自己人，质保书齐全，让我放心。",
+                "emotion": "懊悔"
+              }
+            ],
+            "duration_sec": 8.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                16,
+                23
+              ]
+            },
+            "beat": "emotion",
+            "summary": "方建明苦笑自嘲不敢拒绝",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "苦笑自嘲",
+                "pose_position": "画面中央特写"
+              }
+            ],
+            "keyframe": "方建明嘴角扯出苦笑，眼里发涩，手里捏着没点的烟",
+            "camera_movement": "push_in",
+            "action": "方建明摇头苦笑 → 别过脸去",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "我一个包工程的，敢说不要吗？",
+                "emotion": "苦笑"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                16,
+                23
+              ]
+            },
+            "beat": "emotion",
+            "summary": "方建明愧疚提到闺女要来连廊拍照",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "愧疚",
+                "pose_position": "画面中央特写"
+              }
+            ],
+            "keyframe": "方建明眼圈泛红，嘴唇发颤，手里捏着没点的烟",
+            "camera_movement": "push_in",
+            "action": "方建明声音发涩 → 别过脸去",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "这两天我睡不着。我闺女跟她同学约好了，开业那天要来连廊上拍照。",
+                "emotion": "愧疚"
+              }
+            ],
+            "duration_sec": 7.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                16,
+                23
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚追问敢不敢当面说，方建明沉默捏断烟",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "认真逼视",
+                "pose_position": "画面左侧，前倾"
+              },
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "沉默挣扎",
+                "pose_position": "画面右侧，低头"
+              }
+            ],
+            "keyframe": "沈砚身体前倾发问，方建明低头沉默，指间的烟被捏断成两截",
+            "camera_movement": "static",
+            "action": "沈砚前倾追问 → 方建明捏断烟",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "方经理，这些话，你敢不敢当着院长和业主的面说？",
+                "emotion": "认真"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                16,
+                23
+              ]
+            },
+            "beat": "twist",
+            "summary": "方建明决然答应交出全部证据",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "坚定",
+                "pose_position": "画面中央仰角近景"
+              }
+            ],
+            "keyframe": "方建明抬起头，眼神坚定，断烟落在脚边，背后脚手架灯光晕开",
+            "camera_movement": "push_in",
+            "action": "方建明抬头 → 眼神由挣扎转为决然",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "送货单、质保书、付款记录，我都留着。",
+                "emotion": "坚定"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S03-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                16,
+                23
+              ]
+            },
+            "beat": "emotion",
+            "summary": "方建明决然表示就当干这一回",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C05",
+                "outfit_id": null,
+                "expression": "决然",
+                "pose_position": "画面中央特写"
+              }
+            ],
+            "keyframe": "方建明正脸特写，眼神决然，下颌绷紧",
+            "camera_movement": "static",
+            "action": "方建明深吸一口气 → 缓缓点头",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C05",
+                "text": "我老方这辈子没干过什么大事，就当干这一回。",
+                "emotion": "决然"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E05-S04",
+        "order": 4,
+        "location_id": "L10",
+        "time_of_day": "night",
+        "weather_lighting": "工作室里只亮着一盏台灯，屏幕光映在沈砚脸上",
+        "summary": "沈砚把材料整理成报告，内心平静而坚定。苏晴来电约明早对质，并转告韩振东的警告。",
+        "shots": [
+          {
+            "shot_id": "E05-S04-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                24,
+                27
+              ]
+            },
+            "beat": "setup",
+            "summary": "沈砚在台灯下整理报告，心中默念父亲的话",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平静",
+                "pose_position": "画面中央，俯身桌面"
+              }
+            ],
+            "keyframe": "台灯下桌面摊开计算书、晒图、曲线和探伤报告，沈砚俯身整理，屏幕光映在脸上",
+            "camera_movement": "static",
+            "action": "沈砚把材料逐份叠好 → 停手凝视报告",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "父亲说过，图纸上的每一根线，到了现场就是一根钢筋。",
+                "emotion": "平静"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S04-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                28,
+                35
+              ]
+            },
+            "beat": "buildup",
+            "summary": "手机响起，苏晴问东西齐了，沈砚应声",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉稳",
+                "pose_position": "画面中央偏右，举手机"
+              },
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "干脆",
+                "pose_position": "画面外画外音"
+              }
+            ],
+            "keyframe": "沈砚举手机贴耳，屏幕亮光打在侧脸，桌上报告摊开",
+            "camera_movement": "static",
+            "action": "沈砚接起电话 → 点头应声",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "东西齐了？",
+                "emotion": "干脆"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "齐了。",
+                "emotion": "沉稳"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S04-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                28,
+                35
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴电话里安排明早九点对质",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "严肃",
+                "pose_position": "画面中央特写"
+              }
+            ],
+            "keyframe": "苏晴侧脸贴近话筒，神情严肃，背景是办公室暗影",
+            "camera_movement": "push_in",
+            "action": "苏晴语速平稳说完 → 眼神一沉",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "明早九点，华衡设计院，院长办公室。我约了韩振东，也约了邓卫国。",
+                "emotion": "严肃"
+              }
+            ],
+            "duration_sec": 8.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S04-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                28,
+                35
+              ]
+            },
+            "beat": "conflict",
+            "summary": "苏晴转告韩振东手里有能证明沈砚撒谎的证据",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "提醒",
+                "pose_position": "画面中央特写"
+              }
+            ],
+            "keyframe": "苏晴眉头微蹙，目光直视前方，话筒贴着下颌",
+            "camera_movement": "static",
+            "action": "苏晴压低声音提醒 → 目光微凝",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "沈砚，我提醒你一句。韩振东跟我说，他手里也有一份证据，能证明你在撒谎。",
+                "emotion": "提醒"
+              }
+            ],
+            "duration_sec": 8.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S04-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                28,
+                35
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚追问，苏晴迟疑停顿",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "追问",
+                "pose_position": "画面左侧，握手机"
+              },
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "迟疑",
+                "pose_position": "画面右侧，抿唇"
+              }
+            ],
+            "keyframe": "沈砚握手机追问，画面另一侧苏晴抿唇停顿",
+            "camera_movement": "static",
+            "action": "沈砚急问 → 苏晴声音顿住",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "什么证据？",
+                "emotion": "追问"
+              },
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "他没说。只说了一句话——",
+                "emotion": "迟疑"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E05-S04-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 5,
+              "paragraphs": [
+                28,
+                35
+              ]
+            },
+            "beat": "twist",
+            "summary": "苏晴转告“带上你父亲的名字”，沈砚眼神一凛",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "凛然警觉",
+                "pose_position": "画面中央特写"
+              },
+              {
+                "character_id": "C04",
+                "outfit_id": null,
+                "expression": "沉重",
+                "pose_position": "画面外画外音"
+              }
+            ],
+            "keyframe": "沈砚握手机的手收紧，眼神骤然锐利，屏幕光在瞳孔里一闪",
+            "camera_movement": "push_in",
+            "action": "沈砚眼神一凛 → 指节握紧手机",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C04",
+                "text": "让你记得，带上你父亲的名字来。",
+                "emotion": "沉重"
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E10",
+  "scenes": [
+    {
+      "scene_id": "E10-S01",
+      "location_id": "L08",
+      "time_of_day": "day",
+      "weather_lighting": "灰蒙蒙的天光，尘土飞扬",
+      "summary": "阿Q被绑在车上游街，在人群中认出吴妈，想唱戏却因手被捆而作罢，只喊出半句戏文，引来围观者豺狼般的喝彩。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q被绑在敞车上，双手反捆，白背心在风里晃。车轮碾过土路，两旁挤满蚂蚁似的人。",
+          "emotion": null,
+          "plot_point_id": "P09-09",
+          "line_id": "E10-L001"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "这是绕到法场去的路，这一定是嚓的去杀头。",
+          "emotion": "惘然",
+          "plot_point_id": "P09-09",
+          "line_id": "E10-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q左右张望，忽然在路旁人丛中看见吴妈。她正出神地看着兵们背上的洋炮。",
+          "emotion": null,
+          "plot_point_id": "P09-09",
+          "line_id": "E10-L003"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "吴妈？她原来在城里做工了。",
+          "emotion": "惊讶",
+          "plot_point_id": "P09-09",
+          "line_id": "E10-L004"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "我竟没有唱几句戏，真没志气。",
+          "emotion": "羞愧",
+          "plot_point_id": "P09-09",
+          "line_id": "E10-L005"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q脑里旋风似的一转：小孤孀上坟欠堂皇，龙虎斗里的悔不该也太乏，还是手执钢鞭将你打罢。他猛地一扬手——",
+          "emotion": null,
+          "plot_point_id": "P09-09",
+          "line_id": "E10-L006"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "手刚抬起就被绳子勒住，两只手腕都捆得死死的。他愣了愣，把手放下了。",
+          "emotion": null,
+          "plot_point_id": "P09-09",
+          "line_id": "E10-L007"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "过了二十年又是一个……",
+          "emotion": "无师自通地",
+          "plot_point_id": "P09-09",
+          "line_id": "E10-L008"
+        },
+        {
+          "type": "off_screen",
+          "speaker_id": "C03",
+          "text": "好！",
+          "emotion": "豺狼嗥叫般",
+          "plot_point_id": "P09-09",
+          "line_id": "E10-L009"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "人丛里爆出一片豺狼嗥叫般的喝彩声。阿Q在喝采声中轮转眼睛又去看吴妈。",
+          "emotion": null,
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L010"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "吴妈似乎一向并没有见他，只是出神地看着兵们背上的洋炮。",
+          "emotion": null,
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L011"
+        }
+      ]
+    },
+    {
+      "scene_id": "E10-S02",
+      "location_id": "L09",
+      "time_of_day": "day",
+      "weather_lighting": "法场四周灰暗，人群黑压压一片",
+      "summary": "阿Q再看喝采的人们，想起饿狼的眼睛，觉得围观者的眼睛更可怕，仿佛在咬他的灵魂。他想喊救命却没能出声，两眼发黑，全身迸散。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "车子不住前行。阿Q转头去看那些喝采的人们，一张张脸上眼睛直勾勾地盯着他。",
+          "emotion": null,
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L012"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "四年之前，山脚下那只饿狼，也是这样不远不近地跟着我。",
+          "emotion": "恐惧",
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L013"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "阿Q眼前闪过狼的眼睛，又凶又怯，闪闪的像两颗鬼火，远远地穿透了他的皮肉。",
+          "emotion": null,
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L014"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "这回的眼睛更可怕，又钝又锋利。",
+          "emotion": "惊骇",
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L015"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "它们已经咀嚼了我的话，还要咀嚼我皮肉以外的东西。",
+          "emotion": "战栗",
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L016"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "那些眼睛似乎连成一气，黑压压地围过来。阿Q张了张嘴。",
+          "emotion": null,
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L017"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "救命……",
+          "emotion": "无声地",
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L018"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "然而阿Q没有说出口。他两眼发黑，耳朵里嗡的一声，全身仿佛微尘似的迸散了。",
+          "emotion": null,
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L019"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "枪声响起。法场人群一哄而散。画面定格在阿Q倒下的身影上。",
+          "emotion": null,
+          "plot_point_id": "P09-10",
+          "line_id": "E10-L020"
+        }
+      ]
+    },
+    {
+      "scene_id": "E10-S03",
+      "location_id": "L04",
+      "time_of_day": "night",
+      "weather_lighting": "赵府内灯火昏暗，人影晃动",
+      "summary": "举人老爷和赵府因阿Q案遭受损失而号咷，未庄和城里的舆论反应不一，故事就此终结。",
+      "lines": [
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "至于当时的影响，最大的倒反在举人老爷——终是没有追赃，他全家都号咷了。",
+          "emotion": null,
+          "plot_point_id": "P09-11",
+          "line_id": "E10-L021"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "其次是赵府，秀才上城去报官，被不好的革命党剪了辫子。",
+          "emotion": null,
+          "plot_point_id": "P09-11",
+          "line_id": "E10-L022"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "又破费了二十千的赏钱，所以全家也号咷了。",
+          "emotion": null,
+          "plot_point_id": "P09-11",
+          "line_id": "E10-L023"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "从这一天以来，他们便渐渐的都发生了遗老的气味。",
+          "emotion": null,
+          "plot_point_id": "P09-11",
+          "line_id": "E10-L024"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "至于舆论，在未庄是无异议，自然都说阿Q坏。",
+          "emotion": null,
+          "plot_point_id": "P09-11",
+          "line_id": "E10-L025"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "被枪毙便是他的坏的证据；不坏又何至于被枪毙呢？",
+          "emotion": null,
+          "plot_point_id": "P09-11",
+          "line_id": "E10-L026"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "而城里的舆论却不佳，他们多半不满足，以为枪毙并无杀头这般好看。",
+          "emotion": null,
+          "plot_point_id": "P09-11",
+          "line_id": "E10-L027"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "而且那是怎样的一个可笑的死囚呵，游了那么久的街，竟没有唱一句戏。",
+          "emotion": null,
+          "plot_point_id": "P09-11",
+          "line_id": "E10-L028"
+        },
+        {
+          "type": "narration",
+          "speaker_id": null,
+          "text": "他们白跟一趟了。",
+          "emotion": null,
+          "plot_point_id": "P09-11",
+          "line_id": "E10-L029"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

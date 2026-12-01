@@ -1,0 +1,283 @@
+{
+  "format_version": "0.1",
+  "chapter": 5,
+  "summary": "阿Q因调戏吴妈被未庄人排斥，生计无着。他怀疑是小D抢了饭碗，与之在钱府前扭打一场。饥饿难耐之下，他潜入静修庵偷萝卜，被老尼姑发现并放狗追赶，侥幸逃脱。最终决定进城谋生。",
+  "plot_points": [
+    {
+      "summary": "阿Q回到土谷祠，穿破夹袄睡到次日，感到世道古怪。",
+      "paragraphs": [
+        1,
+        1
+      ],
+      "importance": "color",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P05-01",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q发现未庄女人见他都躲，连邹七嫂也回避。",
+      "paragraphs": [
+        2,
+        2
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "邹七嫂"
+      ],
+      "location": "未庄街上",
+      "plot_point_id": "P05-02",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q发现酒店不赊账、老头子催他走、无人叫他做工。",
+      "paragraphs": [
+        3,
+        3
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P05-03",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q去老主顾家探问，被男人像乞丐一样赶出。",
+      "paragraphs": [
+        4,
+        5
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P05-04",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q得知是小D抢了饭碗，气愤地唱戏泄愤。",
+      "paragraphs": [
+        6,
+        7
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小D"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P05-05",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q在钱府照壁前与小D相遇，互相怒骂。",
+      "paragraphs": [
+        8,
+        10
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小D"
+      ],
+      "location": "钱府照壁前",
+      "plot_point_id": "P05-06",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q与小D扭打，势均力敌，持续约半点钟。",
+      "paragraphs": [
+        11,
+        14
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小D",
+        "看的人们"
+      ],
+      "location": "钱府照壁前",
+      "plot_point_id": "P05-07",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q和小D互相威胁后散去，看客无议论。",
+      "paragraphs": [
+        15,
+        17
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "小D",
+        "看的人们"
+      ],
+      "location": "钱府照壁前",
+      "plot_point_id": "P05-08",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q饥饿难耐，变卖衣物后决定出门求食。",
+      "paragraphs": [
+        18,
+        19
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P05-09",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q走到静修庵外，爬墙进入菜园。",
+      "paragraphs": [
+        20,
+        21
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P05-10",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q拔萝卜时被小尼姑发现，老尼姑出来指责。",
+      "paragraphs": [
+        22,
+        26
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "小尼姑",
+        "老尼姑"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P05-11",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q逃跑，被黑狗追赶，丢萝卜脱身。",
+      "paragraphs": [
+        27,
+        27
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "老尼姑",
+        "黑狗"
+      ],
+      "location": "静修庵",
+      "plot_point_id": "P05-12",
+      "chapter": 5
+    },
+    {
+      "summary": "阿Q拾萝卜离开，吃完后决定进城。",
+      "paragraphs": [
+        28,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "静修庵外",
+      "plot_point_id": "P05-13",
+      "chapter": 5
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "阿Q",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的流浪雇农，因调戏吴妈被排斥，饥饿中偷萝卜求生。"
+    },
+    {
+      "name": "邹七嫂",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄女人，年近五十，也躲着阿Q。"
+    },
+    {
+      "name": "小D",
+      "aliases": [],
+      "appearance_quotes": [
+        "又瘦又乏"
+      ],
+      "notes": "穷小子，抢了阿Q的短工活，与阿Q势均力敌。"
+    },
+    {
+      "name": "看的人们",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "围观阿Q与小D扭打的未庄人。"
+    },
+    {
+      "name": "小尼姑",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "静修庵尼姑，发现阿Q偷萝卜。"
+    },
+    {
+      "name": "老尼姑",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "静修庵尼姑，指责阿Q偷萝卜并放狗追他。"
+    },
+    {
+      "name": "黑狗",
+      "aliases": [],
+      "appearance_quotes": [
+        "一匹很肥大的黑狗"
+      ],
+      "notes": "静修庵的狗，追赶阿Q。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "土谷祠",
+      "description_quotes": []
+    },
+    {
+      "name": "未庄",
+      "description_quotes": [
+        "未庄本不是大村镇，不多时便走尽了。村外都是水田，满眼是新秧的嫩绿，夹着几个圆形的活动的黑点，便是耕田的农夫。"
+      ]
+    },
+    {
+      "name": "未庄街上",
+      "description_quotes": []
+    },
+    {
+      "name": "钱府照壁前",
+      "description_quotes": [
+        "在钱家粉墙上映出一个蓝色的虹形"
+      ]
+    },
+    {
+      "name": "静修庵",
+      "description_quotes": [
+        "庵周围也是水田，粉墙突出在新绿里，后面的低土墙里是菜园。",
+        "里面真是郁郁葱葱，但似乎并没有黄酒馒头，以及此外可吃的之类。靠西墙是竹丛，下面许多笋，只可惜都是并未煮熟的，还有油菜早经结子，芥菜已将开花，小白菜也很老了。"
+      ]
+    },
+    {
+      "name": "静修庵外",
+      "description_quotes": []
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

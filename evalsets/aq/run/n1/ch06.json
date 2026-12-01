@@ -1,0 +1,292 @@
+{
+  "format_version": "0.1",
+  "chapter": 6,
+  "summary": "阿Q从城里回来，带回钱财和新衣，引起未庄人惊异和敬畏。他讲述在举人老爷家帮忙的经历，并炫耀杀革命党的见闻，使众人悚然。女人们争相购买他带来的旧衣物，赵太爷一家也托邹七嫂召见他，想买便宜货，但阿Q推说东西已卖完，仅剩一张门幕。赵家失望并提防他，但未驱逐。后来地保上门索取门幕和孝敬钱，村人对他转为敬而远之。闲人们探出他其实是个不敢再偷的小贼，地位一落千丈。",
+  "plot_points": [
+    {
+      "summary": "阿Q中秋后回到未庄，在酒店用现钱买酒，穿着新衣，众人对他刮目相看。",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "酒店里的人"
+      ],
+      "location": "酒店",
+      "plot_point_id": "P06-01",
+      "chapter": 6
+    },
+    {
+      "summary": "掌柜与阿Q对话，确认他上城去了。",
+      "paragraphs": [
+        3,
+        6
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "酒店里的人"
+      ],
+      "location": "酒店",
+      "plot_point_id": "P06-02",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q的中兴史传遍全未庄，人们探听出他在举人老爷家帮忙，但因不满而离开。",
+      "paragraphs": [
+        7,
+        8
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-03",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q讲述城里见闻，包括长凳称条凳、煎鱼用葱丝等，并贬低未庄人不会打麻将。",
+      "paragraphs": [
+        9,
+        9
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-04",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q讲述杀革命党的场景，并突然用手劈向王胡后颈，吓坏众人。",
+      "paragraphs": [
+        10,
+        12
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "王胡",
+        "赵司晨",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-05",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q带回的旧衣物在未庄女人中引起轰动，她们争相购买并追问他还有没有货。",
+      "paragraphs": [
+        13,
+        15
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "邹七嫂",
+        "赵白眼",
+        "赵司晨",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-06",
+      "chapter": 6
+    },
+    {
+      "summary": "赵太爷一家得知阿Q有便宜货，托邹七嫂去寻他，并特准点油灯等待。",
+      "paragraphs": [
+        16,
+        17
+      ],
+      "importance": "core",
+      "characters": [
+        "赵太爷",
+        "太太",
+        "秀才",
+        "少奶奶",
+        "邹七嫂"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P06-07",
+      "chapter": 6
+    },
+    {
+      "summary": "阿Q来赵府，赵太爷问旧物，阿Q说只剩门幕。",
+      "paragraphs": [
+        18,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "赵太爷",
+        "太太",
+        "秀才",
+        "少奶奶",
+        "邹七嫂"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P06-08",
+      "chapter": 6
+    },
+    {
+      "summary": "赵太爷对阿Q失望，与秀才商议提防他，但决定不驱逐，并叮嘱邹七嫂保密。",
+      "paragraphs": [
+        30,
+        30
+      ],
+      "importance": "core",
+      "characters": [
+        "赵太爷",
+        "秀才",
+        "邹七嫂"
+      ],
+      "location": "赵府",
+      "plot_point_id": "P06-09",
+      "chapter": 6
+    },
+    {
+      "summary": "地保上门索取门幕和孝敬钱，村人对阿Q转为敬而远之。",
+      "paragraphs": [
+        31,
+        31
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "地保",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-10",
+      "chapter": 6
+    },
+    {
+      "summary": "闲人们探出阿Q其实是个不敢再偷的小贼，他的地位从此一落千丈。",
+      "paragraphs": [
+        32,
+        32
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "未庄的闲人们"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P06-11",
+      "chapter": 6
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "阿Q",
+      "aliases": [],
+      "appearance_quotes": [
+        "穿的是新夹袄，看去腰间还挂着一个大搭连，沈钿钿的将裤带坠成了很弯很弯的弧线。"
+      ],
+      "notes": "从城里回来，带回钱财和旧衣物，身份神秘，后被发现是窃贼。"
+    },
+    {
+      "name": "酒店里的人",
+      "aliases": [
+        "堂倌",
+        "掌柜",
+        "酒客",
+        "路人"
+      ],
+      "appearance_quotes": [],
+      "notes": "对阿Q的新形象表示敬畏。"
+    },
+    {
+      "name": "未庄的闲人们",
+      "aliases": [
+        "听的人",
+        "闲人们"
+      ],
+      "appearance_quotes": [],
+      "notes": "对阿Q的故事感兴趣，后来对他敬而远之。"
+    },
+    {
+      "name": "王胡",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "被阿Q劈颈吓到，不敢再接近阿Q。"
+    },
+    {
+      "name": "赵司晨",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "被阿Q唾沫溅到脸上，却凛然。"
+    },
+    {
+      "name": "邹七嫂",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "帮阿Q卖旧衣物，也是赵家与阿Q的中间人。"
+    },
+    {
+      "name": "赵白眼",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "其母亲（或赵司晨的母亲）买了阿Q的洋纱衫。"
+    },
+    {
+      "name": "赵太爷",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的权势人物，想从阿Q处买便宜货，后提防他。"
+    },
+    {
+      "name": "太太",
+      "aliases": [
+        "赵太太"
+      ],
+      "appearance_quotes": [],
+      "notes": "赵太爷之妻，想买皮背心。"
+    },
+    {
+      "name": "秀才",
+      "aliases": [
+        "秀才大爷"
+      ],
+      "appearance_quotes": [],
+      "notes": "赵太爷之子，提议驱逐阿Q但被驳回。"
+    },
+    {
+      "name": "少奶奶",
+      "aliases": [
+        "秀才娘子"
+      ],
+      "appearance_quotes": [],
+      "notes": "秀才之妻，观察阿Q的反应。"
+    },
+    {
+      "name": "地保",
+      "aliases": [],
+      "appearance_quotes": [],
+      "notes": "未庄的地保，索取阿Q的门幕和孝敬钱。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "酒店",
+      "description_quotes": []
+    },
+    {
+      "name": "未庄",
+      "description_quotes": []
+    },
+    {
+      "name": "赵府",
+      "description_quotes": []
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

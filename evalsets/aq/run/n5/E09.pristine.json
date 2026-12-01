@@ -1,0 +1,1676 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E09",
+    "title": "画押与示众",
+    "source_chapters": [
+      9
+    ],
+    "synopsis": "阿Q被关进县城破衙门，受审时提到假洋鬼子不准他革命。第二次受审，他因不识字画了一个不圆的圆圈。第三次受审后被穿上白背心，押出衙门游街示众，他意识到自己将被杀头。",
+    "scenes": [
+      {
+        "scene_id": "E09-S01",
+        "order": 1,
+        "location_id": "L07",
+        "time_of_day": "day",
+        "weather_lighting": "正午日光从高窗斜入，照出满屋灰尘",
+        "summary": "阿Q被推进破衙门的小屋，与两个乡下人搭话，直言自己因想造反被抓。",
+        "shots": [
+          {
+            "shot_id": "E09-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                2,
+                3
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q被推进小屋，栅栏门合上。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "惊惶",
+                "pose_position": "画面中央，身体前倾"
+              }
+            ],
+            "keyframe": "阿Q跌入昏暗小屋，身后栅栏门合拢，高窗斜光下灰尘飞舞。",
+            "camera_movement": "push_in",
+            "action": "阿Q被推入 → 栅栏门关上",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                2,
+                3
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q抬头看见屋角蹲着两个乡下人。",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "警觉",
+                "pose_position": "前景左侧，半蹲仰头"
+              }
+            ],
+            "keyframe": "阿Q半跪抬头，望向屋角阴影里两个模糊人影。",
+            "camera_movement": "pan",
+            "action": "阿Q踉跄站稳 → 抬头望向屋角",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                2,
+                3
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q试探地问两人是否乡下人。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "试探",
+                "pose_position": "画面中央近景，身体微侧"
+              }
+            ],
+            "keyframe": "阿Q凑近半步，带着试探的笑。",
+            "camera_movement": "static",
+            "action": "阿Q开口询问 → 等待回应",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "你们也是乡下人？",
+                "emotion": "试探"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                2,
+                3
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q爽利地承认自己想造反。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "爽利、得意",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "阿Q挺胸，嘴角上扬，满不在乎。",
+            "camera_movement": "push_in",
+            "action": "阿Q挺胸 → 嘴角露出得意",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "我是因为想造反。",
+                "emotion": "爽利"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                2,
+                3
+              ]
+            },
+            "beat": "transition",
+            "summary": "两个乡下人互看一眼，沉默不语。",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "等待",
+                "pose_position": "画面右缘，侧身站立"
+              }
+            ],
+            "keyframe": "屋角两个乡下人蹲着对视，面无表情，阿Q在画面边缘。",
+            "camera_movement": "static",
+            "action": "两人对视 → 各自低下头",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E09-S02",
+        "order": 2,
+        "location_id": "L07",
+        "time_of_day": "day",
+        "weather_lighting": "大堂昏暗，案上点着油灯",
+        "summary": "阿Q被带上大堂，见到光头老头子，不由自主跪下。老头子审问，阿Q提到假洋鬼子不准他革命。",
+        "shots": [
+          {
+            "shot_id": "E09-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q被押上大堂，光头老头子端坐案后。",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "畏缩",
+                "pose_position": "画面中央偏下，被架着"
+              },
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "沉静",
+                "pose_position": "画面上方案后，端坐"
+              }
+            ],
+            "keyframe": "昏暗大堂，油灯照亮案后光头老头子，两旁长衫人物站立，阿Q被押在堂中。",
+            "camera_movement": "crane",
+            "action": "镜头俯拍 → 阿Q被推入堂中",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q膝盖一软跪了下去。",
+            "shot_size": "medium",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "惶恐",
+                "pose_position": "画面中央，跪伏"
+              }
+            ],
+            "keyframe": "阿Q双膝跪地，双手撑地，头低垂。",
+            "camera_movement": "static",
+            "action": "阿Q膝盖弯曲 → 跪伏在地",
+            "dialogues": [],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "buildup",
+            "summary": "老头子沉静地劝阿Q从实招来。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "沉静",
+                "pose_position": "画面中央近景，端坐案后"
+              }
+            ],
+            "keyframe": "光头老头子半眯着眼，油灯光映在光头上。",
+            "camera_movement": "static",
+            "action": "老头子开口 → 目光落在阿Q身上",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "你从实招来罢，免得吃苦。",
+                "emotion": "沉静"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "buildup",
+            "summary": "老头子笃定地说招了可以放人。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "笃定",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "老头子嘴角微动，眼神笃定。",
+            "camera_movement": "push_in",
+            "action": "老头子前倾 → 目光逼视",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "我早都知道了。招了可以放你。",
+                "emotion": "笃定"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q胡涂地开口要投……",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "胡涂",
+                "pose_position": "画面中央近景，仰头"
+              }
+            ],
+            "keyframe": "阿Q跪着，嘴唇翕动，眼神游移。",
+            "camera_movement": "static",
+            "action": "阿Q张口 → 语塞停住",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "我本来要……来投……",
+                "emotion": "胡涂"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "老头子和气地追问为什么不早来。",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "和气",
+                "pose_position": "画面中央偏上，案后前倾"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "茫然",
+                "pose_position": "前景左肩，跪姿背影"
+              }
+            ],
+            "keyframe": "越过阿Q肩头，老头子身体前倾，面带和气。",
+            "camera_movement": "static",
+            "action": "老头子前倾 → 和气发问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "那么，为什么不来的呢？",
+                "emotion": "和气"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q愤然喊出假洋鬼子不准他。",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "愤然",
+                "pose_position": "面部特写，仰拍"
+              }
+            ],
+            "keyframe": "阿Q仰起脸，眉头紧皱，嘴巴张开。",
+            "camera_movement": "push_in",
+            "action": "阿Q抬头 → 愤然喊出",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "假洋鬼子不准我！",
+                "emotion": "愤然"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "老头子严厉呵斥胡说。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "严厉",
+                "pose_position": "画面中央近景，端坐"
+              }
+            ],
+            "keyframe": "老头子脸色一沉，目光锐利。",
+            "camera_movement": "static",
+            "action": "老头子脸色骤变 → 开口呵斥",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "胡说！此刻说，也迟了。",
+                "emotion": "严厉"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "老头子逼问同党下落。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "逼问",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "老头子双眼紧盯，身体前探。",
+            "camera_movement": "push_in",
+            "action": "老头子前探 → 目光逼视",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "现在你的同党在那里？",
+                "emotion": "逼问"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q茫然地反问什么。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "茫然",
+                "pose_position": "画面中央近景，跪姿"
+              }
+            ],
+            "keyframe": "阿Q一脸茫然，眼睛睁大。",
+            "camera_movement": "static",
+            "action": "阿Q愣住 → 茫然发问",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "什么？……",
+                "emotion": "茫然"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K11",
+            "order": 11,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "老头子点明是打劫赵家的一伙人。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "清楚",
+                "pose_position": "画面中央偏上，端坐"
+              }
+            ],
+            "keyframe": "老头子端坐案后，一字一顿。",
+            "camera_movement": "static",
+            "action": "老头子开口 → 长衫人物侧目",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "那一晚打劫赵家的一伙人。",
+                "emotion": "清楚"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K12",
+            "order": 12,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q愤愤地辩解他们没来叫他。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "愤愤",
+                "pose_position": "画面中央近景，跪姿摊手"
+              }
+            ],
+            "keyframe": "阿Q跪着，双手摊开，一脸委屈。",
+            "camera_movement": "static",
+            "action": "阿Q摊手 → 愤愤辩解",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "他们没有来叫我。他们自己搬走了。",
+                "emotion": "愤愤"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K13",
+            "order": 13,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "老头子更和气地诱问他们去了哪里。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "更和气",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "老头子堆起更和气的笑，眼缝透着精明。",
+            "camera_movement": "push_in",
+            "action": "老头子微笑 → 声音放柔",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "走到那里去了呢？说出来便放你了。",
+                "emotion": "更和气"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K14",
+            "order": 14,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q无辜地说不知道。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "无辜",
+                "pose_position": "画面中央近景，跪姿摇头"
+              }
+            ],
+            "keyframe": "阿Q苦着脸，连连摇头。",
+            "camera_movement": "static",
+            "action": "阿Q摇头 → 声音渐低",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "我不知道，……他们没有来叫我……",
+                "emotion": "无辜"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S02-K15",
+            "order": 15,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                8,
+                19
+              ]
+            },
+            "beat": "transition",
+            "summary": "老头子使眼色，兵丁把阿Q抓回栅栏门。",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "错愕",
+                "pose_position": "画面中央偏下，被架起"
+              },
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "冷淡",
+                "pose_position": "画面上方案后，侧头"
+              }
+            ],
+            "keyframe": "老头子使眼色，兵丁架起阿Q往堂下拖。",
+            "camera_movement": "pull_out",
+            "action": "老头子使眼色 → 兵丁架走阿Q",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E09-S03",
+        "order": 3,
+        "location_id": "L07",
+        "time_of_day": "day",
+        "weather_lighting": "次日清晨，大堂光线清冷",
+        "summary": "阿Q第二次受审，被要求画花押，他战战兢兢画了一个不圆的圆圈。",
+        "shots": [
+          {
+            "shot_id": "E09-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "setup",
+            "summary": "第二天阿Q又被带上大堂跪下。",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "木然",
+                "pose_position": "画面中央偏下，跪姿"
+              },
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "和气",
+                "pose_position": "画面上方案后，端坐"
+              }
+            ],
+            "keyframe": "冷光下的大堂，阿Q跪在堂中，老头子端坐案后。",
+            "camera_movement": "static",
+            "action": "阿Q被押入 → 照旧跪下",
+            "dialogues": [],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "buildup",
+            "summary": "老头子和气地问阿Q还有什么话说。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "和气",
+                "pose_position": "画面中央近景，端坐"
+              }
+            ],
+            "keyframe": "老头子端坐，表情和气。",
+            "camera_movement": "static",
+            "action": "老头子开口 → 目光落在阿Q身上",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "你还有什么话说么？",
+                "emotion": "和气"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q木然回答没有。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "木然",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "阿Q面无表情，眼神空洞。",
+            "camera_movement": "static",
+            "action": "阿Q嘴唇微动 → 面无表情",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "没有。",
+                "emotion": "木然"
+              }
+            ],
+            "duration_sec": 1.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "buildup",
+            "summary": "长衫人物把纸笔塞给阿Q，阿Q手抖。",
+            "shot_size": "close",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "紧张",
+                "pose_position": "画面中央近景，跪姿低头"
+              }
+            ],
+            "keyframe": "阿Q跪地，手里被塞进纸笔，手指颤抖。",
+            "camera_movement": "static",
+            "action": "长衫人物塞纸笔 → 阿Q手一抖",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q惶恐地说自己不认得字。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "惶恐",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "阿Q苦着脸，眉头紧锁，嘴唇发抖。",
+            "camera_movement": "push_in",
+            "action": "阿Q抬眼 → 惶恐开口",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "我……我……不认得字。",
+                "emotion": "惶恐"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S03-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "buildup",
+            "summary": "长衫人物指了指纸上的一处。",
+            "shot_size": "close",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "紧张",
+                "pose_position": "画面右缘，握笔的手"
+              }
+            ],
+            "keyframe": "长衫袖口的手伸出，食指点在纸面一处。",
+            "camera_movement": "static",
+            "action": "长衫人物伸指 → 点在纸上",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S03-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "buildup",
+            "summary": "老头子随意地让阿Q画个圆圈。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "随意",
+                "pose_position": "画面中央近景，靠坐"
+              }
+            ],
+            "keyframe": "老头子靠在椅背上，抬手比了个圆。",
+            "camera_movement": "static",
+            "action": "老头子抬手 → 画圈示意",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "那么，便宜你，画一个圆圈！",
+                "emotion": "随意"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S03-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q伏地发抖着画圈，画成了瓜子模样。",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "紧张、用力",
+                "pose_position": "画面中央俯拍，伏地握笔"
+              }
+            ],
+            "keyframe": "阿Q伏地，捏笔的手剧烈颤抖，纸上画出歪扭的瓜子形。",
+            "camera_movement": "push_in",
+            "action": "阿Q用力画下 → 圆圈歪成瓜子",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S03-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q内心羞愧，觉得圈不圆是污点。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "羞愧",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "阿Q苦着脸，眉头拧成一团，眼神羞愧。",
+            "camera_movement": "static",
+            "action": "阿Q盯着纸面 → 面露羞愧",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "圈而不圆，是我行状上的污点。",
+                "emotion": "羞愧"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S03-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                20,
+                28
+              ]
+            },
+            "beat": "transition",
+            "summary": "长衫人物抽走纸笔，兵丁把阿Q抓回栅栏门。",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "错愕",
+                "pose_position": "画面中央偏下，被架起"
+              }
+            ],
+            "keyframe": "长衫人物抽走纸笔，兵丁架起阿Q往堂下拖。",
+            "camera_movement": "pull_out",
+            "action": "长衫人物抽走纸笔 → 兵丁架走阿Q",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E09-S04",
+        "order": 4,
+        "location_id": "L07",
+        "time_of_day": "day",
+        "weather_lighting": "上午日光白亮，照在衙门石阶上",
+        "summary": "阿Q第三次受审，被穿上白背心、反缚双手，押出衙门。",
+        "shots": [
+          {
+            "shot_id": "E09-S04-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                30,
+                33
+              ]
+            },
+            "beat": "setup",
+            "summary": "第三次受审，阿Q照例跪下。",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "木然",
+                "pose_position": "画面中央偏下，跪姿"
+              },
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "和气",
+                "pose_position": "画面上方案后，端坐"
+              }
+            ],
+            "keyframe": "白亮日光从堂外照入，阿Q跪在堂中，老头子端坐案后。",
+            "camera_movement": "static",
+            "action": "阿Q被押入 → 照例跪下",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S04-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                30,
+                33
+              ]
+            },
+            "beat": "buildup",
+            "summary": "老头子和气地问阿Q还有什么话。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C16",
+                "outfit_id": null,
+                "expression": "和气",
+                "pose_position": "画面中央近景，端坐"
+              }
+            ],
+            "keyframe": "老头子端坐，表情和气，日光映亮半张脸。",
+            "camera_movement": "static",
+            "action": "老头子开口 → 目光落在阿Q身上",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C16",
+                "text": "你还有什么话么？",
+                "emotion": "和气"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S04-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                30,
+                33
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q木然回答没有。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "木然",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "阿Q面无表情，眼神空洞。",
+            "camera_movement": "static",
+            "action": "阿Q嘴唇微动 → 面无表情",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "没有。",
+                "emotion": "木然"
+              }
+            ],
+            "duration_sec": 1.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S04-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                30,
+                33
+              ]
+            },
+            "beat": "twist",
+            "summary": "短衫人物给阿Q套上写黑字的白背心。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "错愕",
+                "pose_position": "画面中央，站立被围"
+              }
+            ],
+            "keyframe": "几个短衫人物围住阿Q，把写有黑字的白背心套在他身上。",
+            "camera_movement": "push_in",
+            "action": "短衫人物套上白背心 → 阿Q低头看",
+            "dialogues": [],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S04-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                30,
+                33
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q心里觉得白背心像带孝，晦气。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "气苦",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "阿Q低头看着身上的白背心，一脸气苦。",
+            "camera_movement": "static",
+            "action": "阿Q低头看白背心 → 面露气苦",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "这像是带孝，晦气。",
+                "emotion": "气苦"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S04-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                30,
+                33
+              ]
+            },
+            "beat": "transition",
+            "summary": "阿Q双手被反缚，兵丁把他推出衙门。",
+            "shot_size": "long",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "木然",
+                "pose_position": "画面中央，被推着走"
+              }
+            ],
+            "keyframe": "阿Q双手反缚，被兵丁推出衙门大门，门外白光刺眼。",
+            "camera_movement": "follow",
+            "action": "兵丁反缚阿Q → 推出衙门",
+            "dialogues": [],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E09-S05",
+        "order": 5,
+        "location_id": "L08",
+        "time_of_day": "day",
+        "weather_lighting": "日头高照，街上尘土飞扬",
+        "summary": "阿Q被抬上无篷车游街示众，忽然明白自己将被杀头；他认得路，却不知这是游街。",
+        "shots": [
+          {
+            "shot_id": "E09-S05-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                34,
+                35
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q被抬上无篷车，兵丁和看客围拥。",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "茫然",
+                "pose_position": "画面中央车上，被绑"
+              }
+            ],
+            "keyframe": "尘土飞扬的街上，无篷车上阿Q被绑，车前是背洋炮的兵，两旁挤满看客。",
+            "camera_movement": "crane",
+            "action": "镜头升起 → 阿Q被抬上车，人群围拢",
+            "dialogues": [],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S05-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                34,
+                35
+              ]
+            },
+            "beat": "twist",
+            "summary": "阿Q惊觉这岂不是去杀头。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "惊急",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "阿Q眼睛猛地睁大，满脸惊急。",
+            "camera_movement": "push_in",
+            "action": "阿Q瞳孔收缩 → 惊急",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "这岂不是去杀头么？",
+                "emotion": "惊急"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S05-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                34,
+                35
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q两眼发黑，耳朵嗡响，身子晃动。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "眩晕",
+                "pose_position": "画面中央，车上歪斜"
+              }
+            ],
+            "keyframe": "阿Q在车上身子歪斜，两眼翻白，看客的脸模糊晃动。",
+            "camera_movement": "static",
+            "action": "阿Q身子晃了晃 → 几乎倒下",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S05-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                34,
+                35
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q转念又泰然，觉得人生难免杀头。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "泰然",
+                "pose_position": "画面中央近景，车上"
+              }
+            ],
+            "keyframe": "阿Q脸上浮出一丝泰然，眼神放空。",
+            "camera_movement": "static",
+            "action": "阿Q神色松弛 → 泰然自若",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "人生天地间，大约本来有时也未免要杀头的。",
+                "emotion": "泰然"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S05-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                34,
+                35
+              ]
+            },
+            "beat": "buildup",
+            "summary": "车拐过街角，阿Q认得路，有些诧异。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "诧异",
+                "pose_position": "画面中央，车上扭头"
+              }
+            ],
+            "keyframe": "车拐过街角，阿Q扭头张望熟悉的街道，面露诧异。",
+            "camera_movement": "pan",
+            "action": "车拐弯 → 阿Q扭头四顾",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S05-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                34,
+                35
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q心里诧异怎么不往法场走。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "诧异",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "阿Q眉头微皱，眼神困惑。",
+            "camera_movement": "static",
+            "action": "阿Q皱眉 → 困惑",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "怎么不向着法场走呢？",
+                "emotion": "诧异"
+              }
+            ],
+            "duration_sec": 2.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S05-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                34,
+                35
+              ]
+            },
+            "beat": "emotion",
+            "summary": "人群里闪过吴妈的脸，阿Q张嘴。",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "怔住",
+                "pose_position": "前景右肩，车上侧脸"
+              },
+              {
+                "character_id": "C06",
+                "outfit_id": null,
+                "expression": "惊讶",
+                "pose_position": "画面深处人群中，半张脸"
+              }
+            ],
+            "keyframe": "越过阿Q肩头，人群里吴妈的脸一闪而过，阿Q张着嘴。",
+            "camera_movement": "static",
+            "action": "吴妈的脸闪过 → 阿Q张嘴",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S05-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                34,
+                35
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q想唱，喊出半句好。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "想唱",
+                "pose_position": "面部特写，画面中心"
+              }
+            ],
+            "keyframe": "阿Q张着嘴，喉头鼓起，似要唱戏。",
+            "camera_movement": "push_in",
+            "action": "阿Q吸气 → 张嘴喊出",
+            "dialogues": [
+              {
+                "type": "off_screen",
+                "speaker_id": "C01",
+                "text": "好……",
+                "emotion": "想唱"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E09-S05-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 9,
+              "paragraphs": [
+                34,
+                35
+              ]
+            },
+            "beat": "transition",
+            "summary": "半句声音被看客的喧嚷淹没。",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "怅然",
+                "pose_position": "画面中央车上，张嘴"
+              }
+            ],
+            "keyframe": "无篷车在人群中前行，看客张着嘴喧嚷，阿Q的嘴还张着。",
+            "camera_movement": "pull_out",
+            "action": "镜头拉远 → 人群喧嚷淹没阿Q的声音",
+            "dialogues": [],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

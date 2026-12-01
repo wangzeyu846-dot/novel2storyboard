@@ -1,0 +1,430 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E04",
+  "scenes": [
+    {
+      "scene_id": "E04-S01",
+      "location_id": "L06",
+      "time_of_day": "dawn",
+      "weather_lighting": "清晨微亮，工地灯光未熄",
+      "summary": "沈砚赶到云锦广场工地，发现工人正在封闭连廊，他大声阻止并试图爬上脚手架，被方建明拽下。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "清晨六点，云锦广场工地。连廊下已搭起脚手架，几个工人正往上吊铝板。",
+          "emotion": null,
+          "plot_point_id": "P04-01",
+          "line_id": "E04-L001"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "停一下！先别封！",
+          "emotion": "急切",
+          "plot_point_id": "P04-01",
+          "line_id": "E04-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚一边喊一边往脚手架上爬。戴红色安全帽的方建明一把将他拽了下来。",
+          "emotion": null,
+          "plot_point_id": "P04-01",
+          "line_id": "E04-L003"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "干什么的？谁让你进来的？",
+          "emotion": "警惕",
+          "plot_point_id": "P04-01",
+          "line_id": "E04-L004"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "方经理，是我，华衡的沈砚。",
+          "emotion": "急促",
+          "plot_point_id": "P04-01",
+          "line_id": "E04-L005"
+        }
+      ]
+    },
+    {
+      "scene_id": "E04-S02",
+      "location_id": "L08",
+      "time_of_day": "dawn",
+      "weather_lighting": "晨光渐亮，脚手架投下长影",
+      "summary": "方建明以指令为由拒绝停手，沈砚以开业安全施压，方建明犹豫不决。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "方建明愣了一下，脸色变得很难看。",
+          "emotion": null,
+          "plot_point_id": "P04-02",
+          "line_id": "E04-L006"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "沈工？你不是……停职了吗？",
+          "emotion": "错愕",
+          "plot_point_id": "P04-02",
+          "line_id": "E04-L007"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "连廊的焊缝不能封。下挠还在发展，裂纹要先探伤，梁要加固。",
+          "emotion": "严肃",
+          "plot_point_id": "P04-02",
+          "line_id": "E04-L008"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "我接到的指令是封板。沈工，我就是个干活的，你别为难我。",
+          "emotion": "为难",
+          "plot_point_id": "P04-02",
+          "line_id": "E04-L009"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "方经理，开业那天上面要站多少人，你比我清楚。",
+          "emotion": "沉重",
+          "plot_point_id": "P04-02",
+          "line_id": "E04-L010"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "方建明没吭声，手里的对讲机捏得咯吱响。",
+          "emotion": null,
+          "plot_point_id": "P04-02",
+          "line_id": "E04-L011"
+        }
+      ]
+    },
+    {
+      "scene_id": "E04-S03",
+      "location_id": "L08",
+      "time_of_day": "dawn",
+      "weather_lighting": "晨光清冷，工地扬尘微起",
+      "summary": "苏晴到场，指出设计院已发函归责沈砚，沈砚反驳。",
+      "lines": [
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "吵什么？",
+          "emotion": "威严",
+          "plot_point_id": "P04-03",
+          "line_id": "E04-L012"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "苏晴短发齐耳，黑色长风衣，白色安全帽戴得端正，身后跟着两个拿文件夹的年轻人。",
+          "emotion": null,
+          "plot_point_id": "P04-03",
+          "line_id": "E04-L013"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "苏总监，您怎么这么早就来了？",
+          "emotion": "赔笑",
+          "plot_point_id": "P04-03",
+          "line_id": "E04-L014"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "苏晴看了沈砚一眼。",
+          "emotion": null,
+          "plot_point_id": "P04-03",
+          "line_id": "E04-L015"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "你就是设计院的沈砚？",
+          "emotion": "审视",
+          "plot_point_id": "P04-03",
+          "line_id": "E04-L016"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "你们院昨天给我发了函，说连廊的问题是你个人失误，已经处理了。",
+          "emotion": "审视",
+          "plot_point_id": "P04-03",
+          "line_id": "E04-L017"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "函上说的不是事实。",
+          "emotion": "坚定",
+          "plot_point_id": "P04-03",
+          "line_id": "E04-L018"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "那事实是什么？",
+          "emotion": "质问",
+          "plot_point_id": "P04-03",
+          "line_id": "E04-L019"
+        }
+      ]
+    },
+    {
+      "scene_id": "E04-S04",
+      "location_id": "L08",
+      "time_of_day": "dawn",
+      "weather_lighting": "晨光渐强，铝板反光刺眼",
+      "summary": "沈砚出示晒图照片，指认邓卫国改图导致梁不够用，苏晴沉默审视。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚把手机递过去，屏幕上是那张晒图的照片。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E04-L020"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "原设计的主梁比现在大一号。",
+          "emotion": "笃定",
+          "plot_point_id": "P04-04",
+          "line_id": "E04-L021"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "这一版是设计所所长邓卫国改的，签名和章都在。",
+          "emotion": "笃定",
+          "plot_point_id": "P04-04",
+          "line_id": "E04-L022"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "现在的梁，扛不住开业那天的人流。",
+          "emotion": "沉重",
+          "plot_point_id": "P04-04",
+          "line_id": "E04-L023"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "苏晴盯着照片看了很久，脸上什么表情都没有。",
+          "emotion": null,
+          "plot_point_id": "P04-04",
+          "line_id": "E04-L024"
+        }
+      ]
+    },
+    {
+      "scene_id": "E04-S05",
+      "location_id": "L08",
+      "time_of_day": "dawn",
+      "weather_lighting": "晨光洒在脚手架上，工人停手观望",
+      "summary": "苏晴质疑证据，沈砚请求一天实测，苏晴暂停封板并给予24小时。",
+      "lines": [
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "她是业主，推迟开业一天损失几百万。最省事的做法就是封板剪彩。",
+          "emotion": "忐忑",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L025"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "沈工，你知道你在说什么吗？你在告诉我，我的连廊会塌。",
+          "emotion": "冷峻",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L026"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "是。",
+          "emotion": "坚定",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L027"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "证据呢？一张照片，只能证明有人改过图，证明不了现在的梁不够用。",
+          "emotion": "逼问",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L028"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚深吸一口气。",
+          "emotion": null,
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L029"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "给我一天。我做现场实测，把下挠数据和焊缝探伤结果拿给你。",
+          "emotion": "恳切",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L030"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "如果我错了，我认。",
+          "emotion": "决然",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L031"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "认？你认得起吗？",
+          "emotion": "犀利",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L032"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "认不起，我也认。",
+          "emotion": "倔强",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L033"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "苏晴看着他，忽然转身对方建明。",
+          "emotion": null,
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L034"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "方经理，封板暂停。今天这条连廊，除了沈工，谁也不许上去。",
+          "emotion": "命令",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L035"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "苏总，这……邓所那边……",
+          "emotion": "为难",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L036"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "邓所是业主，还是我是业主？",
+          "emotion": "强势",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L037"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "方建明不敢再吭声。苏晴转回来，把安全帽往上推了推。",
+          "emotion": null,
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L038"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "沈砚，我给你二十四小时。",
+          "emotion": "严厉",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L039"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "拿不出东西，我会以业主的名义起诉你个人，诽谤，外加耽误工期。",
+          "emotion": "严厉",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L040"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "成交。",
+          "emotion": "干脆",
+          "plot_point_id": "P04-05",
+          "line_id": "E04-L041"
+        }
+      ]
+    },
+    {
+      "scene_id": "E04-S06",
+      "location_id": "L08",
+      "time_of_day": "dawn",
+      "weather_lighting": "晨光铺满工地，苏晴背影拉长",
+      "summary": "苏晴离开前告知沈砚，设计院发函的落款是院长韩振东，沈砚愣在原地。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "苏晴走了两步，又停下，没有回头。",
+          "emotion": null,
+          "plot_point_id": "P04-06",
+          "line_id": "E04-L042"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "还有一件事。你们院发来的那份函，不是邓卫国签的。",
+          "emotion": "平淡",
+          "plot_point_id": "P04-06",
+          "line_id": "E04-L043"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "那是谁？",
+          "emotion": "错愕",
+          "plot_point_id": "P04-06",
+          "line_id": "E04-L044"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "落款是你们院长，韩振东。",
+          "emotion": "意味深长",
+          "plot_point_id": "P04-06",
+          "line_id": "E04-L045"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚愣在原地，脚手架上的铝板在晨光中微微晃动。",
+          "emotion": null,
+          "plot_point_id": "P04-06",
+          "line_id": "E04-L046"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

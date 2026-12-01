@@ -1,0 +1,188 @@
+{
+  "format_version": "0.1",
+  "chapter": 2,
+  "summary": "本章写阿Q的精神胜利法。他无固定职业，靠做短工度日，却常吹嘘“先前阔”，又自尊自负，鄙薄未庄人和城里人。因头上癞疮疤，忌讳“癞”“光”“亮”等字，与闲人冲突，被打后以“儿子打老子”自我安慰，甚至自轻自贱为“虫豸”，以“第一个”自居。赌钱输多赢少，偶尔赢了一回，却遭抢劫，最终打自己耳光，当作打了别人，心满意足睡去。",
+  "plot_points": [
+    {
+      "summary": "阿Q吹嘘自己先前阔，未庄人并不关心他的行状。",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-01",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q无固定职业，做短工为生，因“真能做”的赞扬而高兴。",
+      "paragraphs": [
+        3,
+        3
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-02",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q自尊自负，看不起未庄人和城里人，认为他们可笑。",
+      "paragraphs": [
+        4,
+        4
+      ],
+      "importance": "color",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-03",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q因头上癞疮疤忌讳“癞”“光”“亮”等字，犯讳时怒目而视。",
+      "paragraphs": [
+        5,
+        5
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-04",
+      "chapter": 2
+    },
+    {
+      "summary": "闲人故意犯讳，阿Q怒目而视，闲人却不怕，继续嘲笑。",
+      "paragraphs": [
+        6,
+        9
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "闲人"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-05",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q被打后以“儿子打老子”自我安慰，心满意足。",
+      "paragraphs": [
+        10,
+        12
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "闲人"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-06",
+      "chapter": 2
+    },
+    {
+      "summary": "闲人逼阿Q自认“人打畜生”，阿Q改口“打虫豸”，被打后以“第一个自轻自贱”自慰。",
+      "paragraphs": [
+        13,
+        17
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q",
+        "闲人"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-07",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q以精神胜利法克服怨敌后，去酒店喝酒或押牌宝，输钱后仍回土谷祠。",
+      "paragraphs": [
+        18,
+        22
+      ],
+      "importance": "supporting",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "酒店",
+      "plot_point_id": "P02-08",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q在赛会赌摊赢钱却遭抢劫，感到失败的苦痛。",
+      "paragraphs": [
+        23,
+        27
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "未庄",
+      "plot_point_id": "P02-09",
+      "chapter": 2
+    },
+    {
+      "summary": "阿Q打自己耳光，当作打了别人，转败为胜，心满意足睡去。",
+      "paragraphs": [
+        28,
+        29
+      ],
+      "importance": "core",
+      "characters": [
+        "阿Q"
+      ],
+      "location": "土谷祠",
+      "plot_point_id": "P02-10",
+      "chapter": 2
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "阿Q",
+      "aliases": [],
+      "appearance_quotes": [
+        "阿Q赤着膊，懒洋洋的瘦伶仃的正在他面前",
+        "阿Q两只手都捏住了自己的辫根，歪着头",
+        "阿Q即汗流满面的夹在这中间"
+      ],
+      "notes": "未庄的流浪雇农，自尊又自卑，靠精神胜利法自我安慰。"
+    },
+    {
+      "name": "闲人",
+      "aliases": [
+        "未庄的闲人们"
+      ],
+      "appearance_quotes": [],
+      "notes": "未庄的闲人，喜欢拿阿Q开玩笑。"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "未庄",
+      "description_quotes": [
+        "未庄的人们之于阿Q，只要他帮忙，只拿他玩笑，从来没有留心他的『行状』的。"
+      ]
+    },
+    {
+      "name": "土谷祠",
+      "description_quotes": []
+    },
+    {
+      "name": "酒店",
+      "description_quotes": []
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

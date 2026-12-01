@@ -1,0 +1,107 @@
+[
+  {
+    "identity": {
+      "dataset_name": "aq",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n3",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "rerun_aq",
+      "config_version": null,
+      "repeat": 1,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "62c458de173beb13f6b73c7273576763f19adf0e220c99720739b1770d7f9af0",
+    "private_source_size_bytes": 23665,
+    "variant": "n3_v4",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n3/plan_draft",
+        "status": "ok",
+        "scores": {
+          "hook_boundary": 3,
+          "hook_concrete": 2,
+          "selection": 3,
+          "synopsis_facts": 3
+        }
+      }
+    ],
+    "source_ids": [
+      "rerun_aq-n3_v4-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "aq",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n3",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "rerun_aq",
+      "config_version": null,
+      "repeat": 2,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "62c458de173beb13f6b73c7273576763f19adf0e220c99720739b1770d7f9af0",
+    "private_source_size_bytes": 23665,
+    "variant": "n3_v4",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n3/plan_draft",
+        "status": "ok",
+        "scores": {
+          "hook_boundary": 4,
+          "hook_concrete": 2,
+          "selection": 4,
+          "synopsis_facts": 4
+        }
+      }
+    ],
+    "source_ids": [
+      "rerun_aq-n3_v4-judge"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": "aq",
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n3",
+      "rubric_version": 2,
+      "rubric_fingerprint": null,
+      "experiment": "rerun_aq",
+      "config_version": null,
+      "repeat": 3,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "62c458de173beb13f6b73c7273576763f19adf0e220c99720739b1770d7f9af0",
+    "private_source_size_bytes": 23665,
+    "variant": "n3_v4",
+    "judge_node": "judge",
+    "samples": [
+      {
+        "sample_id": "n3/plan_draft",
+        "status": "ok",
+        "scores": {
+          "hook_boundary": 4,
+          "hook_concrete": 2,
+          "selection": 4,
+          "synopsis_facts": 4
+        }
+      }
+    ],
+    "source_ids": [
+      "rerun_aq-n3_v4-judge"
+    ]
+  }
+]

@@ -1,0 +1,332 @@
+{
+  "format_version": "0.1",
+  "episode_id": "E05",
+  "scenes": [
+    {
+      "scene_id": "E05-S01",
+      "location_id": "L07",
+      "time_of_day": "day",
+      "weather_lighting": "晴天，风很大，连廊高处阳光刺眼",
+      "summary": "沈砚和唐小满在连廊上检测，发现跨中下挠比上周又多了六毫米，沈砚意识到危险迫近。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚趴在二十米高的钢梁上，把百分表一个个架好。唐小满在下面守着全站仪，冻得直吸鼻子。",
+          "emotion": null,
+          "plot_point_id": "P05-01",
+          "line_id": "E05-L001"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "砚哥，跨中读数出来了！比上周又多了六毫米！",
+          "emotion": "焦急",
+          "plot_point_id": "P05-01",
+          "line_id": "E05-L002"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚眉头紧锁，在心里飞快地算了一遍。",
+          "emotion": null,
+          "plot_point_id": "P05-01",
+          "line_id": "E05-L003"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "六毫米……照这个速度，根本等不到开业。",
+          "emotion": "沉重",
+          "plot_point_id": "P05-01",
+          "line_id": "E05-L004"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "记下来，时间、温度都记上。",
+          "emotion": "冷静",
+          "plot_point_id": "P05-01",
+          "line_id": "E05-L005"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "记着呢！",
+          "emotion": "认真",
+          "plot_point_id": "P05-01",
+          "line_id": "E05-L006"
+        }
+      ]
+    },
+    {
+      "scene_id": "E05-S02",
+      "location_id": "L07",
+      "time_of_day": "day",
+      "weather_lighting": "下午光线偏斜，连廊上风依旧很大",
+      "summary": "探伤结果出来，两条焊缝有贯穿性裂纹，钢板厚度普遍薄了近两毫米。沈砚推断图纸被改、钢材被换。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚拿着探伤报告，脸色越来越沉。唐小满凑过来看。",
+          "emotion": null,
+          "plot_point_id": "P05-02",
+          "line_id": "E05-L007"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "三条焊缝，两条有贯穿性裂纹。",
+          "emotion": "低沉",
+          "plot_point_id": "P05-02",
+          "line_id": "E05-L008"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚又拿起测厚仪，在主梁腹板上一连测了十二个点。",
+          "emotion": null,
+          "plot_point_id": "P05-02",
+          "line_id": "E05-L009"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "不对。就算改小了一号，也不该是这个厚度。",
+          "emotion": "疑惑",
+          "plot_point_id": "P05-02",
+          "line_id": "E05-L010"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "什么意思？",
+          "emotion": "不解",
+          "plot_point_id": "P05-02",
+          "line_id": "E05-L011"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "意思是，图纸被改了一次，钢材又被换了一次。",
+          "emotion": "沉重",
+          "plot_point_id": "P05-02",
+          "line_id": "E05-L012"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C02",
+          "text": "两次偷工减料？",
+          "emotion": "震惊",
+          "plot_point_id": "P05-02",
+          "line_id": "E05-L013"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚没有回答，望向远处，想起昨晚那通封板的电话。",
+          "emotion": null,
+          "plot_point_id": "P05-02",
+          "line_id": "E05-L014"
+        }
+      ]
+    },
+    {
+      "scene_id": "E05-S03",
+      "location_id": "L08",
+      "time_of_day": "night",
+      "weather_lighting": "夜色笼罩工地，脚手架下只有零星灯光",
+      "summary": "方建明主动找沈砚，坦白钢材是邓卫国介绍的供应商，并愿意交出送货单等证据。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "方建明在脚手架下转了好几圈，摘下安全帽，蹲到沈砚旁边，掏出一根烟，没点。",
+          "emotion": null,
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L015"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "沈工，那批钢，是邓所介绍的供应商。",
+          "emotion": "犹豫",
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L016"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚转过头，盯着方建明。",
+          "emotion": null,
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L017"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "我当时就觉得价格低得不对劲。可邓所说，是自己人，质保书齐全，让我放心。",
+          "emotion": "懊悔",
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L018"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "我一个包工程的，敢说不要吗？",
+          "emotion": "苦笑",
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L019"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "这两天我睡不着。我闺女跟她同学约好了，开业那天要来连廊上拍照。",
+          "emotion": "愧疚",
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L020"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "方经理，这些话，你敢不敢当着院长和业主的面说？",
+          "emotion": "认真",
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L021"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "方建明沉默了很久，把那根没点的烟捏断了。",
+          "emotion": null,
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L022"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "送货单、质保书、付款记录，我都留着。",
+          "emotion": "坚定",
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L023"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C05",
+          "text": "我老方这辈子没干过什么大事，就当干这一回。",
+          "emotion": "决然",
+          "plot_point_id": "P05-03",
+          "line_id": "E05-L024"
+        }
+      ]
+    },
+    {
+      "scene_id": "E05-S04",
+      "location_id": "L10",
+      "time_of_day": "night",
+      "weather_lighting": "工作室里只亮着一盏台灯，屏幕光映在沈砚脸上",
+      "summary": "沈砚把材料整理成报告，内心平静而坚定。苏晴来电约明早对质，并转告韩振东的警告。",
+      "lines": [
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚将原设计计算书、被改的晒图、实测曲线、探伤报告等一一整理进报告。",
+          "emotion": null,
+          "plot_point_id": "P05-04",
+          "line_id": "E05-L025"
+        },
+        {
+          "type": "inner",
+          "speaker_id": "C01",
+          "text": "父亲说过，图纸上的每一根线，到了现场就是一根钢筋。",
+          "emotion": "平静",
+          "plot_point_id": "P05-04",
+          "line_id": "E05-L026"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "手机响了，沈砚接起。",
+          "emotion": null,
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L027"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "东西齐了？",
+          "emotion": "干脆",
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L028"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "齐了。",
+          "emotion": "沉稳",
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L029"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "明早九点，华衡设计院，院长办公室。我约了韩振东，也约了邓卫国。",
+          "emotion": "严肃",
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L030"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "沈砚，我提醒你一句。韩振东跟我说，他手里也有一份证据，能证明你在撒谎。",
+          "emotion": "提醒",
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L031"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C01",
+          "text": "什么证据？",
+          "emotion": "追问",
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L032"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "他没说。只说了一句话——",
+          "emotion": "迟疑",
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L033"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "苏晴的声音少见地停顿了一下。",
+          "emotion": null,
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L034"
+        },
+        {
+          "type": "dialogue",
+          "speaker_id": "C04",
+          "text": "让你记得，带上你父亲的名字来。",
+          "emotion": "沉重",
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L035"
+        },
+        {
+          "type": "action",
+          "speaker_id": null,
+          "text": "沈砚握着手机，眼神一凛。",
+          "emotion": null,
+          "plot_point_id": "P05-05",
+          "line_id": "E05-L036"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

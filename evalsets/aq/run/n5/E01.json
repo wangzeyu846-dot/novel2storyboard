@@ -1,0 +1,1221 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E01",
+    "title": "阿Q是谁",
+    "source_chapters": [
+      1
+    ],
+    "synopsis": "作者为阿Q作传，探讨其名目，最终定为“正传”。阿Q因自称姓赵被赵太爷打骂，从此不知其姓，名字写法也难确定。",
+    "scenes": [
+      {
+        "scene_id": "E01-S01",
+        "order": 1,
+        "location_id": "L01",
+        "time_of_day": "day",
+        "weather_lighting": "阴天，光线昏暗",
+        "summary": "作者在未庄的屋子里思索如何为阿Q作传，为传的名目犯难，最终定下“正传”。",
+        "shots": [
+          {
+            "shot_id": "E01-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                2,
+                2
+              ]
+            },
+            "beat": "setup",
+            "summary": "作者坐在桌前，提笔悬空，眉头紧锁。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "眉头紧锁，苦恼",
+                "pose_position": "坐在桌前，面向镜头，居中"
+              }
+            ],
+            "keyframe": "作者坐在桌前，桌上摊着几张白纸，他提笔悬空，眉头紧锁，眼神凝重。",
+            "camera_movement": "static",
+            "action": "作者提笔悬空，眉头紧锁 → 保持不动",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                2,
+                2
+              ]
+            },
+            "beat": "emotion",
+            "summary": "作者内心独白，为传的名目苦恼。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "苦恼，困惑",
+                "pose_position": "面部特写，居中"
+              }
+            ],
+            "keyframe": "作者眉头紧锁，眼神困惑，嘴唇微抿。",
+            "camera_movement": "push_in",
+            "action": "作者眉头紧锁 → 眼神更显苦恼",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "要写阿Q，可这传的名目，该叫什么好？",
+                "emotion": "苦恼"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                2,
+                2
+              ]
+            },
+            "beat": "buildup",
+            "summary": "作者翻开书，手指点着目录逐一摇头。",
+            "shot_size": "close",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "无奈，摇头",
+                "pose_position": "手和书在画面中央，作者身体部分入画"
+              }
+            ],
+            "keyframe": "作者的手指指在书页目录上，书页上可见“列传”“自传”“外传”字样，作者微微摇头。",
+            "camera_movement": "static",
+            "action": "手指点着目录 → 逐一摇头",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                2,
+                2
+              ]
+            },
+            "beat": "emotion",
+            "summary": "作者内心独白，无奈否定各种名目。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "无奈",
+                "pose_position": "面部特写，居中"
+              }
+            ],
+            "keyframe": "作者抬起眼，嘴角微撇，表情无奈。",
+            "camera_movement": "static",
+            "action": "作者抬眼 → 嘴角微撇",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "列传？阿Q不配。自传？我又不是他。",
+                "emotion": "无奈"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                2,
+                2
+              ]
+            },
+            "beat": "buildup",
+            "summary": "作者放下书，望向窗外，忽然一拍桌子。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉思转为兴奋",
+                "pose_position": "坐在桌前，侧身，居中"
+              }
+            ],
+            "keyframe": "作者放下书，转头望向窗外，手按在桌上。",
+            "camera_movement": "static",
+            "action": "作者放下书望向窗外 → 忽然一拍桌子",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                2,
+                2
+              ]
+            },
+            "beat": "twist",
+            "summary": "作者兴奋地喊出“正传”。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "兴奋，眼睛发亮",
+                "pose_position": "半身，居中"
+              }
+            ],
+            "keyframe": "作者眼睛发亮，张嘴兴奋地说话，一只手拍在桌上。",
+            "camera_movement": "push_in",
+            "action": "作者眼睛发亮 → 张嘴兴奋说话",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "有了！就叫“正传”——闲话休题，言归正传！",
+                "emotion": "兴奋"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "buildup",
+            "summary": "作者提笔写下“阿Q正传”，随即停住。",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "专注",
+                "pose_position": "手和纸在画面中央"
+              }
+            ],
+            "keyframe": "纸上写着“阿Q正传”四个字，笔尖停在最后一个字上。",
+            "camera_movement": "static",
+            "action": "笔尖在纸上移动 → 停在“传”字上",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S01-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "emotion",
+            "summary": "作者内心独白，困惑阿Q的姓氏。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "困惑",
+                "pose_position": "面部特写，居中"
+              }
+            ],
+            "keyframe": "作者眉头再皱，眼神困惑，笔停在半空。",
+            "camera_movement": "static",
+            "action": "作者眉头再皱 → 眼神困惑",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "可阿Q姓什么？我竟不知道。",
+                "emotion": "困惑"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E01-S02",
+        "order": 2,
+        "location_id": "L03",
+        "time_of_day": "day",
+        "weather_lighting": "午后，酒店内光线偏暗",
+        "summary": "阿Q在酒店喝酒，吹嘘自己与赵太爷是本家，旁人肃然起敬。",
+        "shots": [
+          {
+            "shot_id": "E01-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q坐在酒店长凳上，已有醉意。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "醉意朦胧",
+                "pose_position": "坐在长凳上，居中"
+              }
+            ],
+            "keyframe": "阿Q坐在长凳上，面前摆着两只空碗，他眼神迷离，身体微晃。",
+            "camera_movement": "static",
+            "action": "阿Q坐着微晃 → 保持醉态",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "buildup",
+            "summary": "远处传来锣声，阿Q竖起耳朵。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "警觉，好奇",
+                "pose_position": "半身，居中"
+              }
+            ],
+            "keyframe": "阿Q侧头竖起耳朵，眼神警觉。",
+            "camera_movement": "static",
+            "action": "阿Q侧头 → 竖起耳朵",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q得意地说赵太爷儿子进秀才了。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "得意",
+                "pose_position": "半身，居中"
+              }
+            ],
+            "keyframe": "阿Q咧嘴笑，手指着门外方向，表情得意。",
+            "camera_movement": "push_in",
+            "action": "阿Q咧嘴笑 → 手指门外",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "听见没？赵太爷的儿子进秀才了！",
+                "emotion": "得意"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "buildup",
+            "summary": "几个酒客转过头，阿Q手舞足蹈拍胸脯。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "炫耀，兴奋",
+                "pose_position": "画面中央，酒客在两侧背景"
+              }
+            ],
+            "keyframe": "阿Q手舞足蹈，拍着胸脯，旁边几个酒客转头看他。",
+            "camera_movement": "pan",
+            "action": "酒客转头 → 阿Q拍胸脯",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q炫耀自己和赵太爷是本家。",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "炫耀",
+                "pose_position": "半身，仰拍，居中"
+              }
+            ],
+            "keyframe": "阿Q拍着胸脯，仰头，一脸炫耀。",
+            "camera_movement": "push_in",
+            "action": "阿Q拍胸脯 → 仰头炫耀",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "这于我也光采！我和赵太爷是本家！",
+                "emotion": "炫耀"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q得意地说自己比秀才长三辈。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "得意",
+                "pose_position": "半身，居中"
+              }
+            ],
+            "keyframe": "阿Q竖起三根手指，得意地笑。",
+            "camera_movement": "static",
+            "action": "阿Q竖起三根手指 → 得意笑",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "细细排起来，我还比秀才长三辈呢！",
+                "emotion": "得意"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S02-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "buildup",
+            "summary": "旁听的人面面相觑，随即肃然起敬。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "惊讶转为恭敬",
+                "pose_position": "画面左侧，半身"
+              },
+              {
+                "character_id": "C09",
+                "outfit_id": null,
+                "expression": "惊讶转为恭敬",
+                "pose_position": "画面右侧，半身"
+              }
+            ],
+            "keyframe": "几个酒客面面相觑，有人点头，表情变得恭敬。",
+            "camera_movement": "static",
+            "action": "酒客面面相觑 → 点头恭敬",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E01-S03",
+        "order": 3,
+        "location_id": "L04",
+        "time_of_day": "day",
+        "weather_lighting": "次日，赵府厅堂，光线明亮",
+        "summary": "赵太爷怒斥阿Q，打他嘴巴，不许他姓赵。阿Q不敢抗辩，退出后被地保训斥。",
+        "shots": [
+          {
+            "shot_id": "E01-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "setup",
+            "summary": "阿Q被带到赵府厅堂，赵太爷背手站着。",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "紧张",
+                "pose_position": "画面左侧，站立"
+              },
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "脸色铁青",
+                "pose_position": "画面右侧，背手站立"
+              },
+              {
+                "character_id": "C13",
+                "outfit_id": null,
+                "expression": "严肃",
+                "pose_position": "阿Q身后，站立"
+              }
+            ],
+            "keyframe": "赵府厅堂内，赵太爷背手站着，脸色铁青，阿Q和地保站在对面。",
+            "camera_movement": "static",
+            "action": "阿Q和地保站定 → 赵太爷背手不动",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "赵太爷转身指着阿Q的鼻子。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "愤怒，满脸涨红",
+                "pose_position": "画面右侧，手指指向左侧"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "惊惧",
+                "pose_position": "画面左侧，被指着"
+              }
+            ],
+            "keyframe": "赵太爷猛转身，满脸涨红，手指指着阿Q的鼻子。",
+            "camera_movement": "static",
+            "action": "赵太爷转身 → 手指阿Q",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "赵太爷怒斥阿Q。",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "愤怒",
+                "pose_position": "半身，仰拍，居中"
+              }
+            ],
+            "keyframe": "赵太爷怒目圆睁，张嘴咆哮。",
+            "camera_movement": "push_in",
+            "action": "赵太爷怒目 → 张嘴咆哮",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "阿Q，你这浑小子！你说我是你的本家么？",
+                "emotion": "愤怒"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q嘴唇动了动，往后挪了半步。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "畏缩，不敢出声",
+                "pose_position": "半身，居中"
+              }
+            ],
+            "keyframe": "阿Q嘴唇微动，眼神躲闪，脚往后挪。",
+            "camera_movement": "static",
+            "action": "阿Q嘴唇动 → 脚往后挪",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "赵太爷抢进几步，逼到阿Q面前。",
+            "shot_size": "medium",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "暴怒",
+                "pose_position": "画面左侧，逼近"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "惊恐",
+                "pose_position": "画面右侧，后退"
+              }
+            ],
+            "keyframe": "赵太爷逼近阿Q，阿Q后退，两人面对面。",
+            "camera_movement": "track",
+            "action": "赵太爷抢进 → 逼到阿Q面前",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "赵太爷暴怒吼叫。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "暴怒",
+                "pose_position": "面部特写，居中"
+              }
+            ],
+            "keyframe": "赵太爷面部扭曲，张嘴怒吼。",
+            "camera_movement": "push_in",
+            "action": "赵太爷面部扭曲 → 张嘴怒吼",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "你敢胡说！我怎么会有你这样的本家？",
+                "emotion": "暴怒"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "赵太爷逼问阿Q是否姓赵。",
+            "shot_size": "close",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "逼问",
+                "pose_position": "半身，居中"
+              }
+            ],
+            "keyframe": "赵太爷瞪眼逼视，手指几乎戳到阿Q脸上。",
+            "camera_movement": "static",
+            "action": "赵太爷瞪眼 → 手指前指",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "你姓赵么？",
+                "emotion": "逼问"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "阿Q不开口，赵太爷跳过去给他一个嘴巴。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "暴怒",
+                "pose_position": "画面左侧，挥掌"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "惊愕，头偏",
+                "pose_position": "画面右侧，被打"
+              }
+            ],
+            "keyframe": "赵太爷跳过去，手掌扇在阿Q脸上，阿Q头偏到一边。",
+            "camera_movement": "static",
+            "action": "赵太爷跳过去 → 扇阿Q嘴巴",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "赵太爷咆哮不许阿Q姓赵。",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C02",
+                "outfit_id": null,
+                "expression": "咆哮",
+                "pose_position": "面部特写，仰拍，居中"
+              }
+            ],
+            "keyframe": "赵太爷咆哮，唾沫横飞，面目狰狞。",
+            "camera_movement": "static",
+            "action": "赵太爷咆哮 → 面目狰狞",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C02",
+                "text": "你怎么会姓赵！——你那里配姓赵！",
+                "emotion": "咆哮"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S03-K10",
+            "order": 10,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q摸着左颊，和地保退出去。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "不敢抗辩，茫然",
+                "pose_position": "画面中央，低头摸脸"
+              },
+              {
+                "character_id": "C13",
+                "outfit_id": null,
+                "expression": "严肃",
+                "pose_position": "阿Q身旁，一同退出"
+              }
+            ],
+            "keyframe": "阿Q摸着左颊，低头，和地保一起退向门口。",
+            "camera_movement": "pull_out",
+            "action": "阿Q摸脸 → 和地保退出",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E01-S04",
+        "order": 4,
+        "location_id": "L08",
+        "time_of_day": "day",
+        "weather_lighting": "赵府门外，阴天",
+        "summary": "地保在门外训斥阿Q，阿Q谢了二百文酒钱，众人议论阿Q荒唐。",
+        "shots": [
+          {
+            "shot_id": "E01-S04-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "setup",
+            "summary": "地保把阿Q拉到墙角训斥。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C13",
+                "outfit_id": null,
+                "expression": "板着脸，训斥",
+                "pose_position": "画面左侧，面对阿Q"
+              },
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "低头，畏缩",
+                "pose_position": "画面右侧，靠墙"
+              }
+            ],
+            "keyframe": "地保把阿Q拉到墙角，板着脸，手指点着阿Q。",
+            "camera_movement": "static",
+            "action": "地保拉阿Q到墙角 → 板脸训斥",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S04-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "conflict",
+            "summary": "地保训斥阿Q太荒唐。",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C13",
+                "outfit_id": null,
+                "expression": "训斥",
+                "pose_position": "半身，仰拍，居中"
+              }
+            ],
+            "keyframe": "地保板着脸，手指点着阿Q，表情严厉。",
+            "camera_movement": "push_in",
+            "action": "地保板脸 → 手指点着",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C13",
+                "text": "你太荒唐！自己去招打！",
+                "emotion": "训斥"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S04-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "buildup",
+            "summary": "阿Q低头摸脸，掏出钱数了二百文递给地保。",
+            "shot_size": "close",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "讨好，低头",
+                "pose_position": "画面中央，递钱"
+              },
+              {
+                "character_id": "C13",
+                "outfit_id": null,
+                "expression": "收钱",
+                "pose_position": "画面右侧，伸手接"
+              }
+            ],
+            "keyframe": "阿Q低头摸脸，手里数着铜钱，递给地保。",
+            "camera_movement": "static",
+            "action": "阿Q摸脸 → 数钱 → 递钱",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S04-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q讨好地请地保拿好钱。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "讨好",
+                "pose_position": "面部特写，居中"
+              }
+            ],
+            "keyframe": "阿Q赔笑，双手递钱，眼神讨好。",
+            "camera_movement": "static",
+            "action": "阿Q赔笑 → 双手递钱",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "地保爷，您拿好。",
+                "emotion": "讨好"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S04-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "transition",
+            "summary": "地保收钱走了，闲人交头接耳。",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C13",
+                "outfit_id": null,
+                "expression": "不屑",
+                "pose_position": "画面左侧，转身离开"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "好奇，议论",
+                "pose_position": "画面右侧背景，交头接耳"
+              },
+              {
+                "character_id": "C09",
+                "outfit_id": null,
+                "expression": "好奇，议论",
+                "pose_position": "画面右侧背景，交头接耳"
+              }
+            ],
+            "keyframe": "地保哼了一声转身走开，旁边几个闲人交头接耳。",
+            "camera_movement": "pan",
+            "action": "地保收钱 → 转身走 → 闲人议论",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S04-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "transition",
+            "summary": "旁白：众人都说阿Q荒唐，未必姓赵。",
+            "shot_size": "long",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "茫然",
+                "pose_position": "画面中央远处，站立"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "议论",
+                "pose_position": "画面右侧远处"
+              },
+              {
+                "character_id": "C09",
+                "outfit_id": null,
+                "expression": "议论",
+                "pose_position": "画面左侧远处"
+              }
+            ],
+            "keyframe": "街上众人远远站着，指指点点，阿Q独自站在墙角。",
+            "camera_movement": "static",
+            "action": "众人指点 → 阿Q孤立",
+            "dialogues": [
+              {
+                "type": "narration",
+                "speaker_id": null,
+                "text": "知道的人都说阿Q太荒唐，自己去招打；他大约未必姓赵。",
+                "emotion": null
+              }
+            ],
+            "duration_sec": 6.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E01-S04-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                3,
+                9
+              ]
+            },
+            "beat": "emotion",
+            "summary": "阿Q站在原地，摸着左颊，眼神茫然。",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "茫然",
+                "pose_position": "面部特写，居中"
+              }
+            ],
+            "keyframe": "阿Q摸着左颊，眼神茫然，嘴角下垂。",
+            "camera_movement": "push_in",
+            "action": "阿Q摸脸 → 眼神茫然",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+[
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n1",
+      "rubric_version": null,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e4187f74a7a91183496dc15f819e1ad80439e4e95bc02014aa024c4506eb612a",
+    "private_source_size_bytes": 1688,
+    "calibration_kind": "judge_repeat",
+    "first_variant": "rubric_v2",
+    "second_variant": "rubric_v2_repeat",
+    "reported_dimension_counts": {
+      "accuracy": 2,
+      "completeness": 2
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-repeat"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n2",
+      "rubric_version": null,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e4187f74a7a91183496dc15f819e1ad80439e4e95bc02014aa024c4506eb612a",
+    "private_source_size_bytes": 1688,
+    "calibration_kind": "judge_repeat",
+    "first_variant": "rubric_v2",
+    "second_variant": "rubric_v2_repeat",
+    "reported_dimension_counts": {
+      "basis_honesty": 2
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-repeat"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n3",
+      "rubric_version": null,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e4187f74a7a91183496dc15f819e1ad80439e4e95bc02014aa024c4506eb612a",
+    "private_source_size_bytes": 1688,
+    "calibration_kind": "judge_repeat",
+    "first_variant": "rubric_v2",
+    "second_variant": "rubric_v2_repeat",
+    "reported_dimension_counts": {
+      "hook_boundary": 2,
+      "hook_concrete": 2,
+      "selection": 2,
+      "synopsis_facts": 2
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-repeat"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n4",
+      "rubric_version": null,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e4187f74a7a91183496dc15f819e1ad80439e4e95bc02014aa024c4506eb612a",
+    "private_source_size_bytes": 1688,
+    "calibration_kind": "judge_repeat",
+    "first_variant": "rubric_v2",
+    "second_variant": "rubric_v2_repeat",
+    "reported_dimension_counts": {
+      "faithful": 2,
+      "narration": 2,
+      "playable": 2
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-repeat"
+    ]
+  },
+  {
+    "identity": {
+      "dataset_name": null,
+      "dataset_version": null,
+      "dataset_fingerprint": null,
+      "node": "n5",
+      "rubric_version": null,
+      "rubric_fingerprint": null,
+      "experiment": null,
+      "config_version": null,
+      "repeat": null,
+      "judge_model": null,
+      "data_date": null,
+      "annotation_source": null
+    },
+    "private_source_sha256": "e4187f74a7a91183496dc15f819e1ad80439e4e95bc02014aa024c4506eb612a",
+    "private_source_size_bytes": 1688,
+    "calibration_kind": "judge_repeat",
+    "first_variant": "rubric_v2",
+    "second_variant": "rubric_v2_repeat",
+    "reported_dimension_counts": {
+      "drawable": 2,
+      "faithful": 2,
+      "one_beat": 2
+    },
+    "samples": null,
+    "source_ids": [
+      "calibration-repeat"
+    ]
+  }
+]

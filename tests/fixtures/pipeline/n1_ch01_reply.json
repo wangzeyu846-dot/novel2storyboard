@@ -1,0 +1,97 @@
+{
+  "summary": "雨夜，林晚回到顾家老宅，在走廊边柜上发现一封本该断了联系的人寄来的信，读后明白了什么。",
+  "plot_points": [
+    {
+      "summary": "林晚冒雨回到顾家老宅",
+      "paragraphs": [
+        1,
+        3
+      ],
+      "importance": "supporting",
+      "characters": [
+        "林晚"
+      ],
+      "location": "顾家老宅玄关"
+    },
+    {
+      "summary": "陈伯告诉林晚顾川还在书房",
+      "paragraphs": [
+        4,
+        5
+      ],
+      "importance": "supporting",
+      "characters": [
+        "林晚",
+        "陈伯"
+      ],
+      "location": "顾家老宅玄关"
+    },
+    {
+      "summary": "林晚在边柜上发现一封信并认出字迹",
+      "paragraphs": [
+        6,
+        6
+      ],
+      "importance": "core",
+      "characters": [
+        "林晚"
+      ],
+      "location": "顾家老宅走廊"
+    },
+    {
+      "summary": "林晚读信后发抖，把信纸攥进掌心",
+      "paragraphs": [
+        7,
+        8
+      ],
+      "importance": "core",
+      "characters": [
+        "林晚"
+      ],
+      "location": "顾家老宅走廊"
+    }
+  ],
+  "character_mentions": [
+    {
+      "name": "林晚",
+      "aliases": [
+        "太太"
+      ],
+      "appearance_quotes": [
+        "她二十五六岁，黑色的长直发被雨打湿了几缕，贴在鹅蛋脸上，左眼角那颗泪痣在灯下很显眼。",
+        "她身上还是那件米白色的针织开衫，浅色长裙的裙摆已经湿了一圈。"
+      ],
+      "notes": "顾家的女主人"
+    },
+    {
+      "name": "陈伯",
+      "aliases": [
+        "管家"
+      ],
+      "appearance_quotes": [],
+      "notes": "顾家的管家"
+    },
+    {
+      "name": "顾川",
+      "aliases": [
+        "先生"
+      ],
+      "appearance_quotes": [],
+      "notes": "林晚的丈夫，本章只被提到"
+    }
+  ],
+  "location_mentions": [
+    {
+      "name": "顾家老宅玄关",
+      "description_quotes": [
+        "顾家老宅的屋檐一直在滴水。"
+      ]
+    },
+    {
+      "name": "顾家老宅走廊",
+      "description_quotes": [
+        "她经过走廊的边柜时，看见上面压着一只没有封口的信封。"
+      ]
+    }
+  ]
+}

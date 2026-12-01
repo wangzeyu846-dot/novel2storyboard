@@ -1,0 +1,391 @@
+{
+  "format_version": "0.1",
+  "decisions": [
+    {
+      "plot_point_id": "P01-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-04",
+      "decision": "merge",
+      "merged_into": "P01-03",
+      "reason": "简短的回忆，作为内心反应并入冲突对话。"
+    },
+    {
+      "plot_point_id": "P01-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P01-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-02",
+      "decision": "merge",
+      "merged_into": "P02-01",
+      "reason": "回忆丰富人物，但与主线推进重复，合并到同一家庭场景。"
+    },
+    {
+      "plot_point_id": "P02-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P02-05",
+      "decision": "merge",
+      "merged_into": "P02-04",
+      "reason": "短信是出门时的紧张元素，合并到决定返回的节拍。"
+    },
+    {
+      "plot_point_id": "P03-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P03-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P04-06",
+      "decision": "merge",
+      "merged_into": "P04-05",
+      "reason": "补充信息，揭示发函落款，合并到同一对话。"
+    },
+    {
+      "plot_point_id": "P05-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-02",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P05-04",
+      "decision": "merge",
+      "merged_into": "P05-03",
+      "reason": "整理报告是内心行动，并入方建明提供证据后的反应。"
+    },
+    {
+      "plot_point_id": "P05-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-01",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-02",
+      "decision": "merge",
+      "merged_into": "P06-01",
+      "reason": "简短的会议开场，并入会面。"
+    },
+    {
+      "plot_point_id": "P06-03",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-04",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-05",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-06",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-07",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-08",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-09",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-10",
+      "decision": "merge",
+      "merged_into": "P06-09",
+      "reason": "结果交代，并入邓卫国失言的后果。"
+    },
+    {
+      "plot_point_id": "P06-11",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    },
+    {
+      "plot_point_id": "P06-12",
+      "decision": "merge",
+      "merged_into": "P06-11",
+      "reason": "开张祝贺，并入工作室成立场景。"
+    },
+    {
+      "plot_point_id": "P06-13",
+      "decision": "keep",
+      "merged_into": null,
+      "reason": null
+    }
+  ],
+  "episodes": [
+    {
+      "title": "图纸陷阱",
+      "synopsis": "邓卫国在会议室摔图纸质问签字，沈砚承认但指出图纸被改。邓卫国反咬并暗示系统记录不利，沈砚回忆账号被收走，意识到落入陷阱。邓卫国宣布停职，逼签失误说明。",
+      "plot_point_ids": [
+        "P01-01",
+        "P01-02",
+        "P01-03",
+        "P01-05"
+      ],
+      "hook": "邓卫国将失误说明推到沈砚面前，冷冷地说：“签了，你还能保住执业资格。”",
+      "episode_id": "E01"
+    },
+    {
+      "title": "硬盘失踪",
+      "synopsis": "沈砚拒绝签字，邓卫国用执业资格和母亲医药费威胁。沈砚离开会议室，回到工位发现存有原始计算书的硬盘丢失。",
+      "plot_point_ids": [
+        "P01-06",
+        "P01-07"
+      ],
+      "hook": "沈砚拉开抽屉，存有原始计算书的硬盘不翼而飞，而邓卫国刚才的威胁还在耳边回响。",
+      "episode_id": "E02"
+    },
+    {
+      "title": "深夜潜入",
+      "synopsis": "沈砚回家对母亲谎称放假，回忆父亲教诲。唐小满来电告知邓卫国可能拿走硬盘并欲销毁晒图原件。沈砚决定返回设计院取回图纸，出门时收到陌生号码警告短信。",
+      "plot_point_ids": [
+        "P02-01",
+        "P02-03",
+        "P02-04"
+      ],
+      "hook": "沈砚刚踏出家门，手机屏幕亮起，一条陌生号码的短信写着：“别多管闲事。”",
+      "episode_id": "E03"
+    },
+    {
+      "title": "档案室惊魂",
+      "synopsis": "沈砚和唐小满深夜进入设计院，在地下档案室找到云锦广场图纸，发现主梁型号被改小，并有邓卫国签名和所长章。",
+      "plot_point_ids": [
+        "P03-01",
+        "P03-02",
+        "P03-03"
+      ],
+      "hook": "沈砚盯着晒图原件上被改小的主梁型号，旁边是邓卫国的签名和所长章，而档案室外的走廊突然传来脚步声。",
+      "episode_id": "E04"
+    },
+    {
+      "title": "正面交锋",
+      "synopsis": "沈砚拍照并拿走图纸原件，邓卫国突然出现，指责二人盗取资料并威胁报警。沈砚赌邓卫国不敢声张，邓卫国放行但下令封板隐藏焊缝。",
+      "plot_point_ids": [
+        "P03-04",
+        "P03-05",
+        "P03-06"
+      ],
+      "hook": "邓卫国放沈砚离开，却在背后冷声下令：“马上封板，把焊缝全部盖住。”",
+      "episode_id": "E05"
+    },
+    {
+      "title": "工地对峙",
+      "synopsis": "沈砚赶到工地阻止封闭连廊，被方建明拽下。方建明以指令为由拒绝停手，沈砚以开业安全施压，方建明犹豫。苏晴到场，指出设计院已发函归责沈砚，沈砚反驳。",
+      "plot_point_ids": [
+        "P04-01",
+        "P04-02",
+        "P04-03"
+      ],
+      "hook": "苏晴拿出设计院的函件，上面写着连廊事故责任全在沈砚，而沈砚盯着函件落款，脸色骤变。",
+      "episode_id": "E06"
+    },
+    {
+      "title": "24小时",
+      "synopsis": "沈砚出示证据，指认邓卫国改图导致梁不够用。苏晴质疑证据，沈砚请求一天实测，苏晴暂停封板并给予24小时。苏晴告知发函落款是院长韩振东，令沈砚意外。",
+      "plot_point_ids": [
+        "P04-04",
+        "P04-05"
+      ],
+      "hook": "苏晴告诉沈砚：“发函落款是院长韩振东。”沈砚握紧了手中的证据，眼神沉了下来。",
+      "episode_id": "E07"
+    },
+    {
+      "title": "裂缝与真相",
+      "synopsis": "沈砚和唐小满在连廊检测，发现下挠又增六毫米，焊缝有贯穿裂纹且钢板厚度不足，推断图纸被改、钢材被换。方建明透露钢材是邓卫国介绍的供应商，并愿提供证据。",
+      "plot_point_ids": [
+        "P05-01",
+        "P05-02",
+        "P05-03"
+      ],
+      "hook": "方建明低声说：“钢材供应商是邓卫国介绍的，我有转账记录。”沈砚立刻追问：“证据在哪？”",
+      "episode_id": "E08"
+    },
+    {
+      "title": "对质前夜",
+      "synopsis": "沈砚整理出完整报告，决心揭露真相。苏晴约沈砚明早到院长办公室对质，并转告韩振东的警告。",
+      "plot_point_ids": [
+        "P05-05"
+      ],
+      "hook": "苏晴转告韩振东的话：“你父亲当年也是这么查的，结果呢？”沈砚没有回答，只是把报告塞进包里。",
+      "episode_id": "E09"
+    },
+    {
+      "title": "院长办公室",
+      "synopsis": "韩振东、邓卫国、苏晴、方建明、唐小满与沈砚在院长办公室会面。沈砚出示设计计算书、晒图照片等证据，邓卫国承认字迹但辩称优化设计并甩锅施工方。方建明拿出邓卫国介绍供应商的证据，邓卫国脸色大变。",
+      "plot_point_ids": [
+        "P06-01",
+        "P06-03",
+        "P06-04",
+        "P06-05"
+      ],
+      "hook": "方建明将转账记录拍在桌上，邓卫国的脸色瞬间变得惨白，而韩振东缓缓开口：“沈砚，你父亲当年也查到了这一步。”",
+      "episode_id": "E10"
+    },
+    {
+      "title": "旧案阴影",
+      "synopsis": "韩振东拿出沈砚父亲旧案档案，称沈砚像其父，暗示证据会反噬。沈砚震惊于父亲旧案，但坚持连廊数据问题。苏晴录音并宣布第三方检测、上报住建部门，连廊停用加固。",
+      "plot_point_ids": [
+        "P06-06",
+        "P06-07",
+        "P06-08"
+      ],
+      "hook": "苏晴按下录音笔，宣布连廊停用加固，而韩振东盯着沈砚，嘴角微微上扬。",
+      "episode_id": "E11"
+    },
+    {
+      "title": "真相与新生",
+      "synopsis": "邓卫国情急之下暴露韩振东知情，韩振东呵斥但为时已晚。一周后，邓卫国被立案调查，韩振东停职。沈砚自立门户成立工作室，唐小满成为第一个员工，苏晴带来新合同。沈砚打开父亲旧案档案，发现调查组组长是韩振东，并看到父亲遗言。",
+      "plot_point_ids": [
+        "P06-09",
+        "P06-11",
+        "P06-13"
+      ],
+      "hook": "沈砚打开父亲旧案档案，调查组组长一栏赫然写着韩振东的名字，而父亲遗言只有一句话：“别查了，儿子。”",
+      "episode_id": "E12"
+    }
+  ],
+  "degraded": false,
+  "issues": []
+}

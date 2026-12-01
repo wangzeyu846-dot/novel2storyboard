@@ -1,0 +1,581 @@
+{
+  "components": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "license": "MIT",
+      "source": "https://pypi.org/project/annotated-doc/0.0.7/",
+      "files": [
+        "python/annotated-doc/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license": "MIT",
+      "source": "https://pypi.org/project/annotated-types/0.8.0/",
+      "files": [
+        "python/annotated-types/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "license": "MIT",
+      "source": "https://pypi.org/project/anyio/4.16.0/",
+      "files": [
+        "python/anyio/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "license": "BSD-3-Clause",
+      "source": "https://pypi.org/project/click/8.5.1/",
+      "files": [
+        "python/click/LICENSE.txt"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.165.0",
+      "license": "MIT",
+      "source": "https://pypi.org/project/fastapi/0.165.0/",
+      "files": [
+        "python/fastapi/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "license": "MIT",
+      "source": "https://pypi.org/project/h11/0.16.0/",
+      "files": [
+        "python/h11/LICENSE.txt"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.16.2",
+      "license": "BSD-3-Clause",
+      "source": "https://pypi.org/project/httpcore2/2.16.2/",
+      "files": [
+        "python/httpcore2/LICENSE.md"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "httpx2",
+      "version": "2.16.2",
+      "license": "BSD-3-Clause",
+      "source": "https://pypi.org/project/httpx2/2.16.2/",
+      "files": [
+        "python/httpx2/LICENSE.md"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "license": "BSD-3-Clause",
+      "source": "https://pypi.org/project/idna/3.20/",
+      "files": [
+        "python/idna/LICENSE.md"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "jiter",
+      "version": "0.19.0",
+      "license": "MIT",
+      "source": "https://pypi.org/project/jiter/0.19.0/",
+      "files": [
+        "python/jiter/LICENSE",
+        "rust/jiter-crates.txt"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "license": "MIT",
+      "source": "https://pypi.org/project/markdown-it-py/4.3.0/",
+      "files": [
+        "markdown-it-py-4.3.0-LICENSE",
+        "python/markdown-it-py/LICENSE.markdown-it"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "license": "MIT",
+      "source": "https://pypi.org/project/mdurl/0.1.2/",
+      "files": [
+        "mdurl-0.1.2-LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "openai",
+      "version": "3.51.0",
+      "license": "Apache-2.0",
+      "source": "https://pypi.org/project/openai/3.51.0/",
+      "files": [
+        "python/openai/LICENSE",
+        "python/openai/httpx-aiohttp-LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.45.2",
+      "license": "Apache-2.0",
+      "source": "https://pypi.org/project/opentelemetry-api/1.45.2/",
+      "files": [
+        "python/opentelemetry-api/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.3",
+      "license": "MIT",
+      "source": "https://pypi.org/project/pydantic/2.14.3/",
+      "files": [
+        "python/pydantic/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.4",
+      "license": "MIT",
+      "source": "https://pypi.org/project/pydantic-core/2.50.4/",
+      "files": [
+        "python/pydantic-core/LICENSE",
+        "rust/pydantic-core-crates.txt"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0",
+      "license": "BSD-2-Clause",
+      "source": "https://pypi.org/project/pygments/2.21.0/",
+      "files": [
+        "python/pygments/AUTHORS",
+        "python/pygments/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "pyinstaller",
+      "version": "6.22.3",
+      "license": "GPL-2.0-or-later WITH PyInstaller bootloader exception; 部分 Apache-2.0",
+      "source": "https://pypi.org/project/pyinstaller/6.22.3/",
+      "files": [
+        "python/pyinstaller/COPYING.txt"
+      ],
+      "layer": "bootloader"
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1",
+      "license": "MIT OR Apache-2.0",
+      "source": "https://pypi.org/project/sniffio/1.3.1/",
+      "files": [
+        "python/sniffio/LICENSE",
+        "python/sniffio/LICENSE.APACHE2",
+        "python/sniffio/LICENSE.MIT"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "license": "BSD-3-Clause",
+      "source": "https://pypi.org/project/starlette/1.10.0/",
+      "files": [
+        "python/starlette/LICENSE.md"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "license": "MIT",
+      "source": "https://pypi.org/project/truststore/0.10.5/",
+      "files": [
+        "python/truststore/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "source": "https://pypi.org/project/typing-extensions/4.16.0/",
+      "files": [
+        "python/typing-extensions/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license": "MIT",
+      "source": "https://pypi.org/project/typing-inspection/0.4.5/",
+      "files": [
+        "python/typing-inspection/LICENSE"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.54.0",
+      "license": "BSD-3-Clause",
+      "source": "https://pypi.org/project/uvicorn/0.54.0/",
+      "files": [
+        "python/uvicorn/LICENSE.md"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "xlsxwriter",
+      "version": "3.3.4",
+      "license": "BSD-2-Clause",
+      "source": "https://pypi.org/project/xlsxwriter/3.3.4/",
+      "files": [
+        "XlsxWriter-3.3.4-LICENSE.txt"
+      ],
+      "layer": "python"
+    },
+    {
+      "name": "CPython",
+      "version": "3.12.15",
+      "license": "PSF-2.0 / Python-2.0 / CNRI-Python 等",
+      "source": "https://www.python.org/downloads/release/python-31215/",
+      "files": [
+        "cpython/LICENSE.txt"
+      ],
+      "layer": "cpython"
+    },
+    {
+      "name": "Python Build Standalone",
+      "version": "20261013",
+      "license": "MPL-2.0（构建代码）",
+      "source": "https://github.com/astral-sh/python-build-standalone/tree/20261013",
+      "files": [
+        "cpython/LICENSE.build-standalone"
+      ],
+      "layer": "cpython"
+    },
+    {
+      "name": "bzip2",
+      "version": "1.0.8",
+      "license": "bzip2-1.0.6",
+      "source": "https://astral-sh.github.io/mirror/files/bzip2-1.0.8.tar.gz",
+      "files": [
+        "cpython/LICENSE.bzip2.txt"
+      ],
+      "layer": "cpython"
+    },
+    {
+      "name": "Expat",
+      "version": "2.9.0",
+      "license": "MIT",
+      "source": "https://github.com/libexpat/libexpat/releases/download/R_2_9_0/expat-2.9.0.tar.xz",
+      "files": [
+        "cpython/LICENSE.expat.txt"
+      ],
+      "layer": "cpython"
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.0",
+      "license": "MIT",
+      "source": "https://github.com/libffi/libffi/releases/download/v3.8.0/libffi-3.8.0.tar.gz",
+      "files": [
+        "cpython/LICENSE.libffi.txt"
+      ],
+      "layer": "cpython"
+    },
+    {
+      "name": "liblzma（XZ Utils）",
+      "version": "5.8.4",
+      "license": "0BSD",
+      "source": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz",
+      "files": [
+        "cpython/LICENSE.liblzma.txt"
+      ],
+      "layer": "cpython"
+    },
+    {
+      "name": "mpdecimal",
+      "version": "4.0.0",
+      "license": "BSD-2-Clause",
+      "source": "https://astral-sh.github.io/mirror/files/mpdecimal-4.0.0.tar.gz",
+      "files": [
+        "cpython/LICENSE.mpdecimal.txt"
+      ],
+      "layer": "cpython"
+    },
+    {
+      "name": "OpenSSL",
+      "version": "3.5.9",
+      "license": "Apache-2.0",
+      "source": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+      "files": [
+        "cpython/LICENSE.openssl-3.txt"
+      ],
+      "layer": "cpython"
+    },
+    {
+      "name": "SQLite",
+      "version": "3.53.1",
+      "license": "公有领域",
+      "source": "https://www.sqlite.org/2026/sqlite-autoconf-3530100.tar.gz",
+      "files": [
+        "cpython/LICENSE.sqlite.txt"
+      ],
+      "layer": "cpython"
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+      "files": [
+        "npm/react/LICENSE"
+      ],
+      "layer": "npm"
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+      "files": [
+        "npm/react-dom/LICENSE"
+      ],
+      "layer": "npm"
+    },
+    {
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz",
+      "files": [
+        "npm/scheduler/LICENSE"
+      ],
+      "layer": "npm"
+    },
+    {
+      "name": "Electron",
+      "version": "45.4.1",
+      "license": "MIT",
+      "source": "https://github.com/electron/electron/releases/tag/v45.4.1",
+      "files": [
+        "electron/LICENSE"
+      ],
+      "layer": "electron"
+    },
+    {
+      "name": "Chromium",
+      "version": "156.0.8078.100",
+      "license": "BSD-3-Clause 及上游第三方条款",
+      "source": "https://github.com/chromium/chromium/tree/156.0.8078.100",
+      "files": [
+        "electron/LICENSE.chromium",
+        "electron/LICENSES.chromium.html"
+      ],
+      "layer": "electron"
+    },
+    {
+      "name": "Node.js",
+      "version": "24.22.3",
+      "license": "MIT 及上游第三方条款",
+      "source": "https://github.com/nodejs/node/tree/v24.22.3",
+      "files": [
+        "electron/LICENSE.node"
+      ],
+      "layer": "electron"
+    },
+    {
+      "name": "ReactiveObjC",
+      "version": "74ab5baccc6f7202c8ac69a8d1e152c29dc1ea76",
+      "license": "MIT",
+      "source": "https://github.com/ReactiveCocoa/ReactiveObjC/tree/74ab5baccc6f7202c8ac69a8d1e152c29dc1ea76",
+      "files": [
+        "electron/LICENSE.reactiveobjc"
+      ],
+      "layer": "framework"
+    },
+    {
+      "name": "Squirrel.Mac",
+      "version": "fffea30e4a339a7f7d69a3391314b72548d209bd",
+      "license": "MIT",
+      "source": "https://github.com/Squirrel/Squirrel.Mac/tree/fffea30e4a339a7f7d69a3391314b72548d209bd",
+      "files": [
+        "electron/LICENSE.squirrel"
+      ],
+      "layer": "framework"
+    },
+    {
+      "name": "Mantle",
+      "version": "2a8e2123a3931038179ee06105c9e6ec336b12ea",
+      "license": "MIT",
+      "source": "https://github.com/Mantle/Mantle/tree/2a8e2123a3931038179ee06105c9e6ec336b12ea",
+      "files": [
+        "electron/LICENSE.mantle"
+      ],
+      "layer": "framework"
+    },
+    {
+      "name": "FFmpeg",
+      "version": "9db86ce5b5b454dfc96c435f9f0723012980c37f",
+      "license": "LGPL-2.1-or-later",
+      "source": "https://chromium.googlesource.com/chromium/third_party/ffmpeg/+/9db86ce5b5b454dfc96c435f9f0723012980c37f",
+      "files": [
+        "electron/LICENSES.chromium.html"
+      ],
+      "layer": "framework"
+    },
+    {
+      "name": "SwiftShader",
+      "version": "1e80438d2b93ef36a7c05f8d2b81233bac0e3d16",
+      "license": "Apache-2.0",
+      "source": "https://github.com/google/SwiftShader/tree/1e80438d2b93ef36a7c05f8d2b81233bac0e3d16",
+      "files": [
+        "electron/LICENSES.chromium.html"
+      ],
+      "layer": "framework"
+    },
+    {
+      "name": "ICU",
+      "version": "c670d124c9b6aa92c0b492cf543808300e0e6103",
+      "license": "Unicode-3.0 及原告知",
+      "source": "https://chromium.googlesource.com/chromium/deps/icu/+/c670d124c9b6aa92c0b492cf543808300e0e6103",
+      "files": [
+        "electron/LICENSES.chromium.html"
+      ],
+      "layer": "framework"
+    },
+    {
+      "name": "V8",
+      "version": "5e51e9c6079c7fa65ca75e7919c81ea50734302e",
+      "license": "BSD-3-Clause",
+      "source": "https://chromium.googlesource.com/v8/v8/+/5e51e9c6079c7fa65ca75e7919c81ea50734302e",
+      "files": [
+        "electron/LICENSES.chromium.html"
+      ],
+      "layer": "framework"
+    }
+  ],
+  "licenses": {
+    "XlsxWriter-3.3.4-LICENSE.txt": "79cd3a88b65ecd9996f4bbfb7f3adf0a75df366aa1d3bbb7fe150b9e43d5b4c7",
+    "cpython/LICENSE.build-standalone": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+    "cpython/LICENSE.bzip2.txt": "1f38bbc7caacafd65169276d759c0d88c991b753b643ce35d0e45ea1971dd441",
+    "cpython/LICENSE.expat.txt": "122f2c27000472a201d337b9b31f7eb2b52d091b02857061a8880371612d9534",
+    "cpython/LICENSE.libffi.txt": "deaf3a42effb551a5b140fa9afefed183a27f1341c6d1bf430d106a5e6931fc0",
+    "cpython/LICENSE.liblzma.txt": "9a4062de0a2c388a98cf35a35d348b62fa97c838a71c3c28ee1a2d7d0a565b02",
+    "cpython/LICENSE.mpdecimal.txt": "669512af7219f58be03a398766d7c9da11a3b3df9d3f05cb74c5ceca25c8da3b",
+    "cpython/LICENSE.openssl-3.txt": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+    "cpython/LICENSE.sqlite.txt": "38bef3d28b24f145ea293bd3b6eb4b20396982abc8303128fb493986ea5bc719",
+    "cpython/LICENSE.txt": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+    "electron/LICENSE": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
+    "electron/LICENSE.chromium": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b",
+    "electron/LICENSE.mantle": "285eede6f638adc9c352be7d66134611e5ea95044095a84de9867fb864e66eab",
+    "electron/LICENSE.node": "5888dbb9a1d2b18f2c3e6c5f6af1b39de658372b402a0577b002777f14c62ace",
+    "electron/LICENSE.reactiveobjc": "095fec1a3d6ad029fe0661fa6092a272d50af016b1771992e0bba9b2a73e7763",
+    "electron/LICENSE.squirrel": "f58f48614330755c5dde8672ed8fc49b1c2261718e7c1429112b5f00923d8ae4",
+    "electron/LICENSES.chromium.html": "214152f78cc0b611f63ff8faefcc6670c4605ffbff05f092bb671e6df80ce741",
+    "markdown-it-py-4.3.0-LICENSE": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484",
+    "mdurl-0.1.2-LICENSE": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955",
+    "npm/react-dom/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "npm/react/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "npm/scheduler/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "python/annotated-doc/LICENSE": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf",
+    "python/annotated-types/LICENSE": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d",
+    "python/anyio/LICENSE": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0",
+    "python/click/LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+    "python/fastapi/LICENSE": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e",
+    "python/h11/LICENSE.txt": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361",
+    "python/httpcore2/LICENSE.md": "c4df125c807b0613501e943a5c92496dd11d2c16604ce396097a8dde396304d9",
+    "python/httpx2/LICENSE.md": "7e7d6dbaf7fe160d39fd6e84fd02c33cab96bcbea34d36998d545bceb4a19c30",
+    "python/idna/LICENSE.md": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+    "python/jiter/LICENSE": "7c7134b9f7b978c03fca875517cf398db91f19bbb8109b6685e742aa3f57468e",
+    "python/markdown-it-py/LICENSE.markdown-it": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473",
+    "python/openai/LICENSE": "636eb7d79da9bb6d515a4b3fd417aa26679eb3cf16396ddab4bc55fa74e616e4",
+    "python/openai/httpx-aiohttp-LICENSE": "154759c1e9eb58e42643ee43ec59d556def4d1d702d911a484c469e02f85dd5d",
+    "python/opentelemetry-api/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "python/pydantic-core/LICENSE": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a",
+    "python/pydantic/LICENSE": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3",
+    "python/pygments/AUTHORS": "71a83872ad82f57be692cf827e048e2cd51d45169cfa1ea3f28706d97a872c0f",
+    "python/pygments/LICENSE": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17",
+    "python/pyinstaller/COPYING.txt": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+    "python/sniffio/LICENSE": "652c878488d1456361e08c3f8607fd7ba59892a14103d15cce4ff93c85b5cc8b",
+    "python/sniffio/LICENSE.APACHE2": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "python/sniffio/LICENSE.MIT": "3e6dae555eb92787fc82d1d48355677f454c7f65aeb38d3f9e72bf9a3daf034b",
+    "python/starlette/LICENSE.md": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf",
+    "python/truststore/LICENSE": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca",
+    "python/typing-extensions/LICENSE": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+    "python/typing-inspection/LICENSE": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3",
+    "python/uvicorn/LICENSE.md": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371",
+    "rust/jiter-crates.txt": "a30762eee74df50c71328311a96a726201b2f8f3691f84397037de32d8b8fa2d",
+    "rust/pydantic-core-crates.txt": "180cf66de9a9ea8c39dc0ab6310961e00ffb86c067cdbe3b67b60dc52af4abcf"
+  },
+  "pythonRoots": {
+    "annotated_doc": "annotated-doc",
+    "annotated_types": "annotated-types",
+    "anyio": "anyio",
+    "click": "click",
+    "fastapi": "fastapi",
+    "h11": "h11",
+    "httpcore2": "httpcore2",
+    "httpx2": "httpx2",
+    "idna": "idna",
+    "jiter": "jiter",
+    "markdown_it": "markdown-it-py",
+    "mdurl": "mdurl",
+    "openai": "openai",
+    "opentelemetry": "opentelemetry-api",
+    "pydantic": "pydantic",
+    "pydantic_core": "pydantic-core",
+    "pygments": "pygments",
+    "sniffio": "sniffio",
+    "starlette": "starlette",
+    "truststore": "truststore",
+    "typing_extensions": "typing-extensions",
+    "typing_inspection": "typing-inspection",
+    "uvicorn": "uvicorn",
+    "xlsxwriter": "xlsxwriter"
+  },
+  "backendBinaries": [
+    "jiter/jiter.cpython-312-darwin.so",
+    "libpython3.12.dylib",
+    "pydantic_core/_pydantic_core.cpython-312-darwin.so"
+  ],
+  "frameworkBinaries": [
+    "Electron Framework.framework/Versions/A/Electron Framework",
+    "Electron Framework.framework/Versions/A/Helpers/app_shim_loader",
+    "Electron Framework.framework/Versions/A/Helpers/chrome_crashpad_handler",
+    "Electron Framework.framework/Versions/A/Libraries/libffmpeg.dylib",
+    "Electron Framework.framework/Versions/A/Libraries/libvk_swiftshader.dylib",
+    "Mantle.framework/Versions/A/Mantle",
+    "ReactiveObjC.framework/Versions/A/ReactiveObjC",
+    "Squirrel.framework/Versions/A/Resources/ShipIt",
+    "Squirrel.framework/Versions/A/Squirrel",
+    "镜书 Helper (GPU).app/Contents/MacOS/镜书 Helper (GPU)",
+    "镜书 Helper (Plugin).app/Contents/MacOS/镜书 Helper (Plugin)",
+    "镜书 Helper (Renderer).app/Contents/MacOS/镜书 Helper (Renderer)",
+    "镜书 Helper.app/Contents/MacOS/镜书 Helper"
+  ]
+}

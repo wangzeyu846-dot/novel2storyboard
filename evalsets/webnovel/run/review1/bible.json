@@ -1,0 +1,176 @@
+{
+  "schema_version": "0.1",
+  "settings": {
+    "aspect_ratio": "9:16",
+    "max_shot_duration_sec": 8.0
+  },
+  "characters": [
+    {
+      "character_id": "C01",
+      "name": "沈砚",
+      "aliases": [
+        "小沈",
+        "沈工",
+        "砚儿",
+        "砚哥"
+      ],
+      "role": "protagonist",
+      "appearance": "三十岁左右男性，身高约一米七八，体型偏瘦但肩背挺直；黑色短发，发际线略高，额前有几缕碎发；长方脸，下颌线条清晰，眉毛浓黑，眼睛细长，眼神专注；鼻梁挺直，嘴唇偏薄；左手腕有一道浅疤。",
+      "default_outfit": "深蓝色薄款冲锋衣（拉链拉到胸口），内搭浅灰色圆领T恤，下身卡其色工装裤，脚穿黑色防滑劳保鞋，胸前挂蓝色工牌（挂绳印有华衡设计院字样）。",
+      "outfits": [],
+      "personality": "执着较真，寡言但行动果决，对工程安全有近乎偏执的责任感。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C02",
+      "name": "唐小满",
+      "aliases": [
+        "小满"
+      ],
+      "role": "supporting",
+      "appearance": "二十出头女性，圆脸，皮肤白皙，脸颊有婴儿肥，笑起来有酒窝；黑色高马尾，发尾微卷，额前有碎刘海；眼睛圆而亮，鼻头小巧；身高约一米六，体型微胖。",
+      "default_outfit": "大两号的灰色连帽卫衣（袖子盖过手背），下身深色牛仔裤，脚穿白色帆布鞋，怀里常抱一串钥匙。",
+      "outfits": [],
+      "personality": "热心直率，有点冒失但重情义，关键时刻胆子大。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C03",
+      "name": "邓卫国",
+      "aliases": [
+        "邓所",
+        "邓所长"
+      ],
+      "role": "supporting",
+      "appearance": "五十出头男性，啤酒肚明显，稀疏的头发梳得一丝不乱，金属框眼镜后面是一双永远眯着的眼睛；身高约一米七，体型偏胖，脸型圆润，下巴有赘肉。",
+      "default_outfit": "深灰色夹克（常不扣扣子），内搭白色衬衫，下身黑色西裤，脚穿黑色皮鞋；重要场合换新西装。",
+      "outfits": [],
+      "personality": "圆滑世故，贪利忘义，表面客气内里阴狠。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C04",
+      "name": "苏晴",
+      "aliases": [
+        "苏总监",
+        "苏总"
+      ],
+      "role": "supporting",
+      "appearance": "三十出头女性，短发齐耳，发色深黑，发尾利落；脸型偏方，眉眼锐利，眼神冷静；身高约一米六八，体型匀称挺拔。",
+      "default_outfit": "黑色长风衣，内搭白色衬衫，下身深色直筒裤，脚穿沾了泥的平底靴，头戴白色安全帽。",
+      "outfits": [],
+      "personality": "严谨果断，原则性强，不惧压力，欣赏有担当的人。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C05",
+      "name": "方建明",
+      "aliases": [
+        "方经理"
+      ],
+      "role": "supporting",
+      "appearance": "四十岁左右男性，肤色黝黑，国字脸，眉毛粗短，眼角有细纹；身高约一米七五，体型壮实，手掌粗大。",
+      "default_outfit": "蓝色工装外套，内搭灰色polo衫，下身沾灰的牛仔裤，脚穿棕色劳保鞋，头戴红色安全帽。",
+      "outfits": [],
+      "personality": "畏首畏尾但良心未泯，在压力下容易动摇。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C06",
+      "name": "韩振东",
+      "aliases": [
+        "韩院长"
+      ],
+      "role": "supporting",
+      "appearance": "五十多岁男性，头发花白，向后梳成背头，鬓角整齐；方脸，眉毛稀疏，眼睛细长，眼袋明显；身高约一米七五，体型微胖，腹部微凸。",
+      "default_outfit": "深藏青色西装套装，内搭白色衬衫，系暗红色领带，脚穿黑色皮鞋。",
+      "outfits": [],
+      "personality": "老谋深算，城府极深，善于经营关系。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C07",
+      "name": "母亲",
+      "aliases": [],
+      "role": "minor",
+      "appearance": "六十岁左右女性，头发花白，在脑后挽成低发髻，用黑色发夹固定；圆脸，眼角和嘴角有细密皱纹，眼神温和但常带忧虑；身高约一米五八，体型偏瘦。",
+      "default_outfit": "深蓝色针织开衫，内搭碎花衬衫，下身黑色长裤，脚穿灰色布鞋。",
+      "outfits": [],
+      "personality": "慈爱隐忍，对往事讳莫如深，保护欲强。",
+      "reference_images": []
+    },
+    {
+      "character_id": "C08",
+      "name": "父亲",
+      "aliases": [],
+      "role": "minor",
+      "appearance": "照片中为三十多岁男性，穿蓝色工装，短发，面容与沈砚有几分相似，笑容朴实。",
+      "default_outfit": "蓝色工装（照片中）。",
+      "outfits": [],
+      "personality": null,
+      "reference_images": []
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "L01",
+      "name": "华衡设计院",
+      "description": "六层办公楼，外墙为灰色瓷砖，正门有玻璃旋转门，门厅设前台和保安室；三楼为设计所办公区，走廊两侧为办公室和会议室；一楼保安室夜间亮灯。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L02",
+      "name": "华衡设计院三楼会议室",
+      "description": "长方形会议室，中央摆放深色长条会议桌，桌旁为黑色办公椅，墙面为白色，装有投影幕布和空调。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L03",
+      "name": "沈砚家",
+      "description": "六层老式居民楼，无电梯，楼道狭窄，墙面斑驳，灯坏了未修；室内为两室一厅格局，陈设简朴。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L04",
+      "name": "华衡设计院大厅",
+      "description": "一层大厅，地面铺米色地砖，前台后方为白色墙面，靠墙有沙发等候区，一侧通道通向电梯间。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L05",
+      "name": "档案室",
+      "description": "房间内铁皮柜一排排立着，柜面漆色灰绿，空气里弥漫旧纸和樟脑丸的味道，灯光昏暗。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L06",
+      "name": "云锦广场工地",
+      "description": "大型商业广场施工现场，连廊下方搭有脚手架，地面散落建材，四周为围挡，入口设有门禁。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L07",
+      "name": "连廊",
+      "description": "连接两栋建筑的空中走廊，钢结构框架，外侧安装铝板，底部可见脚手架，风大。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L08",
+      "name": "脚手架下",
+      "description": "连廊下方脚手架区域，钢管交错，地面有施工杂物，空间低矮。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L09",
+      "name": "院长办公室",
+      "description": "宽敞办公室，中央摆放宽大的红木办公桌，桌上有茶具，后方为书柜，一侧有会客沙发。",
+      "reference_images": []
+    },
+    {
+      "location_id": "L10",
+      "name": "沈砚结构工作室",
+      "description": "城东一间小办公室，门口挂有“沈砚结构工作室”牌子，室内陈设简单，有办公桌和绘图设备。",
+      "reference_images": []
+    }
+  ]
+}

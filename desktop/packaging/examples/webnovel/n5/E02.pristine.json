@@ -1,0 +1,644 @@
+{
+  "schema_version": "0.1",
+  "episode": {
+    "episode_id": "E02",
+    "title": "硬盘失踪",
+    "source_chapters": [
+      1
+    ],
+    "synopsis": "沈砚拒绝签字，邓卫国用执业资格和母亲医药费威胁。沈砚离开会议室，回到工位发现存有原始计算书的硬盘丢失。",
+    "scenes": [
+      {
+        "scene_id": "E02-S01",
+        "order": 1,
+        "location_id": "L02",
+        "time_of_day": "day",
+        "weather_lighting": "室内日光灯，光线冷白",
+        "summary": "沈砚拒绝签字，邓卫国压低声音用执业资格和母亲的医药费威胁他。沈砚攥紧拳头，起身离开。",
+        "shots": [
+          {
+            "shot_id": "E02-S01-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                29,
+                32
+              ]
+            },
+            "beat": "setup",
+            "summary": "邓卫国把失误说明推到签名栏前",
+            "shot_size": "close",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴沉而强势",
+                "pose_position": "画面右侧，手伸向桌面中央"
+              }
+            ],
+            "keyframe": "会议桌上，一张失误说明被推到画面中央，邓卫国的手指点在签名栏上",
+            "camera_movement": "static",
+            "action": "邓卫国的手指从纸边移到签名栏上 → 指尖停住",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                29,
+                32
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国阴沉地反问不签",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴沉、压迫",
+                "pose_position": "画面中央偏右，正面近景"
+              }
+            ],
+            "keyframe": "邓卫国微微抬眼，嘴角下压，目光逼视前方",
+            "camera_movement": "push_in",
+            "action": "邓卫国抬眼 → 嘴唇微动吐出两个字",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "不签？",
+                "emotion": "阴沉"
+              }
+            ],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                29,
+                32
+              ]
+            },
+            "beat": "conflict",
+            "summary": "沈砚看着纸，平静拒绝签字",
+            "shot_size": "close",
+            "camera_angle": "over_shoulder",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "平静而坚定",
+                "pose_position": "画面左侧中景，坐姿端正"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴沉",
+                "pose_position": "画面右侧前景，只露肩背"
+              }
+            ],
+            "keyframe": "越过邓卫国肩头，沈砚坐在对面，目光落在桌上的纸上，神情平静",
+            "camera_movement": "static",
+            "action": "沈砚垂眼看着纸 → 抬眼直视前方，嘴唇轻启",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C01",
+                "text": "不签。",
+                "emotion": "平静而坚定"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                29,
+                32
+              ]
+            },
+            "beat": "buildup",
+            "summary": "邓卫国身子前探压低声音",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "压低声音、故作亲近",
+                "pose_position": "画面中央，身体前倾"
+              }
+            ],
+            "keyframe": "邓卫国身体前倾，一手撑桌，凑近对面",
+            "camera_movement": "static",
+            "action": "邓卫国从椅背直起 → 上身探向桌面",
+            "dialogues": [],
+            "duration_sec": 2.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                29,
+                32
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国低声劝签，称犯错也是年轻人",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "低声诱导",
+                "pose_position": "画面中央偏右，侧脸近景"
+              }
+            ],
+            "keyframe": "邓卫国侧脸凑近，压低嗓音，眼神带着诱导",
+            "camera_movement": "push_in",
+            "action": "邓卫国嘴唇贴近画面 → 眼神斜向沈砚方向",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "沈工，你签了，你还是个犯了错的年轻人。",
+                "emotion": "压低声音"
+              }
+            ],
+            "duration_sec": 4.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                29,
+                32
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国威胁执业资格证保不住",
+            "shot_size": "close_up",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "威胁、阴狠",
+                "pose_position": "画面中央，仰拍近景"
+              }
+            ],
+            "keyframe": "邓卫国下巴微抬，眼神阴狠，一字一顿",
+            "camera_movement": "static",
+            "action": "邓卫国嘴角收紧 → 目光钉住前方",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "你不签，那就是蓄意隐瞒，执业资格证都保不住。",
+                "emotion": "威胁"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K07",
+            "order": 7,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                29,
+                32
+              ]
+            },
+            "beat": "conflict",
+            "summary": "邓卫国阴冷提起沈砚母亲的药费",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴冷、试探",
+                "pose_position": "画面中央，正面近景"
+              }
+            ],
+            "keyframe": "邓卫国似笑非笑，眼神里带着算计",
+            "camera_movement": "push_in",
+            "action": "邓卫国嘴角缓缓勾起 → 目光斜向沈砚",
+            "dialogues": [
+              {
+                "type": "dialogue",
+                "speaker_id": "C03",
+                "text": "你妈那个病，一个月药费多少来着？",
+                "emotion": "阴冷"
+              }
+            ],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K08",
+            "order": 8,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                29,
+                32
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚桌下攥拳，指节发白",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "隐忍、愤怒",
+                "pose_position": "画面下方，手部特写"
+              }
+            ],
+            "keyframe": "桌下，沈砚的手紧紧攥成拳，指节泛白",
+            "camera_movement": "static",
+            "action": "手指慢慢收拢 → 攥成拳头，指节发白",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S01-K09",
+            "order": 9,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                33,
+                40
+              ]
+            },
+            "beat": "transition",
+            "summary": "沈砚起身转身离开会议室",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "压抑、决然",
+                "pose_position": "画面左侧，起身转向右侧门口"
+              },
+              {
+                "character_id": "C03",
+                "outfit_id": null,
+                "expression": "阴沉未消",
+                "pose_position": "画面右侧，坐在桌后"
+              }
+            ],
+            "keyframe": "沈砚从椅中站起，侧身转向门口，邓卫国坐在原处",
+            "camera_movement": "pan",
+            "action": "沈砚推开椅子站起 → 转身走向门口",
+            "dialogues": [],
+            "duration_sec": 3.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E02-S02",
+        "order": 2,
+        "location_id": "L07",
+        "time_of_day": "day",
+        "weather_lighting": "走廊日光灯，光线偏暗",
+        "summary": "沈砚走过连廊，身后传来同事的嘀咕，他没有回头。",
+        "shots": [
+          {
+            "shot_id": "E02-S02-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                33,
+                40
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚走过连廊，身后同事小声嘀咕",
+            "shot_size": "medium",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "面无表情",
+                "pose_position": "画面中央偏右，背侧身前行"
+              },
+              {
+                "character_id": "C00",
+                "outfit_id": null,
+                "expression": "好奇、窃窃私语",
+                "pose_position": "背景左侧，两三个同事凑在一起"
+              }
+            ],
+            "keyframe": "沈砚沿连廊前行，背景里两三个同事凑在一起低声议论",
+            "camera_movement": "follow",
+            "action": "沈砚从画面右侧走向纵深 → 背景同事交头接耳",
+            "dialogues": [
+              {
+                "type": "off_screen",
+                "speaker_id": "C00",
+                "text": "平时看着挺老实的……",
+                "emotion": "小声嘀咕"
+              }
+            ],
+            "duration_sec": 5.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S02-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                33,
+                40
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚脚步不停，没有回头",
+            "shot_size": "close",
+            "camera_angle": "low",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "沉默、不回头",
+                "pose_position": "画面中央，侧身行走"
+              }
+            ],
+            "keyframe": "沈砚侧脸，目光直视前方，脚步未停",
+            "camera_movement": "track",
+            "action": "沈砚从画面左侧走入 → 径直走出画面右侧",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      },
+      {
+        "scene_id": "E02-S03",
+        "order": 3,
+        "location_id": "L10",
+        "time_of_day": "day",
+        "weather_lighting": "室内，窗外天光偏灰",
+        "summary": "沈砚回到工位，拉开最下面的抽屉，发现存有原始计算书备份的硬盘不见了。",
+        "shots": [
+          {
+            "shot_id": "E02-S03-K01",
+            "order": 1,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                33,
+                40
+              ]
+            },
+            "beat": "setup",
+            "summary": "沈砚回到工位拉开最下面的抽屉",
+            "shot_size": "medium",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "专注、带着期待",
+                "pose_position": "画面中央，坐在工位前"
+              }
+            ],
+            "keyframe": "沈砚坐在工位前，弯腰拉开最下面那个抽屉",
+            "camera_movement": "static",
+            "action": "沈砚坐下 → 伸手拉开最下层抽屉",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K02",
+            "order": 2,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                33,
+                40
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚心想硬盘里有全部原始计算书",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "笃定",
+                "pose_position": "画面中央，正面近景"
+              }
+            ],
+            "keyframe": "沈砚目光落在抽屉方向，神情笃定",
+            "camera_movement": "push_in",
+            "action": "沈砚目光下移 → 眼神笃定",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "硬盘在里面，所有原始计算书，都带着时间戳。",
+                "emotion": "笃定"
+              }
+            ],
+            "duration_sec": 4.5,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K03",
+            "order": 3,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                33,
+                40
+              ]
+            },
+            "beat": "buildup",
+            "summary": "沈砚心想这是唯一的底牌",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "低沉、郑重",
+                "pose_position": "画面中央，正面近景"
+              }
+            ],
+            "keyframe": "沈砚眼神沉下来，嘴唇微抿",
+            "camera_movement": "static",
+            "action": "沈砚眼神从笃定转为低沉 → 微微抿唇",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "这是我唯一的底牌。",
+                "emotion": "低沉"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K04",
+            "order": 4,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                33,
+                40
+              ]
+            },
+            "beat": "twist",
+            "summary": "抽屉拉到底，里面空空荡荡",
+            "shot_size": "close",
+            "camera_angle": "high",
+            "characters": [],
+            "keyframe": "拉开的抽屉内部空无一物，只剩一层薄灰",
+            "camera_movement": "static",
+            "action": "抽屉被完全拉开 → 露出空荡的底部",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K05",
+            "order": 5,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                33,
+                40
+              ]
+            },
+            "beat": "emotion",
+            "summary": "沈砚的手停在抽屉边缘，指节收紧",
+            "shot_size": "close_up",
+            "camera_angle": "high",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "僵住、难以置信",
+                "pose_position": "画面下方，手部特写"
+              }
+            ],
+            "keyframe": "沈砚的手扣在抽屉边缘，指节一点点收紧",
+            "camera_movement": "push_in",
+            "action": "手指搭在抽屉边缘 → 指节收紧泛白",
+            "dialogues": [],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          },
+          {
+            "shot_id": "E02-S03-K06",
+            "order": 6,
+            "source_ref": {
+              "chapter": 1,
+              "paragraphs": [
+                33,
+                40
+              ]
+            },
+            "beat": "twist",
+            "summary": "沈砚震惊地意识到硬盘不见了",
+            "shot_size": "close_up",
+            "camera_angle": "eye_level",
+            "characters": [
+              {
+                "character_id": "C01",
+                "outfit_id": null,
+                "expression": "震惊、失神",
+                "pose_position": "画面中央，正面特写"
+              }
+            ],
+            "keyframe": "沈砚瞳孔微缩，脸上血色褪去",
+            "camera_movement": "push_in",
+            "action": "沈砚目光从抽屉抬起 → 瞳孔骤缩",
+            "dialogues": [
+              {
+                "type": "inner",
+                "speaker_id": "C01",
+                "text": "硬盘不见了。",
+                "emotion": "震惊"
+              }
+            ],
+            "duration_sec": 3.0,
+            "status": "draft",
+            "issues": [],
+            "edited_by_human": false
+          }
+        ]
+      }
+    ]
+  }
+}
